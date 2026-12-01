@@ -17,7 +17,7 @@ describe('discover', () => {
       'keep.ts': 'export {}\n',
       'node_modules/x/index.js': '',
       'dist/out.js': '',
-      '.reuse/cache.json': '{}',
+      '.reuse-lens/cache.json': '{}',
     })
     cleanup = repo.cleanup
 

@@ -25,7 +25,7 @@ const KINDS: readonly ItemKind[] = ['component', 'hook', 'utility', 'type']
 export async function auditCommand(path: string, opts: AuditCommandOptions): Promise<void> {
   const format = (opts.format ?? 'text') as Format
   const fail = (message: string) => {
-    console.error(pc.red(`reuse audit: ${message}`))
+    console.error(pc.red(`reuse-lens audit: ${message}`))
     process.exitCode = 2
   }
   if (!FORMATS.includes(format))
@@ -92,7 +92,7 @@ export async function auditCommand(path: string, opts: AuditCommandOptions): Pro
   }
 
   if (minScore !== undefined && audit.score < minScore) {
-    console.error(pc.red(`reuse audit: score ${audit.score} is below --min-score ${minScore}`))
+    console.error(pc.red(`reuse-lens audit: score ${audit.score} is below --min-score ${minScore}`))
     process.exitCode = 1
   }
 }

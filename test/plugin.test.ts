@@ -81,7 +81,7 @@ describe('post-edit hook', () => {
         cwd: dir,
         tool_input: { file_path: join(dir, 'src/hooks/useDelay.ts') },
       },
-      { REUSE_BIN: bin, CLAUDE_PROJECT_DIR: dir },
+      { REUSE_LENS_BIN: bin, CLAUDE_PROJECT_DIR: dir },
     )
     expect(code).toBe(0)
     const out = JSON.parse(stdout)
@@ -95,7 +95,7 @@ describe('post-edit hook', () => {
     expect(text).not.toContain('Other')
   })
 
-  it('records what it told Claude when REUSE_HOOK_LOG is set', async () => {
+  it('records what it told Claude when REUSE_LENS_HOOK_LOG is set', async () => {
     const bin = await fakeReuse(dir, REPORT)
     const log = join(dir, 'hook.log')
     await runHook(
@@ -104,7 +104,7 @@ describe('post-edit hook', () => {
         cwd: dir,
         tool_input: { file_path: join(dir, 'src/hooks/useDelay.ts') },
       },
-      { REUSE_BIN: bin, CLAUDE_PROJECT_DIR: dir, REUSE_HOOK_LOG: log },
+      { REUSE_LENS_BIN: bin, CLAUDE_PROJECT_DIR: dir, REUSE_LENS_HOOK_LOG: log },
     )
     const entry = JSON.parse((await readFile(log, 'utf8')).trim())
     expect(entry).toMatchObject({ file: 'src/hooks/useDelay.ts', findings: 1 })
@@ -120,9 +120,11 @@ describe('post-edit hook', () => {
           { CLAUDE_PROJECT_DIR: dir, ...env },
         )
       ).stdout
-    expect(await quiet('README.md', { REUSE_BIN: bin })).toBe('')
-    expect(await quiet('src/lib/format.ts', { REUSE_BIN: bin })).toBe('')
-    expect(await quiet('src/hooks/useDelay.ts', { REUSE_BIN: join(dir, 'missing.mjs') })).toBe('')
+    expect(await quiet('README.md', { REUSE_LENS_BIN: bin })).toBe('')
+    expect(await quiet('src/lib/format.ts', { REUSE_LENS_BIN: bin })).toBe('')
+    expect(await quiet('src/hooks/useDelay.ts', { REUSE_LENS_BIN: join(dir, 'missing.mjs') })).toBe(
+      '',
+    )
   })
 })
 
@@ -131,9 +133,9 @@ describe('plugin files', () => {
     const plugin = JSON.parse(
       await readFile(join(repo, 'plugin/.claude-plugin/plugin.json'), 'utf8'),
     )
-    expect(plugin.name).toBe('reuse')
+    expect(plugin.name).toBe('reuse-lens')
     const market = JSON.parse(await readFile(join(repo, '.claude-plugin/marketplace.json'), 'utf8'))
-    expect(market.plugins[0]).toMatchObject({ name: 'reuse', source: './plugin' })
+    expect(market.plugins[0]).toMatchObject({ name: 'reuse-lens', source: './plugin' })
     const hooks = JSON.parse(await readFile(join(repo, 'plugin/hooks/hooks.json'), 'utf8'))
     expect(hooks.hooks.PostToolUse[0].matcher).toBe('Write|Edit|MultiEdit')
   })

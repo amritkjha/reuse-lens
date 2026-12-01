@@ -8,10 +8,10 @@ alwaysApply: false
 
 Before writing a new React component, hook, utility, type or API call:
 
-1. Run `reuse search "<two or three words>"` in the terminal (add `--kind component|hook|utility|type` to narrow it), or read `.reuse/inventory.md` (create it with `reuse inventory`).
+1. Run `reuse-lens search "<two or three words>"` in the terminal (add `--kind component|hook|utility|type` to narrow it), or read `.reuse-lens/inventory.md` (create it with `reuse-lens inventory`).
 2. If something close exists, use it, or add the option you need to it, instead of writing a new one.
 
-After editing, run `reuse guard`:
+After editing, run `reuse-lens guard`:
 
 - ✗ definite: the new code copies existing code. Switch to the existing item and delete the copy; CI fails on these.
 - ! likely: compare the two and reuse the existing item if it fits.

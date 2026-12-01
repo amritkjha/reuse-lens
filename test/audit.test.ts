@@ -177,7 +177,7 @@ describe('reports', () => {
   })
 })
 
-describe('reuse audit command', () => {
+describe('reuse-lens audit command', () => {
   afterEach(() => {
     vi.restoreAllMocks()
     process.exitCode = undefined

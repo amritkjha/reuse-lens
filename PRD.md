@@ -36,8 +36,8 @@ React with TypeScript, in Next.js and Vite projects. One repo at a time.
 Actual output on the fixture, with the two rebuilds uncommitted (test/guard.test.ts checks it line for line). The renamed hook blocks; the lookalike card only warns, since "likely" never blocks by default. Wording a better replacement, such as `<PricingCard variant="compact" />`, is the AI judge's job in stage 7.
 
 ```text
-$ reuse guard
-reuse guard: 2 new items in 2 changed files (uncommitted)
+$ reuse-lens guard
+reuse-lens guard: 2 new items in 2 changed files (uncommitted)
 ✗ src/hooks/useDelay.ts:4 useDelay (new)
   same behaviour as useDebounce (src/hooks/useDebounce.ts:4)
     same number of parameters (2)
@@ -61,7 +61,7 @@ The engine needs no AI. It parses the code, builds the inventory and scores simi
 - **Own API key:** for teams that want the judgement in CI.
 - **No AI:** the tool still works; "likely" findings stay as warnings.
 
-The own-key judge is off by default, sees only the two snippets and the question, can dismiss or annotate a "likely" finding but never create or escalate one, and has a dry run that prints exactly what it would send. Its default model is `claude-opus-5-5`, set in `reuse.config.json`.
+The own-key judge is off by default, sees only the two snippets and the question, can dismiss or annotate a "likely" finding but never create or escalate one, and has a dry run that prints exactly what it would send. Its default model is `claude-opus-5-5`, set in `reuse-lens.config.json`.
 
 ## Non-functional requirements
 

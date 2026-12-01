@@ -80,7 +80,7 @@ export function renderText(audit: Audit, top: number, style: TextStyle = PLAIN):
   const out: string[] = []
   const scoreColour = audit.score >= 95 ? style.green : audit.score >= 85 ? style.yellow : style.red
   out.push(
-    `${style.bold('reuse audit')} ${style.dim(`${n(totals.items)} items, ${n(totals.lines)} lines`)}`,
+    `${style.bold('reuse-lens audit')} ${style.dim(`${n(totals.items)} items, ${n(totals.lines)} lines`)}`,
   )
   out.push(`  Reuse score ${scoreColour(style.bold(`${audit.score}/100`))}: ${summary(audit)}`)
   out.push(
@@ -238,7 +238,7 @@ export function renderMarkdown(audit: Audit, top: number): string {
   )
   parts.push(heading(2, 'How the score works'))
   parts.push(
-    `The score is the share of lines in components, hooks, utilities and types that is not a rebuild of something else, out of 100. A cluster's keeper is its most used member; every other member counts as duplicate lines, likely ones at ${LIKELY_WEIGHT * 100}%. Raw endpoint calls are listed but do not change the score. Pairs accepted in \`reuse.config.json\` or with a \`reuse-ignore\` comment are left out.\n`,
+    `The score is the share of lines in components, hooks, utilities and types that is not a rebuild of something else, out of 100. A cluster's keeper is its most used member; every other member counts as duplicate lines, likely ones at ${LIKELY_WEIGHT * 100}%. Raw endpoint calls are listed but do not change the score. Pairs accepted in \`reuse-lens.config.json\` or with a \`reuse-ignore\` comment are left out.\n`,
   )
   return parts.join('\n')
 }
@@ -341,7 +341,7 @@ ${shown.length === 0 ? '<p class="none">None found.</p>' : clusters}
 <h2>Endpoints called directly</h2>
 ${endpoints}
 <h2>How the score works</h2>
-<p>The share of lines in components, hooks, utilities and types that is not a rebuild of something else, out of 100. A cluster's keeper is its most used member; every other member counts as duplicate lines, likely ones at ${LIKELY_WEIGHT * 100}%. Raw endpoint calls are listed but do not change the score. Pairs accepted in <code>reuse.config.json</code> or with a <code>reuse-ignore</code> comment are left out.</p>
+<p>The share of lines in components, hooks, utilities and types that is not a rebuild of something else, out of 100. A cluster's keeper is its most used member; every other member counts as duplicate lines, likely ones at ${LIKELY_WEIGHT * 100}%. Raw endpoint calls are listed but do not change the score. Pairs accepted in <code>reuse-lens.config.json</code> or with a <code>reuse-ignore</code> comment are left out.</p>
 </main>
 </body>
 </html>

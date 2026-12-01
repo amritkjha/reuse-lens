@@ -39,7 +39,7 @@ export async function inventoryCommand(path: string, opts: InventoryCommandOptio
       : ''
   const { counts } = inventory
 
-  console.log(pc.bold('reuse inventory'))
+  console.log(pc.bold('reuse-lens inventory'))
   console.log(`  frameworks  ${frameworks}${workspaces}`)
   console.log(
     `  indexed     ${plural(stats.sourceFiles, 'source file')}: ${n(stats.parsed)} parsed, ${n(stats.fromCache)} from cache, ${n(stats.identical)} identical to another file, ${n(stats.skipped)} skipped, in ${n(durationMs)} ms`,

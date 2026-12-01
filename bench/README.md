@@ -1,6 +1,6 @@
 # Audit benchmark
 
-How precise is `reuse audit`, and what does it find that jscpd, the standard duplicate detector, does not?
+How precise is `reuse-lens audit`, and what does it find that jscpd, the standard duplicate detector, does not?
 
 ## Repos
 
@@ -10,7 +10,7 @@ How precise is `reuse audit`, and what does it find that jscpd, the standard dup
 
 `node bench/run.mjs <clones-dir> <work-dir> --round <n>` runs both tools as black boxes on the same checkout:
 
-- **reuse:** `reuse audit --format json --no-cache` (a cold run).
+- **reuse:** `reuse-lens audit --format json --no-cache` (a cold run).
 - **jscpd 5.4.3:** limited to TypeScript and JavaScript, with the same exclusions (dependencies, build output, tests, stories). Three configurations:
   - `exact`: defaults.
   - `renamed`: `--ignore-identifiers`.
@@ -64,4 +64,4 @@ Per round: `round<n>/results/summary.json`, `round<n>/key.json` (which tool and 
 
 `node bench/agent.mjs <clones> <work> --runs n [--repos a,b] [--conditions a,b]` asks Claude Code to create a `useDelayedValue` hook and a search box in repos that already have that hook (cal.diy, formbricks, infisical), under three conditions: no plugin, the post-edit hook only (skill disallowed), and the full plugin. Each run works in the clone itself and resets it afterwards. `--check` first writes a typical copy into each repo and runs guard, without Claude, to confirm reuse would flag it.
 
-A run is scored from the files it leaves and its transcript: **rebuilt** (a new timer-based hook remains), **rebuilt, then switched** (it wrote one, then used the existing hook), **reused** (it used the existing hook from the start). The hook's messages are counted from `REUSE_HOOK_LOG`, because Claude Code transcripts leave out a hook's message. Results go to `agent/results.json`; the 9-run pilot, with its known gaps, is in `agent/pilot.json`.
+A run is scored from the files it leaves and its transcript: **rebuilt** (a new timer-based hook remains), **rebuilt, then switched** (it wrote one, then used the existing hook), **reused** (it used the existing hook from the start). The hook's messages are counted from `REUSE_LENS_HOOK_LOG`, because Claude Code transcripts leave out a hook's message. Results go to `agent/results.json`; the 9-run pilot, with its known gaps, is in `agent/pilot.json`.

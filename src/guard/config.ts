@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import type { Tier } from '../match/match.js'
 
-export const CONFIG_FILE = 'reuse.config.json'
+export const CONFIG_FILE = 'reuse-lens.config.json'
 
 export type FailOn = Tier | 'never'
 
@@ -36,7 +36,7 @@ export interface ReuseConfig {
   judge: JudgeConfig
 }
 
-export const DEFAULT_BASELINE = 'reuse-baseline.json'
+export const DEFAULT_BASELINE = 'reuse-lens-baseline.json'
 
 export const DEFAULT_CONFIG: ReuseConfig = {
   failOn: 'definite',
@@ -51,7 +51,7 @@ export class ConfigError extends Error {}
 const KNOWN_KEYS = new Set(['$schema', 'failOn', 'exclude', 'allow', 'baseline', 'judge'])
 
 /**
- * Reads reuse.config.json from the root. The file is optional; when present
+ * Reads reuse-lens.config.json from the root. The file is optional; when present
  * it is validated strictly, because a typo in an allow rule would otherwise
  * silently stop suppressing (or start suppressing) findings.
  */

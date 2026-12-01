@@ -34,7 +34,7 @@ function git(dir: string, ...args: string[]): string {
 async function repoWithRebuilds(): Promise<string> {
   const dir = await mkdtemp(join(tmpdir(), 'reuse-guard-'))
   await cp(fixture('vite-react-app'), dir, { recursive: true })
-  await writeFile(join(dir, '.gitignore'), '.reuse/\n')
+  await writeFile(join(dir, '.gitignore'), '.reuse-lens/\n')
   git(dir, 'init', '-q', '-b', 'main')
   git(dir, 'add', '.')
   git(dir, 'reset', '-q', ...REBUILDS)
@@ -72,11 +72,11 @@ afterEach(async () => {
   await rm(dir, { recursive: true, force: true })
 })
 
-describe('reuse guard on uncommitted changes', () => {
+describe('reuse-lens guard on uncommitted changes', () => {
   it('reproduces the PRD example: blocks the renamed hook, warns on the lookalike card', async () => {
     expect(await guard()).toBe(
       [
-        'reuse guard: 2 new items in 2 changed files (uncommitted)',
+        'reuse-lens guard: 2 new items in 2 changed files (uncommitted)',
         '✗ src/hooks/useDelay.ts:4 useDelay (new)',
         '  same behaviour as useDebounce (src/hooks/useDebounce.ts:4)',
         '    same number of parameters (2)',
@@ -153,7 +153,7 @@ describe('types and endpoints', () => {
     git(dir, 'commit', '-qm', 'untrack picker')
     expect(await guard()).toBe(
       [
-        'reuse guard: 2 new items in 1 changed file (uncommitted)',
+        'reuse-lens guard: 2 new items in 1 changed file (uncommitted)',
         '✗ src/features/billing/PlanPicker.tsx:4 BillingPlan (new)',
         '  same shape as Plan (src/types/plan.ts:2)',
         '    same fields with the same types: currency, features, id, name, price',
@@ -281,7 +281,7 @@ describe('suppression', () => {
 
   it('a config allow rule allows the pair', async () => {
     await writeFile(
-      join(dir, 'reuse.config.json'),
+      join(dir, 'reuse-lens.config.json'),
       JSON.stringify({
         allow: [
           {
@@ -298,7 +298,7 @@ describe('suppression', () => {
 
   it('an invalid config is a usage error', async () => {
     await writeFile(
-      join(dir, 'reuse.config.json'),
+      join(dir, 'reuse-lens.config.json'),
       JSON.stringify({ allow: [{ item: 'src/hooks/useDelay.ts#useDelay' }] }),
     )
     await guard()
@@ -311,9 +311,9 @@ describe('suppression', () => {
     git(dir, 'commit', '-qm', 'rebuilds')
     await guard('--update-baseline')
     expect(out.join('\n')).toContain(
-      'Wrote 4 known pairs (3 definite, 1 likely) to reuse-baseline.json',
+      'Wrote 4 known pairs (3 definite, 1 likely) to reuse-lens-baseline.json',
     )
-    const baseline = JSON.parse(await readFile(join(dir, 'reuse-baseline.json'), 'utf8'))
+    const baseline = JSON.parse(await readFile(join(dir, 'reuse-lens-baseline.json'), 'utf8'))
     expect(baseline.pairs).toHaveLength(4)
 
     expect(await guard('--all')).toContain('0 rebuilds found, 0 possible rebuilds, 4 allowed')
@@ -364,7 +364,7 @@ describe('machine formats', () => {
   it('github prints one annotation per finding', async () => {
     const lines = (await guard('--format', 'github')).split('\n')
     expect(lines[0]).toMatch(
-      /^::error file=src\/hooks\/useDelay.ts,line=4,endLine=11,title=reuse%3A useDelay rebuilds useDebounce::same behaviour as useDebounce \(src\/hooks\/useDebounce.ts:4\)%0A/,
+      /^::error file=src\/hooks\/useDelay.ts,line=4,endLine=11,title=reuse-lens%3A useDelay rebuilds useDebounce::same behaviour as useDebounce \(src\/hooks\/useDebounce.ts:4\)%0A/,
     )
     expect(lines[1]).toMatch(/^::warning file=src\/features\/billing\/PlanCard.tsx,line=13,/)
     expect(lines[2]).toBe('1 rebuild found, 1 possible rebuild, 0 allowed')

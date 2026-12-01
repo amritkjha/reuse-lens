@@ -22,7 +22,7 @@ const READ_CONCURRENCY = 64
 export interface IndexOptions {
   /** Extra ignore patterns (gitignore syntax). */
   exclude?: string[]
-  /** Where the fact cache lives. Defaults to `<root>/.reuse`. */
+  /** Where the fact cache lives. Defaults to `<root>/.reuse-lens`. */
   cacheDir?: string
   /** Set false to ignore and not write the cache. */
   useCache?: boolean
@@ -89,7 +89,7 @@ export interface RepoIndex {
 export async function buildIndex(rootPath: string, options: IndexOptions = {}): Promise<RepoIndex> {
   const root = resolve(rootPath)
   const useCache = options.useCache ?? true
-  const cacheDir = options.cacheDir ?? join(root, '.reuse')
+  const cacheDir = options.cacheDir ?? join(root, '.reuse-lens')
 
   const discovered = await discover(root, options.exclude ?? [])
   const diagnostics = [...discovered.diagnostics]

@@ -55,7 +55,7 @@ export async function guardCommand(files: string[], opts: GuardCommandOptions): 
       error instanceof ConfigError ||
       error instanceof BaselineError
     ) {
-      console.error(pc.red(`reuse guard: ${error.message}`))
+      console.error(pc.red(`reuse-lens guard: ${error.message}`))
       process.exitCode = 2
       return
     }
@@ -182,7 +182,7 @@ function describeTarget(target: GuardTarget, result: GuardResult): string {
 
 function printText(result: GuardResult, target: GuardTarget, verbose: boolean, ms: number): void {
   for (const warning of result.warnings) console.error(pc.yellow(`warning: ${warning}`))
-  console.log(pc.dim(`reuse guard: ${describeTarget(target, result)}`))
+  console.log(pc.dim(`reuse-lens guard: ${describeTarget(target, result)}`))
 
   for (const finding of result.findings) {
     if ((finding.allowed !== undefined || finding.dismissed === true) && !verbose) continue
@@ -315,7 +315,7 @@ function printGithub(result: GuardResult): void {
       `file=${escapeProperty(finding.item.file)}`,
       `line=${finding.item.line}`,
       `endLine=${finding.item.endLine}`,
-      `title=${escapeProperty(`reuse: ${finding.item.name} rebuilds ${first.other.name}`)}`,
+      `title=${escapeProperty(`reuse-lens: ${finding.item.name} rebuilds ${first.other.name}`)}`,
     ].join(',')
     const message = [
       headline(first, finding.item),

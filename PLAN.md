@@ -23,7 +23,7 @@ One design choice drives the stages: **extraction is a pure function of one file
 - Guard on one file re-extracts that file only and compares it against the cached index. This is what makes the one-second target reachable.
 
 ```text
-reuse-cli/
+reuse-lens/
 ├── src/
 │   ├── cli/          bin and commands: inventory, search, guard, audit
 │   ├── discover/     file walk, ignore rules, hashing        (lifted)
@@ -74,7 +74,7 @@ Estimates assume an evenings-and-weekends pace and are guesses until stage 1 is 
 
 | From | What | Change |
 |---|---|---|
-| `../tsconfig.base.json`, `../biome.json`, `../.gitignore` | Compiler, lint and ignore settings | Add `.reuse/` to ignores |
+| `../tsconfig.base.json`, `../biome.json`, `../.gitignore` | Compiler, lint and ignore settings | Add `.reuse-lens/` to ignores |
 | `core/tsup.config.ts`, `core/package.json` | Build config and package fields | Single entry plus a bin entry |
 | `cli/src/bin.ts` | Commander setup and error handling | Replace commands |
 
@@ -86,7 +86,7 @@ Estimates assume an evenings-and-weekends pace and are guesses until stage 1 is 
 
 **Build**
 - Source-only file walk with ignore rules and content hashes.
-- Per-file cache in `.reuse/`, keyed by content hash.
+- Per-file cache in `.reuse-lens/`, keyed by content hash.
 - Import edges per file, resolved to repo files, including path aliases.
 - React or Next.js check, with a clear message when neither is found.
 
@@ -264,8 +264,8 @@ What guard checks:
 
 Suppression, each needing a reason:
 - An inline `// reuse-ignore: <reason>` above the declaration. A comment with no reason is not applied, and guard warns about it.
-- `allow` rules in `reuse.config.json`, by item id or pattern.
-- `reuse-baseline.json`, written by `--update-baseline`. It is keyed by item ids, so editing a known item keeps it known. A pair that grows from likely to definite is reported again.
+- `allow` rules in `reuse-lens.config.json`, by item id or pattern.
+- `reuse-lens-baseline.json`, written by `--update-baseline`. It is keyed by item ids, so editing a known item keeps it known. A pair that grows from likely to definite is reported again.
 
 The config file is validated strictly: an unknown key or a missing reason is an error (exit 2), not silently ignored.
 
@@ -519,7 +519,7 @@ Known limits:
 | From | What | Change |
 |---|---|---|
 | `llm/src/anthropic.ts`, `types.ts` | Provider interface and Anthropic client with retry | Check the model name and API shape against current docs |
-| `llm/src/cache.ts` | Disk cache keyed by request hash | Store under `.reuse/` |
+| `llm/src/cache.ts` | Disk cache keyed by request hash | Store under `.reuse-lens/` |
 | `llm/test/providers.test.ts` | Fetch-mock test pattern | Adjust |
 
 **Carry over as practice:** the judge sees only the two snippets and the question, never the wider repo, and the default provider is "none".
@@ -539,27 +539,27 @@ The skill changed two parts of the plan:
 - **Default model:** `claude-opus-5-5`, configurable.
 
 Claude Code plugin (`plugin/`, with `.claude-plugin/marketplace.json` at the repo root):
-- **`reuse-before-writing` skill:** before writing a component, hook, utility, type or API call, run `reuse search` or read `.reuse/inventory.md`; then how to act on guard's findings.
-- **`/reuse:audit`:** user-invoked only; runs `reuse audit --format markdown` and summarises it.
+- **`reuse-before-writing` skill:** before writing a component, hook, utility, type or API call, run `reuse-lens search` or read `.reuse-lens/inventory.md`; then how to act on guard's findings.
+- **`/reuse-lens:audit`:** user-invoked only; runs `reuse-lens audit --format markdown` and summarises it.
 - **PostToolUse hook on Write, Edit and MultiEdit (`scripts/post-edit.mjs`):**
-  - In a git repo it runs `reuse guard` on uncommitted changes, so only new or changed items count. Outside git it checks the edited file.
+  - In a git repo it runs `reuse-lens guard` on uncommitted changes, so only new or changed items count. Outside git it checks the edited file.
   - It keeps only findings in the edited file and hands them to Claude through `hookSpecificOutput.additionalContext`, the documented channel for advisory feedback; Claude keeps working.
   - It always exits 0, and is silent when there is nothing to say or `reuse` is not installed.
-  - It finds `reuse` through `REUSE_BIN`, then the project's `node_modules/.bin`, then the PATH.
+  - It finds `reuse` through `REUSE_LENS_BIN`, then the project's `node_modules/.bin`, then the PATH.
 - `claude plugin validate` passes for the plugin and the marketplace.
 
 Other agents and CI:
 - **Codex and Cursor:** `integrations/AGENTS.md` and `integrations/cursor-rule.mdc` give the same instructions.
-- **GitHub Action (`action.yml`):** a composite action that fetches the base branch and runs `reuse guard --base origin/<base> --format github`. Optionally it writes the audit to the job summary. Inputs reach the scripts through environment variables, never inline, so a branch name cannot inject shell. `integrations/github-workflow.yml` shows the workflow.
+- **GitHub Action (`action.yml`):** a composite action that fetches the base branch and runs `reuse-lens guard --base origin/<base> --format github`. Optionally it writes the audit to the job summary. Inputs reach the scripts through environment variables, never inline, so a branch name cannot inject shell. `integrations/github-workflow.yml` shows the workflow.
 
 Judge (`src/judge/`), off by default:
-- **How to turn it on:** `judge.provider: "anthropic"` in `reuse.config.json`, or `--judge` per run. `--no-judge` overrides the config.
+- **How to turn it on:** `judge.provider: "anthropic"` in `reuse-lens.config.json`, or `--judge` per run. `--no-judge` overrides the config.
 - **What it is asked:** about "likely" findings in guard, and likely members of the listed clusters in audit, at most `judge.maxPairs` (20) per run.
 - **What it sees:** only the two items' source and the question. Items over 12,000 characters are skipped, not cut.
 - **What it answers:** `same`, `variant` or `different`, with a reason and, for the first two, a one-line suggestion (for example `<PricingCard title={planName} … />`).
 - **What it can change:** it can annotate a likely finding, or dismiss one it calls `different`. It never creates a finding or makes one block.
 - **Request settings:** structured output (`output_config.format` with a JSON schema) at `low` effort, with server-side refusal fallback (`fallbacks: "default"`). A refusal that survives becomes a recorded failure, not a crash.
-- **Cache:** answers are stored in `.reuse/judge/`, keyed by model and request, as plain JSON anyone can read.
+- **Cache:** answers are stored in `.reuse-lens/judge/`, keyed by model and request, as plain JSON anyone can read.
 - **Dry run:** `--judge-dry-run` prints the system prompt and every request, and sends nothing.
 
 Tests:
@@ -618,11 +618,13 @@ Agent pilot ([bench/agent.mjs](./bench/agent.mjs), [bench/agent/pilot.json](./be
 
 - **Hook only:** Claude wrote a copy in all three, and in its final answer said reuse had flagged it ("a 79% duplicate", "a definite duplicate (which fails CI)"), then deleted the copy or made it a one-line wrapper around the existing hook.
 - **Full plugin:** Claude tried the skill first in all three, but headless runs deny tools not in `--allowedTools`, so the skill was refused and Claude searched by hand with grep. This measured the skill's description, not its steps; `bench/agent.mjs` and `demo/run.sh` now allow the skill.
-- **Caveats:** one run each is a demo, not a rate. Claude Code transcripts leave out a hook's message, so the hook now writes what it said to `REUSE_HOOK_LOG` when that is set, and the benchmark counts from it.
+- **Caveats:** one run each is a demo, not a rate. Claude Code transcripts leave out a hook's message, so the hook now writes what it said to `REUSE_LENS_HOOK_LOG` when that is set, and the benchmark counts from it.
 
 Not done yet:
 - **Agent rebuild-rate benchmark:** 3 runs × 3 repos × 3 conditions (27 sessions, about $25), with the skill allowed and the hook log on. Deferred by the user.
-- **Name, publish and launch post:** the npm name is still open.
+- **Publish and launch post.**
+
+Name: **reuse-lens**, for the npm package, the command, the Claude Code plugin and the marketplace (`reuse` and `reuse-cli` were taken on npm, and a `reuse` command clashes with the REUSE licensing tool). The cache moved from `.reuse/` to `.reuse-lens/` for the same reason; the config and baseline files are `reuse-lens.config.json` and `reuse-lens-baseline.json`, and the hook's variables are `REUSE_LENS_BIN` and `REUSE_LENS_HOOK_LOG`. The `// reuse-ignore:` comment kept its short name. `npm pack` gives a 5-file, 159 kB package; installed from the tarball, `npx reuse-lens` runs and the hook finds it.
 
 
 ## What is left behind in repo-atlas

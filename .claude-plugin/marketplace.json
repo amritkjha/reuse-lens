@@ -1,12 +1,12 @@
 {
-  "name": "reuse-marketplace",
-  "description": "The reuse plugin: Claude reuses existing frontend code instead of rebuilding it",
+  "name": "reuse-lens",
+  "description": "reuse-lens: Claude reuses existing frontend code instead of rebuilding it",
   "owner": {
     "name": "Amrit Kumar Jha"
   },
   "plugins": [
     {
-      "name": "reuse",
+      "name": "reuse-lens",
       "source": "./plugin",
       "description": "Reuse existing frontend code instead of rebuilding it: inventory search before writing, guard after every edit"
     }

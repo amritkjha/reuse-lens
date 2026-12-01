@@ -1,5 +1,5 @@
-# .github/workflows/reuse.yml: run reuse guard on every pull request.
-name: reuse
+# .github/workflows/reuse-lens.yml: run reuse-lens guard on every pull request.
+name: reuse-lens
 on: pull_request
 
 jobs:
@@ -12,6 +12,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - uses: amritkjha/reuse-cli@v0 # placeholder until the repo and npm name are final
+      - uses: amritkjha/reuse-lens@v0.2.0 # a release tag
         with:
           audit: 'true'

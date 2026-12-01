@@ -18,7 +18,7 @@ const BUILT_IN_IGNORES = [
   '.vercel/',
   '.cache/',
   'storybook-static/',
-  '.reuse/',
+  '.reuse-lens/',
   '.DS_Store',
 ]
 

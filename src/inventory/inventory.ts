@@ -85,7 +85,7 @@ export function renderInventoryMarkdown(inventory: Inventory): string {
     '# Reuse inventory',
     '',
     'Exported components, hooks, utilities and types in this repo, most used first.',
-    'Before writing a new one, check here or run `reuse search "<words>"`, and reuse or extend what exists.',
+    'Before writing a new one, check here or run `reuse-lens search "<words>"`, and reuse or extend what exists.',
     '',
   ]
   for (const { kind, title } of SECTIONS) {

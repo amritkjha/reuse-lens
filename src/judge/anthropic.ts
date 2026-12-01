@@ -5,7 +5,7 @@ import type {
 import type { LLMProvider } from './provider.js'
 
 /**
- * The model the judge uses unless reuse.config.json names another. The
+ * The model the judge uses unless reuse-lens.config.json names another. The
  * questions are small classifications, so it runs at low effort.
  */
 export const DEFAULT_MODEL = 'claude-opus-5-5'

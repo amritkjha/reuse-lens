@@ -1,16 +1,22 @@
 {
-  "name": "reuse-cli",
+  "name": "reuse-lens",
   "version": "0.2.0",
-  "private": true,
   "description": "Finds components, hooks, utilities, fetch calls and types that agent-written frontend code rebuilds instead of reusing.",
   "type": "module",
   "license": "MIT",
   "author": "Amrit Kumar Jha",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amritkjha/reuse-lens.git"
+  },
+  "homepage": "https://github.com/amritkjha/reuse-lens#readme",
+  "bugs": "https://github.com/amritkjha/reuse-lens/issues",
+  "keywords": ["react", "nextjs", "duplicates", "code-reuse", "claude-code", "ai-agents", "lint", "ci"],
   "engines": {
     "node": ">=22"
   },
   "bin": {
-    "reuse": "./dist/bin.js"
+    "reuse-lens": "./dist/bin.js"
   },
   "files": [
     "dist"

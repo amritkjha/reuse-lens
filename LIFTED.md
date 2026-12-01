@@ -7,8 +7,8 @@ Record each lifted file here when it arrives, so later fixes in either repo can 
 | Stage | Here | From repo-atlas | Changes |
 |---|---|---|---|
 | 0 | `tsconfig.json` | `tsconfig.base.json`, `packages/core/tsconfig.json` | Merged into one file; includes config files |
-| 0 | `biome.json` | `biome.json` | Also ignores `.reuse` |
-| 0 | `.gitignore` | `.gitignore` | `.repo-intel/` replaced by `.reuse/` |
+| 0 | `biome.json` | `biome.json` | Also ignores `.reuse-lens` |
+| 0 | `.gitignore` | `.gitignore` | `.repo-intel/` replaced by `.reuse-lens/` |
 | 0 | `tsup.config.ts` | `packages/cli/tsup.config.ts` | Entry moved to `src/cli/bin.ts` |
 | 0 | `src/cli/bin.ts`, `src/cli/program.ts` | `packages/cli/src/bin.ts` | Split so tests can build the program without running it; commands replaced |
 | 1 | `src/discover/discover.ts` | `packages/core/src/pipeline/discover.ts` | Source and config files only; no per-file stat, hashing or line counts; sibling directories walked concurrently; more built-in ignores |

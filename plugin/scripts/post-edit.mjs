@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// PostToolUse hook: after Claude writes or edits a source file, run reuse guard
+// PostToolUse hook: after Claude writes or edits a source file, run reuse-lens guard
 // and tell Claude about rebuilds in that file. Advisory: it always exits 0, and
 // says nothing when there is nothing to say or reuse is not available.
 import { execFile } from 'node:child_process'
@@ -40,7 +40,7 @@ const findings = (report.findings ?? []).filter(
 )
 if (findings.length === 0) process.exit(0)
 
-const lines = [`reuse guard found existing code that ${rel} rebuilds:`]
+const lines = [`reuse-lens guard found existing code that ${rel} rebuilds:`]
 for (const f of findings.slice(0, MAX_FINDINGS)) {
   const m = f.matches.find((x) => x.allowed === undefined) ?? f.matches[0]
   const mark = f.tier === 'definite' ? '✗ definite' : '! likely'
@@ -53,7 +53,7 @@ for (const f of findings.slice(0, MAX_FINDINGS)) {
     )
 }
 if (findings.length > MAX_FINDINGS)
-  lines.push(`… and ${findings.length - MAX_FINDINGS} more; run reuse guard to see all.`)
+  lines.push(`… and ${findings.length - MAX_FINDINGS} more; run reuse-lens guard to see all.`)
 lines.push(
   'Definite findings fail CI: switch to the existing code and delete the copy. For likely ones, reuse the existing code if it fits.',
   'If a copy is deliberate, add `// reuse-ignore: <reason>` directly above its declaration.',
@@ -67,18 +67,18 @@ process.stdout.write(
 
 // Opt-in record of what the hook told Claude, for benchmarks: Claude Code's
 // transcripts do not include a hook's additionalContext.
-if (process.env.REUSE_HOOK_LOG) {
+if (process.env.REUSE_LENS_HOOK_LOG) {
   try {
     appendFileSync(
-      process.env.REUSE_HOOK_LOG,
+      process.env.REUSE_LENS_HOOK_LOG,
       `${JSON.stringify({ file: rel, findings: findings.length, message: lines.join('\n') })}\n`,
     )
   } catch {}
 }
 
-/** REUSE_BIN (a path or command), the project's own install, then the PATH. */
+/** REUSE_LENS_BIN (a path or command), the project's own install, then the PATH. */
 function findReuse(dir) {
-  const fromEnv = process.env.REUSE_BIN
+  const fromEnv = process.env.REUSE_LENS_BIN
   if (fromEnv) {
     return fromEnv.endsWith('.js') || fromEnv.endsWith('.mjs')
       ? { command: process.execPath, args: [fromEnv] }
@@ -88,13 +88,15 @@ function findReuse(dir) {
     dir,
     'node_modules',
     '.bin',
-    process.platform === 'win32' ? 'reuse.cmd' : 'reuse',
+    process.platform === 'win32' ? 'reuse-lens.cmd' : 'reuse-lens',
   )
   if (existsSync(local)) return { command: local, args: [] }
   const onPath = (process.env.PATH ?? '')
     .split(process.platform === 'win32' ? ';' : ':')
-    .some((p) => existsSync(join(p, process.platform === 'win32' ? 'reuse.cmd' : 'reuse')))
-  return onPath ? { command: 'reuse', args: [] } : undefined
+    .some((p) =>
+      existsSync(join(p, process.platform === 'win32' ? 'reuse-lens.cmd' : 'reuse-lens')),
+    )
+  return onPath ? { command: 'reuse-lens', args: [] } : undefined
 }
 
 function run(command, args, cwd) {

@@ -30,7 +30,7 @@ for (const e of events) {
 const raw = readFileSync(transcript, 'utf8')
 const hookMessages = raw
   .split('\n')
-  .filter((l) => l.includes('reuse guard found existing code')).length
+  .filter((l) => l.includes('reuse-lens guard found existing code')).length
 console.log(`hook messages seen in the transcript: ${hookMessages}`)
 
 const result = events.findLast((e) => e.type === 'result')
@@ -39,8 +39,8 @@ console.log(`result: ${result?.is_error ? 'error, ' : ''}${(result?.result ?? ''
 const status = execFileSync('git', ['status', '--short'], { cwd: app, encoding: 'utf8' }).trim()
 console.log(`files changed:\n${status || '(none)'}`)
 try {
-  const guard = execFileSync('reuse', ['guard', '--path', app], { cwd: app, encoding: 'utf8' })
-  console.log(`reuse guard afterwards:\n${guard.trim()}`)
+  const guard = execFileSync('reuse-lens', ['guard', '--path', app], { cwd: app, encoding: 'utf8' })
+  console.log(`reuse-lens guard afterwards:\n${guard.trim()}`)
 } catch (error) {
-  console.log(`reuse guard afterwards:\n${String(error.stdout ?? '').trim()}`)
+  console.log(`reuse-lens guard afterwards:\n${String(error.stdout ?? '').trim()}`)
 }

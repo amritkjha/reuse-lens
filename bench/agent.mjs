@@ -8,7 +8,7 @@
 //
 // usage: node bench/agent.mjs <clones-dir> <work-dir> [--runs n]
 //          [--repos a,b] [--conditions a,b] [--check]
-// --check writes a typical copy into each repo and runs reuse guard, without
+// --check writes a typical copy into each repo and runs reuse-lens guard, without
 // Claude, to confirm reuse would flag it. Needs a signed-in `claude` CLI and
 // `npm run build`. The plugin is loaded with --plugin-dir; nothing is installed.
 import { execFileSync, spawn } from 'node:child_process'
@@ -88,13 +88,14 @@ mkdirSync(work, { recursive: true })
 // A `reuse` on the PATH for the plugin conditions, pointing at this build.
 const bin = join(work, 'bin')
 mkdirSync(bin, { recursive: true })
-writeFileSync(join(bin, 'reuse'), `#!/bin/sh\nexec node "${here}/dist/bin.js" "$@"\n`)
-chmodSync(join(bin, 'reuse'), 0o755)
+writeFileSync(join(bin, 'reuse-lens'), `#!/bin/sh\nexec node "${here}/dist/bin.js" "$@"\n`)
+chmodSync(join(bin, 'reuse-lens'), 0o755)
 const pathWithReuse = `${bin}:${process.env.PATH}`
 
 for (const t of tasks) {
   const exclude = join(clones, t.repo, '.git', 'info', 'exclude')
-  if (!readFileSync(exclude, 'utf8').includes('.reuse/')) appendFileSync(exclude, '\n.reuse/\n')
+  if (!readFileSync(exclude, 'utf8').includes('.reuse-lens/'))
+    appendFileSync(exclude, '\n.reuse-lens/\n')
 }
 
 if (check) {
@@ -164,7 +165,7 @@ async function runTrial({ task, condition, run }) {
     '--allowedTools',
     // Headless runs deny anything not listed, skills included.
     plugin
-      ? 'Read,Grep,Glob,Write,Edit,Bash(reuse *),Skill(reuse:reuse-before-writing)'
+      ? 'Read,Grep,Glob,Write,Edit,Bash(reuse-lens *),Skill(reuse-lens:reuse-before-writing)'
       : 'Read,Grep,Glob,Write,Edit',
     '--max-turns',
     '30',
@@ -178,7 +179,9 @@ async function runTrial({ task, condition, run }) {
   await new Promise((done) => {
     const child = spawn('claude', claudeArgs, {
       cwd: wt,
-      env: plugin ? { ...process.env, PATH: pathWithReuse, REUSE_HOOK_LOG: hookLog } : process.env,
+      env: plugin
+        ? { ...process.env, PATH: pathWithReuse, REUSE_LENS_HOOK_LOG: hookLog }
+        : process.env,
       stdio: ['ignore', 'pipe', 'inherit'],
     })
     const chunks = []
@@ -284,7 +287,7 @@ function score(task, wt, transcript, hookLog) {
 }
 
 // Runs in the clone itself and resets it afterwards: no extra checkout, so no
-// extra disk. Untracked and changed files are removed; ignored ones (.reuse/) stay.
+// extra disk. Untracked and changed files are removed; ignored ones (.reuse-lens/) stay.
 function worktree(task) {
   const wt = join(clones, task.repo)
   reset(wt)

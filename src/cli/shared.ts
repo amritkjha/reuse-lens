@@ -19,7 +19,7 @@ export function indexOptions(flags: IndexFlags): IndexOptions {
 }
 
 export function reuseDir(root: string, flags: IndexFlags): string {
-  return flags.cacheDir !== undefined ? resolve(flags.cacheDir) : join(resolve(root), '.reuse')
+  return flags.cacheDir !== undefined ? resolve(flags.cacheDir) : join(resolve(root), '.reuse-lens')
 }
 
 /** Builds the index and prints the warnings every command should show. */

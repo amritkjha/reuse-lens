@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Audit benchmark: runs `reuse audit` and jscpd (three configurations) on each
+// Audit benchmark: runs `reuse-lens audit` and jscpd (three configurations) on each
 // cloned repo, and writes per-repo results plus a summary to bench/results/.
 //
 //   node bench/run.mjs <clones-dir> <work-dir> --round <n>

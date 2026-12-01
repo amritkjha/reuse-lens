@@ -5,7 +5,7 @@
       "dist",
       "node_modules",
       "fixtures",
-      ".reuse",
+      ".reuse-lens",
       "bench/**/*.local.json",
       "bench/**/*.local.html",
       "**/*.snap",

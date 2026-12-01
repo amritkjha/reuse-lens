@@ -1,4 +1,4 @@
-name: reuse guard
+name: reuse-lens guard
 description: Flag pull requests that rebuild existing components, hooks, utilities, types or API clients instead of reusing them
 author: Amrit Kumar Jha
 branding:
@@ -23,9 +23,9 @@ inputs:
     required: false
     default: 'false'
   package:
-    description: npm package to run, with an optional version (for example reuse-cli@0.2.0).
+    description: npm package to run, with an optional version (for example reuse-lens@0.2.0).
     required: false
-    default: reuse-cli
+    default: reuse-lens
 
 runs:
   using: composite
@@ -36,11 +36,11 @@ runs:
         BASE: ${{ inputs.base != '' && inputs.base || github.base_ref }}
       run: |
         if [ -z "$BASE" ]; then
-          echo "::error::reuse guard needs a base branch: run it on pull_request, or set the base input"
+          echo "::error::reuse-lens guard needs a base branch: run it on pull_request, or set the base input"
           exit 2
         fi
         git fetch --no-tags origin "+refs/heads/$BASE:refs/remotes/origin/$BASE"
-    - name: Run reuse guard
+    - name: Run reuse-lens guard
       shell: bash
       env:
         BASE: ${{ inputs.base != '' && inputs.base || github.base_ref }}

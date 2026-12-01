@@ -9,7 +9,7 @@ export const VERSION = '0.2.0'
 /** Builds the CLI. Kept separate from bin.ts so tests can inspect it without running it. */
 export function createProgram(): Command {
   const program = new Command()
-    .name('reuse')
+    .name('reuse-lens')
     .description(
       'Find components, hooks, utilities, fetch calls and types that new code rebuilds instead of reusing',
     )
@@ -17,13 +17,16 @@ export function createProgram(): Command {
 
   program
     .command('inventory')
-    .description('index what the repo already has and write it to .reuse/')
+    .description('index what the repo already has and write it to .reuse-lens/')
     .argument('[path]', 'repository root', '.')
     .option('--json', 'print the inventory as JSON to stdout')
     .option('--no-write', 'do not write inventory.json and inventory.md')
     .option('--top <n>', 'how many of the most-used items to list', '5')
     .option('--exclude <patterns...>', 'extra ignore patterns (gitignore syntax)')
-    .option('--cache-dir <dir>', 'where to keep the cache and inventory (default: <path>/.reuse)')
+    .option(
+      '--cache-dir <dir>',
+      'where to keep the cache and inventory (default: <path>/.reuse-lens)',
+    )
     .option('--no-cache', 'ignore the cache and do not write one')
     .option('--verbose', 'list unresolved imports and skipped files')
     .action(inventoryCommand)
@@ -38,7 +41,7 @@ export function createProgram(): Command {
     .option('--all', 'include items that are not exported')
     .option('--json', 'print results as JSON')
     .option('--exclude <patterns...>', 'extra ignore patterns (gitignore syntax)')
-    .option('--cache-dir <dir>', 'where to keep the cache (default: <path>/.reuse)')
+    .option('--cache-dir <dir>', 'where to keep the cache (default: <path>/.reuse-lens)')
     .option('--no-cache', 'ignore the cache and do not write one')
     .action(searchCommand)
 
@@ -58,11 +61,14 @@ export function createProgram(): Command {
     .option('--no-baseline', 'ignore the baseline file')
     .option('--update-baseline', 'record every current duplicate in the baseline file and exit')
     .option('--verbose', 'also show allowed and dismissed findings')
-    .option('--judge', 'ask the AI judge about likely findings (see judge in reuse.config.json)')
+    .option(
+      '--judge',
+      'ask the AI judge about likely findings (see judge in reuse-lens.config.json)',
+    )
     .option('--no-judge', 'do not use the AI judge, even if the config turns it on')
     .option('--judge-dry-run', 'print what the judge would be sent, and send nothing')
     .option('--exclude <patterns...>', 'extra ignore patterns (gitignore syntax)')
-    .option('--cache-dir <dir>', 'where to keep the cache (default: <path>/.reuse)')
+    .option('--cache-dir <dir>', 'where to keep the cache (default: <path>/.reuse-lens)')
     .option('--no-cache', 'ignore the cache and do not write one')
     .action(guardCommand)
 
@@ -79,7 +85,7 @@ export function createProgram(): Command {
     .option('--no-judge', 'do not use the AI judge, even if the config turns it on')
     .option('--judge-dry-run', 'print what the judge would be sent, and send nothing')
     .option('--exclude <patterns...>', 'extra ignore patterns (gitignore syntax)')
-    .option('--cache-dir <dir>', 'where to keep the cache (default: <path>/.reuse)')
+    .option('--cache-dir <dir>', 'where to keep the cache (default: <path>/.reuse-lens)')
     .option('--no-cache', 'ignore the cache and do not write one')
     .action(auditCommand)
 

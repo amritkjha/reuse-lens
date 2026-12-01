@@ -1,5 +1,5 @@
 {
-  "note": "Pilot, 1 run each, before two scorer fixes. Hook messages were not recorded: Claude Code transcripts omit a hook's additionalContext (bench/agent.mjs now sets REUSE_HOOK_LOG). In every full-plugin run the Skill call was denied, because headless runs deny tools that are not in --allowedTools; so 'full-plugin' here means the skill's description was visible and Claude searched by hand. bench/agent.mjs now allows the skill.",
+  "note": "Pilot, 1 run each, before two scorer fixes. Hook messages were not recorded: Claude Code transcripts omit a hook's additionalContext (bench/agent.mjs now sets REUSE_LENS_HOOK_LOG). In every full-plugin run the Skill call was denied, because headless runs deny tools that are not in --allowedTools; so 'full-plugin' here means the skill's description was visible and Claude searched by hand. bench/agent.mjs now allows the skill.",
   "runs": [
     {
       "repo": "cal.diy",
