@@ -1,0 +1,17 @@
+# .github/workflows/reuse.yml: run reuse guard on every pull request.
+name: reuse
+on: pull_request
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # guard diffs against the merge base, so it needs history
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: amritkjha/reuse-cli@v0 # placeholder until the repo and npm name are final
+        with:
+          audit: 'true'

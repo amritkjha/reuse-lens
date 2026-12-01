@@ -1,0 +1,5702 @@
+{
+  "8474ae3f1b": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/app-store/hitpay/components/KeyInput.tsx",
+      "start": 46,
+      "end": 184,
+      "name": "KeyField"
+    },
+    "b": {
+      "file": "packages/app-store/btcpayserver/components/KeyInput.tsx",
+      "start": 46,
+      "end": 184,
+      "name": "KeyField"
+    }
+  },
+  "5a308abe29": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/app-tests/constants/field-groups-pdf-layout.ts",
+      "start": 34,
+      "end": 39,
+      "name": "TFieldGroupsPdfCell"
+    },
+    "b": {
+      "file": "packages/lib/utils/geometry.ts",
+      "start": 15,
+      "end": 20,
+      "name": "PercentageBox"
+    }
+  },
+  "3dede3f06e": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/element/src/elbowArrow.ts",
+      "start": 2436,
+      "end": 2437,
+      "name": "gridAddressesEqual"
+    },
+    "b": {
+      "file": "packages/element/src/heading.ts",
+      "start": 61,
+      "end": 62,
+      "name": "compareHeading"
+    }
+  },
+  "49f1fef73c": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "charts/formbricks/cube/cube.js",
+      "start": 218,
+      "end": 246,
+      "name": "normalizeCaseInsensitiveFilter"
+    },
+    "b": {
+      "file": "docker/cube/cube.js",
+      "start": 218,
+      "end": 246,
+      "name": "normalizeCaseInsensitiveFilter"
+    }
+  },
+  "1796fa73b5": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts",
+      "start": 290,
+      "end": 302,
+      "name": "assignSingle"
+    },
+    "b": {
+      "file": "apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts",
+      "start": 307,
+      "end": 319,
+      "name": "assignSingle"
+    }
+  },
+  "2eaac6c42c": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/hooks/api/cmeks/types.ts",
+      "start": 192,
+      "end": 214,
+      "name": "SigningAlgorithm"
+    },
+    "b": {
+      "file": "backend/src/lib/crypto/sign/types.ts",
+      "start": 32,
+      "end": 59,
+      "name": "SigningAlgorithm"
+    }
+  },
+  "595ad55877": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/traces/components/TraceTimeline/components/Timeline/fns/compressionFromCollapsedGaps.ts",
+      "start": 4,
+      "end": 10,
+      "name": "CompressedGap"
+    },
+    "b": {
+      "file": "web/src/features/traces/components/TraceTimeline/components/Timeline/fns/buildTimeCompression.ts",
+      "start": 13,
+      "end": 19,
+      "name": "CompressedGap"
+    }
+  },
+  "41b341d010": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/notifications_v2/components/notification_update.tsx",
+      "start": 17,
+      "end": 31,
+      "name": "NotificationUpdate"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/features/notifications_v2/components/notification_quoted_update.tsx",
+      "start": 17,
+      "end": 31,
+      "name": "NotificationQuotedUpdate"
+    }
+  },
+  "8aafd509a4": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/website/src/components/mcp-copilot.tsx",
+      "start": 11,
+      "end": 47,
+      "name": "CodeBlock"
+    },
+    "b": {
+      "file": "apps/website/src/components/mcp-chatgpt.tsx",
+      "start": 10,
+      "end": 46,
+      "name": "CodeBlock"
+    }
+  },
+  "27b07553c1": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "endpoint",
+    "reason": "endpoint",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/api/links/[id]/transfer.ts",
+      "start": 34,
+      "end": 256,
+      "name": "handle"
+    },
+    "b": {
+      "file": "pages/api/teams/[teamId]/datarooms/[id]/permission-groups/[permissionGroupId].ts",
+      "start": 45,
+      "end": 468,
+      "name": "handle"
+    }
+  },
+  "e25e6c5b26": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "packages/blocks/src/auth/oauth/oauth-options.tsx",
+      "start": 11,
+      "end": 17,
+      "name": "TOAuthOption"
+    },
+    "b": {
+      "file": "packages/types/src/instance/auth.ts",
+      "start": 73,
+      "end": 79,
+      "name": "TOAuthOption"
+    }
+  },
+  "62ee898ec4": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "packages/ui/src/billing-plan.tsx",
+      "start": 18,
+      "end": 23,
+      "name": "BillingPlanHeader"
+    },
+    "b": {
+      "file": "apps/web/src/components/page-layout.tsx",
+      "start": 155,
+      "end": 163,
+      "name": "PageSectionHeader"
+    }
+  },
+  "757b0cdf96": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePoliciesStaging.generated.ts",
+      "start": 2512,
+      "end": 2517,
+      "name": "GiftCardEventBalanceFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 2533,
+      "end": 2538,
+      "name": "GiftCardEventBalanceFieldPolicy"
+    }
+  },
+  "3652ccccd7": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/services/routeBuilders/apiBuilder.server.ts",
+      "start": 1894,
+      "end": 1899,
+      "name": "WorkerActionTokenHandlerArgs"
+    },
+    "b": {
+      "file": "apps/webapp/app/v3/services/worker/workerActionTokenGate.server.ts",
+      "start": 25,
+      "end": 30,
+      "name": "WorkerActionTokenGateResult"
+    }
+  },
+  "bdb85ab797": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/object-permission/field-permission/field-permission.service.ts",
+      "start": 41,
+      "end": 49,
+      "name": "keyFrom"
+    },
+    "b": {
+      "file": "packages/twenty-front/src/modules/activities/emails/utils/getTimelineThreadChannelFilterKey.ts",
+      "start": 3,
+      "end": 8,
+      "name": "getTimelineThreadChannelFilterKey"
+    }
+  },
+  "076805cc94": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/permissions/link.ts",
+      "start": 7,
+      "end": 9,
+      "name": "hasLinkBillingAccess"
+    },
+    "b": {
+      "file": "src/permissions/board.ts",
+      "start": 11,
+      "end": 13,
+      "name": "hasBoardBillingAccess"
+    }
+  },
+  "2c50abf6ba": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/platform/enums/permissions.ts",
+      "start": 21,
+      "end": 24,
+      "name": "hasPermissions"
+    },
+    "b": {
+      "file": "packages/platform/utils/permissions.ts",
+      "start": 21,
+      "end": 24,
+      "name": "hasPermissions"
+    }
+  },
+  "7ec2d1e1bf": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/envelope/get-envelopes-by-ids.ts",
+      "start": 108,
+      "end": 130,
+      "name": "GetMultipleEnvelopeWhereInputOptions"
+    },
+    "b": {
+      "file": "packages/lib/server-only/envelope/get-envelopes-by-ids.ts",
+      "start": 10,
+      "end": 32,
+      "name": "GetEnvelopesByIdsOptions"
+    }
+  },
+  "3dff2b0716": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/math/src/vector.ts",
+      "start": 73,
+      "end": 82,
+      "name": "isVector"
+    },
+    "b": {
+      "file": "packages/math/src/point.ts",
+      "start": 89,
+      "end": 98,
+      "name": "isPoint"
+    }
+  },
+  "316f5fb008": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/ee/workflows/lib/runner/steps/if-else.ts",
+      "start": 17,
+      "end": 18,
+      "name": "isDataRef"
+    },
+    "b": {
+      "file": "packages/workflows/src/types/executable-checks.ts",
+      "start": 71,
+      "end": 72,
+      "name": "isDataRef"
+    }
+  },
+  "feda9f1678": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/app/api/v1/rules/serializers.ts",
+      "start": 75,
+      "end": 86,
+      "name": "serializeIntegrationArgs"
+    },
+    "b": {
+      "file": "apps/web/utils/action-item.ts",
+      "start": 367,
+      "end": 378,
+      "name": "getIntegrationArgsRecord"
+    }
+  },
+  "5e0264a4fb": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/services/pki-sync/chef/chef-pki-sync-types.ts",
+      "start": 32,
+      "end": 43,
+      "name": "SyncCertificatesResult"
+    },
+    "b": {
+      "file": "backend/src/services/pki-sync/aws-secrets-manager/aws-secrets-manager-pki-sync-types.ts",
+      "start": 33,
+      "end": 44,
+      "name": "SyncCertificatesResult"
+    }
+  },
+  "d66bd81565": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "hook",
+    "reason": "renamed",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/components/design-system/FloatingController/FloatingController.tsx",
+      "start": 56,
+      "end": 95,
+      "name": "useStableTriggerRef"
+    },
+    "b": {
+      "file": "web/src/components/design-system/ControlledDropdownMenu/ControlledDropdownMenu.tsx",
+      "start": 147,
+      "end": 186,
+      "name": "useStableTriggerRef"
+    }
+  },
+  "8358a9a3fc": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/notifications/containers/follow_request_container.js",
+      "start": 8,
+      "end": 16,
+      "name": "makeMapStateToProps"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/features/follow_requests/containers/account_authorize_container.js",
+      "start": 7,
+      "end": 15,
+      "name": "makeMapStateToProps"
+    }
+  },
+  "b23bafa6f7": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "packages/jobs/src/utils/generate-cron-tag.ts",
+      "start": 17,
+      "end": 30,
+      "name": "generateQuarterDailyCronTag"
+    },
+    "b": {
+      "file": "apps/worker/src/utils/generate-cron-tag.ts",
+      "start": 22,
+      "end": 35,
+      "name": "generateQuarterDailyCronTag"
+    }
+  },
+  "3841385f12": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "lib/redis-job-store.ts",
+      "start": 5,
+      "end": 5,
+      "name": "ExportJobStatus"
+    },
+    "b": {
+      "file": "lib/redis-download-job-store.ts",
+      "start": 5,
+      "end": 9,
+      "name": "DownloadJobStatus"
+    }
+  },
+  "2004b56632": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/admin/app/(all)/(home)/auth-helpers.tsx",
+      "start": 12,
+      "end": 18,
+      "name": "EErrorAlertType"
+    },
+    "b": {
+      "file": "apps/web/helpers/authentication.helper.tsx",
+      "start": 31,
+      "end": 37,
+      "name": "EErrorAlertType"
+    }
+  },
+  "0bacdbe1b4": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/lib/oauth/providers/zoom.ts",
+      "start": 26,
+      "end": 32,
+      "name": "ZoomOAuthClientConfig"
+    },
+    "b": {
+      "file": "apps/web/src/lib/oauth/providers/webex.ts",
+      "start": 22,
+      "end": 28,
+      "name": "WebexOAuthClientConfig"
+    }
+  },
+  "d9d20235d6": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 4864,
+      "end": 4869,
+      "name": "ProductMediaReorderFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 4834,
+      "end": 4839,
+      "name": "ProductMediaCreateFieldPolicy"
+    }
+  },
+  "57be326951": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/components/alerts/AlertMetricSparkline.tsx",
+      "start": 44,
+      "end": 52,
+      "name": "SparklineBlankState"
+    },
+    "b": {
+      "file": "apps/webapp/app/components/alerts/AlertListCells.tsx",
+      "start": 15,
+      "end": 23,
+      "name": "ActivityBlankState"
+    }
+  },
+  "514849a683": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "hook",
+    "reason": "renamed",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-front/src/modules/object-record/record-field/ui/meta-types/hooks/useMultiSelectFieldDisplay.ts",
+      "start": 11,
+      "end": 27,
+      "name": "useMultiSelectFieldDisplay"
+    },
+    "b": {
+      "file": "packages/twenty-front/src/modules/object-record/record-field/ui/meta-types/hooks/useArrayFieldDisplay.ts",
+      "start": 11,
+      "end": 26,
+      "name": "useArrayFieldDisplay"
+    }
+  },
+  "e8d8deca83": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "scripts/download-language-names.js",
+      "start": 21,
+      "end": 43,
+      "name": "downloadFile"
+    },
+    "b": {
+      "file": "scripts/download-country-names.js",
+      "start": 21,
+      "end": 43,
+      "name": "downloadFile"
+    }
+  },
+  "f579f10cae": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/app-store/zohocrm/lib/CrmService.ts",
+      "start": 35,
+      "end": 47,
+      "name": "toISO8601String"
+    },
+    "b": {
+      "file": "packages/app-store/zoho-bigin/lib/CrmService.ts",
+      "start": 324,
+      "end": 336,
+      "name": "toISO8601String"
+    }
+  },
+  "feba3fb9db": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/utils/geometry.ts",
+      "start": 8,
+      "end": 13,
+      "name": "Rect"
+    },
+    "b": {
+      "file": "apps/remix/app/components/general/envelope-editor/canvas/envelope-canvas-types.ts",
+      "start": 38,
+      "end": 43,
+      "name": "EnvelopeCanvasBox"
+    }
+  },
+  "a11e809f90": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "examples/with-script-in-browser/utils.ts",
+      "start": 11,
+      "end": 21,
+      "name": "resolvablePromise"
+    },
+    "b": {
+      "file": "packages/common/src/utils.ts",
+      "start": 476,
+      "end": 486,
+      "name": "resolvablePromise"
+    }
+  },
+  "353b766517": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/api/v2/organizations/[organizationId]/workspace-teams/types/workspace-teams.ts",
+      "start": 6,
+      "end": 20,
+      "name": "ZGetWorkspaceTeamsFilter"
+    },
+    "b": {
+      "file": "apps/web/modules/api/v2/management/responses/types/responses.ts",
+      "start": 5,
+      "end": 18,
+      "name": "ZGetResponsesFilter"
+    }
+  },
+  "2cf28c50dd": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/calendar/oauth-callback-helpers.ts",
+      "start": 215,
+      "end": 221,
+      "name": "extractAadstsCode"
+    },
+    "b": {
+      "file": "apps/web/utils/oauth/microsoft-oauth.ts",
+      "start": 1,
+      "end": 6,
+      "name": "extractAadstsCode"
+    }
+  },
+  "05c7130d93": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/hooks/api/kmip/types.ts",
+      "start": 4,
+      "end": 14,
+      "name": "KmipPermission"
+    },
+    "b": {
+      "file": "backend/src/ee/services/kmip/kmip-enum.ts",
+      "start": 1,
+      "end": 11,
+      "name": "KmipPermission"
+    }
+  },
+  "2847b558b7": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/sessions/LazyTraceRow.tsx",
+      "start": 118,
+      "end": 140,
+      "name": "observe"
+    },
+    "b": {
+      "file": "web/src/features/sessions/LazySessionTraceEventsRow.tsx",
+      "start": 83,
+      "end": 105,
+      "name": "observe"
+    }
+  },
+  "56b4f20a4d": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/collections/editor/details.tsx",
+      "start": 403,
+      "end": 405,
+      "name": "renderTagItem"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/features/account_edit/components/tag_search.tsx",
+      "start": 82,
+      "end": 84,
+      "name": "renderItem"
+    }
+  },
+  "e5a9316206": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "packages/jobs/scripts/list-bank-schedulers.ts",
+      "start": 4,
+      "end": 12,
+      "name": "SchedulerInfo"
+    },
+    "b": {
+      "file": "packages/jobs/scripts/delete-bank-schedulers.ts",
+      "start": 4,
+      "end": 12,
+      "name": "SchedulerInfo"
+    }
+  },
+  "af53bf2366": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "ee/features/workflows/pages/workflow-detail.tsx",
+      "start": 31,
+      "end": 53,
+      "name": "WorkflowStep"
+    },
+    "b": {
+      "file": "ee/features/workflows/components/step-list.tsx",
+      "start": 6,
+      "end": 28,
+      "name": "WorkflowStep"
+    }
+  },
+  "cbd511e817": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "packages/constants/src/auth/index.ts",
+      "start": 51,
+      "end": 57,
+      "name": "EPageTypes"
+    },
+    "b": {
+      "file": "apps/space/helpers/authentication.helper.tsx",
+      "start": 11,
+      "end": 17,
+      "name": "EPageTypes"
+    }
+  },
+  "d22d9df483": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/app/[locale]/invite/[urlId]/components/help/demo-cursor.tsx",
+      "start": 30,
+      "end": 168,
+      "name": "DemoCursor"
+    },
+    "b": {
+      "file": "apps/landing/src/components/home/how-it-works/demo-cursor.tsx",
+      "start": 36,
+      "end": 175,
+      "name": "DemoCursor"
+    }
+  },
+  "9fc1bd5546": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/extensions/views/EditManifestExtension/components/AppWebhooksDisplay/EventDeliveriesStatus.tsx",
+      "start": 5,
+      "end": 16,
+      "name": "mapDeliveryStatusToTextColor"
+    },
+    "b": {
+      "file": "src/extensions/views/EditManifestExtension/components/AppWebhooksDisplay/EventDeliveriesStatus.tsx",
+      "start": 18,
+      "end": 29,
+      "name": "mapDeliveryStatusToBorderColor"
+    }
+  },
+  "3c8e6a84ef": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "packages/cli-v3/src/entryPoints/managed-index-worker.ts",
+      "start": 33,
+      "end": 42,
+      "name": "safeSend"
+    },
+    "b": {
+      "file": "packages/cli-v3/src/entryPoints/dev-index-worker.ts",
+      "start": 38,
+      "end": 47,
+      "name": "safeSend"
+    }
+  },
+  "a8f3ca9a3c": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-website/src/app-preview/stage/window-geometry.ts",
+      "start": 6,
+      "end": 6,
+      "name": "ResizeCorner"
+    },
+    "b": {
+      "file": "packages/twenty-website/src/ui/CornerMarkers.tsx",
+      "start": 45,
+      "end": 45,
+      "name": "Corner"
+    }
+  },
+  "42d8d73bd3": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/app/(main)/websites/[websiteId]/sessions/SessionReplaysTable.tsx",
+      "start": 6,
+      "end": 11,
+      "name": "formatDuration"
+    },
+    "b": {
+      "file": "src/app/(main)/websites/[websiteId]/replays/ReplaysTable.tsx",
+      "start": 11,
+      "end": 16,
+      "name": "formatDuration"
+    }
+  },
+  "276f70c2a3": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/app-store/shimmervideo/lib/VideoApiAdapter.ts",
+      "start": 53,
+      "end": 58,
+      "name": "DailyVideoCallData"
+    },
+    "b": {
+      "file": "packages/types/VideoApiAdapter.d.ts",
+      "start": 12,
+      "end": 17,
+      "name": "VideoCallData"
+    }
+  },
+  "5e1c8a4270": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/document/get-stats.ts",
+      "start": 46,
+      "end": 53,
+      "name": "senderEmailIs"
+    },
+    "b": {
+      "file": "packages/lib/server-only/document/find-documents.ts",
+      "start": 102,
+      "end": 109,
+      "name": "senderEmailIs"
+    }
+  },
+  "da3d3a4668": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/Minimap/minimap-shared.chunk.ts",
+      "start": 44,
+      "end": 49,
+      "name": "MinimapViewport"
+    },
+    "b": {
+      "file": "packages/excalidraw/types.ts",
+      "start": 1543,
+      "end": 1548,
+      "name": "FrameNameBounds"
+    }
+  },
+  "45beb1f1d8": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "endpoint",
+    "reason": "endpoint",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/ee/data-retention/lib/api-client.ts",
+      "start": 47,
+      "end": 58,
+      "name": "listRetentionRuns"
+    },
+    "b": {
+      "file": "apps/web/modules/mcp/authorized-apps/lib/api-client.ts",
+      "start": 24,
+      "end": 26,
+      "name": "getAuthorizedMcpClients"
+    }
+  },
+  "342c17b35f": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/llms/sensitive-content.ts",
+      "start": 200,
+      "end": 205,
+      "name": "isRecord"
+    },
+    "b": {
+      "file": "apps/web/utils/logger.ts",
+      "start": 270,
+      "end": 274,
+      "name": "isPlainObject"
+    }
+  },
+  "8ce971af96": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/components/secret-rotations-v2/ViewSecretRotationV2GeneratedCredentials/ViewOpenRouterApiKeyRotationGeneratedCredentials.tsx",
+      "start": 10,
+      "end": 32,
+      "name": "ViewOpenRouterApiKeyRotationGeneratedCredentials"
+    },
+    "b": {
+      "file": "frontend/src/components/secret-rotations-v2/ViewSecretRotationV2GeneratedCredentials/ViewFireworksApiKeyRotationGeneratedCredentials.tsx",
+      "start": 9,
+      "end": 31,
+      "name": "ViewFireworksApiKeyRotationGeneratedCredentials"
+    }
+  },
+  "0aa96a43d7": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/in-app-agent/lib/inAppAgentActivity.ts",
+      "start": 11,
+      "end": 16,
+      "name": "InAppAgentConversationLatestRun"
+    },
+    "b": {
+      "file": "web/src/features/in-app-agent/lib/backgroundExecutionSession.ts",
+      "start": 35,
+      "end": 40,
+      "name": "BackgroundExecutionRunView"
+    }
+  },
+  "39096f25dc": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/explore/components/card.tsx",
+      "start": 23,
+      "end": 28,
+      "name": "SuggestionSource"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/api_types/suggestions.ts",
+      "start": 3,
+      "end": 8,
+      "name": "ApiSuggestionSourceJSON"
+    }
+  },
+  "4da27c8da5": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "packages/customers/src/enrichment/schema.ts",
+      "start": 103,
+      "end": 129,
+      "name": "VerifiedEnrichmentData"
+    },
+    "b": {
+      "file": "packages/customers/src/enrichment/schema.ts",
+      "start": 71,
+      "end": 97,
+      "name": "CustomerEnrichmentResult"
+    }
+  },
+  "66cb7a4d6d": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "lib/billing/team-plan-custom-messaging.ts",
+      "start": 78,
+      "end": 91,
+      "name": "teamPlanShowsLayoutUi"
+    },
+    "b": {
+      "file": "lib/billing/team-plan-custom-messaging.ts",
+      "start": 5,
+      "end": 18,
+      "name": "teamPlanAllowsCustomWelcomeAndCta"
+    }
+  },
+  "c6d2e539c8": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/account/auth-forms/auth-root.tsx",
+      "start": 162,
+      "end": 168,
+      "name": "AuthContainer"
+    },
+    "b": {
+      "file": "apps/web/components/account/auth-forms/common/container.tsx",
+      "start": 7,
+      "end": 13,
+      "name": "FormContainer"
+    }
+  },
+  "bea34fdd60": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/features/poll/components/vote-options.tsx",
+      "start": 7,
+      "end": 20,
+      "name": "VoteOption"
+    },
+    "b": {
+      "file": "apps/web/src/features/poll/components/event-card.tsx",
+      "start": 38,
+      "end": 51,
+      "name": "IconDescription"
+    }
+  },
+  "8e3fcd0916": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 3852,
+      "end": 3857,
+      "name": "OrderLineDiscountUpdateFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 3826,
+      "end": 3831,
+      "name": "OrderLineDeleteFieldPolicy"
+    }
+  },
+  "c0eb283d5a": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "internal-packages/observability-map/src/scan.ts",
+      "start": 964,
+      "end": 977,
+      "name": "rootCall"
+    },
+    "b": {
+      "file": "internal-packages/observability-map/src/mutations.ts",
+      "start": 132,
+      "end": 145,
+      "name": "rootCall"
+    }
+  },
+  "fd53f17171": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-apps/public/whatsapp/src/logic-functions/utils/build-whatsapp-attachment-filename.util.ts",
+      "start": 47,
+      "end": 60,
+      "name": "buildWhatsappAttachmentFilename"
+    },
+    "b": {
+      "file": "packages/twenty-apps/public/linkedin/src/logic-functions/utils/build-linkedin-attachment-filename.util.ts",
+      "start": 47,
+      "end": 60,
+      "name": "buildLinkedinAttachmentFilename"
+    }
+  },
+  "f4457424b7": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/queries/sql/events/getWebsiteEvents.ts",
+      "start": 9,
+      "end": 16,
+      "name": "getWebsiteEvents"
+    },
+    "b": {
+      "file": "src/queries/sql/replays/getSessionReplays.ts",
+      "start": 8,
+      "end": 15,
+      "name": "getSessionReplays"
+    }
+  },
+  "7f0dfe91b6": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/app-store/larkcalendar/lib/AppAccessToken.ts",
+      "start": 41,
+      "end": 45,
+      "name": "getValidAppKeys"
+    },
+    "b": {
+      "file": "packages/app-store/feishucalendar/lib/AppAccessToken.ts",
+      "start": 41,
+      "end": 45,
+      "name": "getValidAppKeys"
+    }
+  },
+  "1882e479bc": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/envelope/find-envelopes.ts",
+      "start": 67,
+      "end": 82,
+      "name": "recipientExists"
+    },
+    "b": {
+      "file": "packages/lib/server-only/document/find-documents.ts",
+      "start": 82,
+      "end": 97,
+      "name": "recipientExists"
+    }
+  },
+  "5e9f98b3a6": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "examples/with-script-in-browser/utils.ts",
+      "start": 58,
+      "end": 85,
+      "name": "debounce"
+    },
+    "b": {
+      "file": "packages/common/src/utils.ts",
+      "start": 168,
+      "end": 195,
+      "name": "debounce"
+    }
+  },
+  "284c4dff5c": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "packages/types/storage.ts",
+      "start": 239,
+      "end": 255,
+      "name": "ZUploadPublicFileRequest"
+    },
+    "b": {
+      "file": "packages/types/storage.ts",
+      "start": 187,
+      "end": 217,
+      "name": "ZUploadPrivateFileRequest"
+    }
+  },
+  "dda36e1cd6": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/app/(app)/[emailAccountId]/settings/digest-selection.ts",
+      "start": 34,
+      "end": 36,
+      "name": "setsAreEqual"
+    },
+    "b": {
+      "file": "apps/web/app/(app)/[emailAccountId]/mail/MailShell.tsx",
+      "start": 2520,
+      "end": 2522,
+      "name": "hasSameKeys"
+    }
+  },
+  "f9c8643e03": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/domains/certificates/cert-manager/ce/models/permissions/application-roles.ts",
+      "start": 40,
+      "end": 45,
+      "name": "ApplicationApprovalPolicyPermissionActions"
+    },
+    "b": {
+      "file": "frontend/src/context/ProjectPermissionContext/types.ts",
+      "start": 3,
+      "end": 8,
+      "name": "ProjectPermissionActions"
+    }
+  },
+  "70885c25ee": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "packages/shared/src/in-app-agent/server/persistence.ts",
+      "start": 1430,
+      "end": 1434,
+      "name": "getTextChunkRole"
+    },
+    "b": {
+      "file": "packages/shared/src/in-app-agent/server/eventCompaction.ts",
+      "start": 71,
+      "end": 75,
+      "name": "getTextChunkRole"
+    }
+  },
+  "3e9bbfbf63": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/video/index.tsx",
+      "start": 144,
+      "end": 150,
+      "name": "restoreVolume"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/features/audio/index.tsx",
+      "start": 46,
+      "end": 52,
+      "name": "restoreVolume"
+    }
+  },
+  "fbe6bea3e5": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/website/src/components/motion-primitives/morphing-dialog.tsx",
+      "start": 24,
+      "end": 29,
+      "name": "MorphingDialogContextType"
+    },
+    "b": {
+      "file": "apps/website/components/motion-primitives/morphing-dialog.tsx",
+      "start": 24,
+      "end": 29,
+      "name": "MorphingDialogContextType"
+    }
+  },
+  "e33949e299": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "endpoint",
+    "reason": "endpoint",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "lib/api/documents/process-document.ts",
+      "start": 31,
+      "end": 272,
+      "name": "processDocument"
+    },
+    "b": {
+      "file": "pages/api/teams/[teamId]/datarooms/[id]/permission-groups/[permissionGroupId].ts",
+      "start": 45,
+      "end": 468,
+      "name": "handle"
+    }
+  },
+  "e4dc4942aa": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "packages/utils/src/work-item-filters/configs/filters/shared.ts",
+      "start": 21,
+      "end": 27,
+      "name": "getSupportedDateOperators"
+    },
+    "b": {
+      "file": "packages/utils/src/rich-filters/factories/configs/properties/shared.ts",
+      "start": 50,
+      "end": 56,
+      "name": "getSupportedDateOperators"
+    }
+  },
+  "84972a8820": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/app/[locale]/(space)/(dashboard)/polls/polls-page.tsx",
+      "start": 91,
+      "end": 157,
+      "name": "PollsPagination"
+    },
+    "b": {
+      "file": "apps/web/src/app/[locale]/(space)/(dashboard)/home-page.tsx",
+      "start": 106,
+      "end": 172,
+      "name": "EventsPagination"
+    }
+  },
+  "b862ce96e4": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePoliciesStaging.generated.ts",
+      "start": 6217,
+      "end": 6267,
+      "name": "ShopFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 6271,
+      "end": 6321,
+      "name": "ShopFieldPolicy"
+    }
+  },
+  "4ac3672da3": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "packages/core/src/v3/auth/environment.ts",
+      "start": 23,
+      "end": 23,
+      "name": "RuntimeEnvironmentType"
+    },
+    "b": {
+      "file": "packages/plugins/src/auditLog.ts",
+      "start": 75,
+      "end": 75,
+      "name": "AuditLogEnvironmentType"
+    }
+  },
+  "605628bda2": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/front-component/constants/seed-project/list-companies/index.mjs",
+      "start": 1,
+      "end": 1,
+      "name": "Ji"
+    },
+    "b": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/front-component/constants/seed-project/hello-world/index.mjs",
+      "start": 1,
+      "end": 1,
+      "name": "mg"
+    }
+  },
+  "b33506aeef": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/app/(main)/settings/teams/[teamId]/TeamSettingsPage.tsx",
+      "start": 5,
+      "end": 11,
+      "name": "TeamSettingsPage"
+    },
+    "b": {
+      "file": "src/app/(main)/admin/teams/[teamId]/AdminTeamPage.tsx",
+      "start": 5,
+      "end": 11,
+      "name": "AdminTeamPage"
+    }
+  },
+  "42c998cf1d": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/web/lib/types/schedule.ts",
+      "start": 20,
+      "end": 27,
+      "name": "TravelSchedule"
+    },
+    "b": {
+      "file": "packages/types/schedule.d.ts",
+      "start": 22,
+      "end": 29,
+      "name": "TravelSchedule"
+    }
+  },
+  "f0679df021": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/trpc/server/envelope-router/attachment/delete-attachment.ts",
+      "start": 11,
+      "end": 32,
+      "name": "deleteAttachmentRoute"
+    },
+    "b": {
+      "file": "packages/trpc/server/document-router/attachment/delete-attachment.ts",
+      "start": 7,
+      "end": 38,
+      "name": "deleteAttachmentRoute"
+    }
+  },
+  "29e7195500": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "dev-docs/src/components/Homepage/index.tsx",
+      "start": 59,
+      "end": 71,
+      "name": "HomepageFeatures"
+    },
+    "b": {
+      "file": "dev-docs/src/components/Homepage/index.js",
+      "start": 51,
+      "end": 63,
+      "name": "HomepageFeatures"
+    }
+  },
+  "6ab184a88f": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/survey/lib/utils.ts",
+      "start": 151,
+      "end": 158,
+      "name": "anySurveyHasFilters"
+    },
+    "b": {
+      "file": "apps/web/lib/survey/utils.ts",
+      "start": 66,
+      "end": 73,
+      "name": "anySurveyHasFilters"
+    }
+  },
+  "2d64ce219d": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts",
+      "start": 347,
+      "end": 356,
+      "name": "parseInputDate"
+    },
+    "b": {
+      "file": "apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts",
+      "start": 354,
+      "end": 363,
+      "name": "parseInputDate"
+    }
+  },
+  "c36a6b5785": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "endpoint",
+    "reason": "endpoint",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/pages/pam/PamDataExplorerPage/use-data-explorer-session.ts",
+      "start": 57,
+      "end": 489,
+      "name": "useDataExplorerSession"
+    },
+    "b": {
+      "file": "frontend/src/hooks/api/mfaSession/queries.tsx",
+      "start": 12,
+      "end": 30,
+      "name": "useMfaSessionStatus"
+    }
+  },
+  "fbef3424b1": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/events/components/outlier-strip/lib/binning.ts",
+      "start": 296,
+      "end": 297,
+      "name": "toNumberOrNull"
+    },
+    "b": {
+      "file": "web/src/features/scores-chart-view/fns/binning/scoreOutlierBinning.ts",
+      "start": 69,
+      "end": 70,
+      "name": "toNumberOrNull"
+    }
+  },
+  "accd7a474a": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/ui/components/report_modal.jsx",
+      "start": 28,
+      "end": 36,
+      "name": "makeMapStateToProps"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/components/inline_account.jsx",
+      "start": 9,
+      "end": 17,
+      "name": "makeMapStateToProps"
+    }
+  },
+  "ec87142ad2": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "text",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/dashboard/src/components/inbox/inbox-empty.tsx",
+      "start": 48,
+      "end": 64,
+      "name": "InboxOtherEmpty"
+    },
+    "b": {
+      "file": "apps/dashboard/src/components/inbox/inbox-empty.tsx",
+      "start": 30,
+      "end": 46,
+      "name": "InboxConnectedEmpty"
+    }
+  },
+  "9343621de3": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "components/documents/export-visits-modal.tsx",
+      "start": 11,
+      "end": 16,
+      "name": "ExportStatus"
+    },
+    "b": {
+      "file": "components/datarooms/export-visits-modal.tsx",
+      "start": 10,
+      "end": 15,
+      "name": "ExportStatus"
+    }
+  },
+  "f908170ee2": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/space/helpers/file.helper.ts",
+      "start": 15,
+      "end": 20,
+      "name": "getFileURL"
+    },
+    "b": {
+      "file": "packages/utils/src/file.ts",
+      "start": 15,
+      "end": 20,
+      "name": "getFileURL"
+    }
+  },
+  "7594cbf109": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "component",
+    "reason": "renamed",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/app/[locale]/(space)/settings/billing/components/plan-card.tsx",
+      "start": 25,
+      "end": 32,
+      "name": "PlanCardHeadingDescription"
+    },
+    "b": {
+      "file": "apps/web/src/app/[locale]/(space)/settings/billing/components/plan-card.tsx",
+      "start": 78,
+      "end": 85,
+      "name": "PlanCardDescription"
+    }
+  },
+  "64830564b9": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 2493,
+      "end": 2499,
+      "name": "GiftCardDeletedFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 2473,
+      "end": 2479,
+      "name": "GiftCardCreatedFieldPolicy"
+    }
+  },
+  "2d7f6c0684": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "packages/cli-v3/src/entryPoints/managed-index-worker.ts",
+      "start": 71,
+      "end": 82,
+      "name": "importConfig"
+    },
+    "b": {
+      "file": "packages/cli-v3/src/entryPoints/dev-index-worker.ts",
+      "start": 76,
+      "end": 87,
+      "name": "importConfig"
+    }
+  },
+  "140c872a46": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-apps/public/meet/src/logic-functions/utils/escape-sql-like-pattern.util.ts",
+      "start": 1,
+      "end": 2,
+      "name": "escapeSqlLikePattern"
+    },
+    "b": {
+      "file": "packages/twenty-apps/public/linkedin/src/logic-functions/utils/escape-sql-like-pattern.util.ts",
+      "start": 1,
+      "end": 2,
+      "name": "escapeSqlLikePattern"
+    }
+  },
+  "feebd1919e": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/queries/sql/sessions/saveSessionLink.ts",
+      "start": 17,
+      "end": 22,
+      "name": "saveSessionLink"
+    },
+    "b": {
+      "file": "src/queries/sql/events/saveEvent.ts",
+      "start": 66,
+      "end": 71,
+      "name": "saveEvent"
+    }
+  },
+  "58dce951a1": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/app-store/larkcalendar/types/LarkCalendar.ts",
+      "start": 38,
+      "end": 61,
+      "name": "LarkEvent"
+    },
+    "b": {
+      "file": "packages/app-store/feishucalendar/types/FeishuCalendar.ts",
+      "start": 38,
+      "end": 61,
+      "name": "FeishuEvent"
+    }
+  },
+  "3694e22bbc": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/pdf/auto-place-fields.ts",
+      "start": 11,
+      "end": 16,
+      "name": "BoundingBox"
+    },
+    "b": {
+      "file": "apps/remix/app/components/general/envelope-editor/canvas/envelope-canvas-types.ts",
+      "start": 38,
+      "end": 43,
+      "name": "EnvelopeCanvasBox"
+    }
+  },
+  "4e89cc1a37": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/Stats/MultiDimension.tsx",
+      "start": 438,
+      "end": 469,
+      "name": "handleDragFinished"
+    },
+    "b": {
+      "file": "packages/excalidraw/components/Stats/Dimension.tsx",
+      "start": 287,
+      "end": 318,
+      "name": "handleDragFinished"
+    }
+  },
+  "bc59e4f1cd": {
+    "tool": "reuse",
+    "tier": "definite",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "charts/formbricks/cube/cube.js",
+      "start": 483,
+      "end": 491,
+      "name": "getAnswerKind"
+    },
+    "b": {
+      "file": "docker/cube/cube.js",
+      "start": 483,
+      "end": 491,
+      "name": "getAnswerKind"
+    }
+  },
+  "a25686de2f": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/features/webhooks/lib/dto/types.ts",
+      "start": 533,
+      "end": 550,
+      "name": "EventPayloadType"
+    },
+    "b": {
+      "file": "packages/features/webhooks/lib/sendPayload.ts",
+      "start": 81,
+      "end": 104,
+      "name": "EventPayloadType"
+    }
+  },
+  "1ddd11af16": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/ui/components/document/document-global-auth-action-select.tsx",
+      "start": 71,
+      "end": 121,
+      "name": "DocumentGlobalAuthActionTooltip"
+    },
+    "b": {
+      "file": "packages/ui/components/document/document-signature-settings-tooltip.tsx",
+      "start": 5,
+      "end": 55,
+      "name": "DocumentSignatureSettingsTooltip"
+    }
+  },
+  "373dd64d38": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/welcome-screen/WelcomeScreen.Hints.tsx",
+      "start": 24,
+      "end": 36,
+      "name": "ToolbarHint"
+    },
+    "b": {
+      "file": "packages/excalidraw/components/welcome-screen/WelcomeScreen.Center.tsx",
+      "start": 91,
+      "end": 109,
+      "name": "Center"
+    }
+  },
+  "25accf3645": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/organization/usage/components/usage-view.tsx",
+      "start": 232,
+      "end": 240,
+      "name": "UsageView"
+    },
+    "b": {
+      "file": "apps/web/modules/ee/data-retention/components/query-client-provider.tsx",
+      "start": 7,
+      "end": 10,
+      "name": "DataRetentionQueryClientProvider"
+    }
+  },
+  "62c97e23b3": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/actions/settings.ts",
+      "start": 150,
+      "end": 169,
+      "name": "updateSensitiveDataPolicyAction"
+    },
+    "b": {
+      "file": "apps/web/utils/actions/drive.ts",
+      "start": 49,
+      "end": 61,
+      "name": "updateFilingPromptAction"
+    }
+  },
+  "bd03e1f39e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/services/integration-auth/integration-app-list.ts",
+      "start": 739,
+      "end": 756,
+      "name": "getAppsSupabase"
+    },
+    "b": {
+      "file": "backend/src/services/integration-auth/integration-app-list.ts",
+      "start": 761,
+      "end": 775,
+      "name": "getAppsCheckly"
+    }
+  },
+  "4ea4235989": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/v4-migration/V4MigrationChecklist.tsx",
+      "start": 443,
+      "end": 501,
+      "name": "V4MigrationOtelSection"
+    },
+    "b": {
+      "file": "web/src/features/v4-migration/V4MigrationChecklist.tsx",
+      "start": 506,
+      "end": 572,
+      "name": "V4MigrationCustomInstrumentationSection"
+    }
+  },
+  "e6c24397db": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/actions/mutes.js",
+      "start": 49,
+      "end": 66,
+      "name": "expandMutes"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/actions/accounts.js",
+      "start": 543,
+      "end": 559,
+      "name": "expandFollowRequests"
+    }
+  },
+  "8f4ebe9e1d": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/dashboard/src/components/display-name.tsx",
+      "start": 28,
+      "end": 93,
+      "name": "DisplayName"
+    },
+    "b": {
+      "file": "apps/dashboard/src/components/change-email.tsx",
+      "start": 28,
+      "end": 91,
+      "name": "ChangeEmail"
+    }
+  },
+  "a2741567c8": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/datarooms/[id]/groups/[groupId]/links.tsx",
+      "start": 12,
+      "end": 45,
+      "name": "DataroomGroupLinksPage"
+    },
+    "b": {
+      "file": "pages/datarooms/[id]/groups/[groupId]/group-analytics.tsx",
+      "start": 9,
+      "end": 37,
+      "name": "DataroomGroupPage"
+    }
+  },
+  "19d9556e91": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/issues/issue-detail/issue-activity/activity/actions/priority.tsx",
+      "start": 16,
+      "end": 39,
+      "name": "IssuePriorityActivity"
+    },
+    "b": {
+      "file": "apps/web/components/issues/issue-detail/issue-activity/activity/actions/attachment.tsx",
+      "start": 16,
+      "end": 39,
+      "name": "IssueAttachmentActivity"
+    }
+  },
+  "8940e49dc4": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "packages/translations/src/prompt.ts",
+      "start": 165,
+      "end": 197,
+      "name": "buildSystem"
+    },
+    "b": {
+      "file": "packages/translations/src/prompt.ts",
+      "start": 209,
+      "end": 237,
+      "name": "buildPostSystem"
+    }
+  },
+  "37924c5f68": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePoliciesStaging.generated.ts",
+      "start": 2104,
+      "end": 2108,
+      "name": "EventDeliveryAttemptCountableConnectionFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 307,
+      "end": 311,
+      "name": "AppCountableConnectionFieldPolicy"
+    }
+  },
+  "a556a8f5c0": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "contentlayer.config.js",
+      "start": 39,
+      "end": 65,
+      "name": "Guide"
+    },
+    "b": {
+      "file": "contentlayer.config.js",
+      "start": 104,
+      "end": 126,
+      "name": "Author"
+    }
+  },
+  "d78359c8c2": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "packages/trigger-sdk/src/v3/shared.ts",
+      "start": 2215,
+      "end": 2260,
+      "name": "transformBatchItemsStreamForWait"
+    },
+    "b": {
+      "file": "packages/trigger-sdk/src/v3/shared.ts",
+      "start": 2267,
+      "end": 2315,
+      "name": "transformBatchByTaskItemsStream"
+    }
+  },
+  "60aec5bf1b": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/flat-connection-provider/utils/from-connection-provider-entity-to-flat-connection-provider.util.ts",
+      "start": 6,
+      "end": 26,
+      "name": "fromConnectionProviderEntityToFlatConnectionProvider"
+    },
+    "b": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/flat-agent-chat-channel-role/utils/from-agent-chat-channel-role-entity-to-flat-agent-chat-channel-role.util.ts",
+      "start": 6,
+      "end": 26,
+      "name": "fromAgentChatChannelRoleEntityToFlatAgentChatChannelRole"
+    }
+  },
+  "87230fb1e4": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/app/(main)/websites/[websiteId]/search-console/SearchConsolePage.tsx",
+      "start": 241,
+      "end": 257,
+      "name": "SearchConsolePlaceholder"
+    },
+    "b": {
+      "file": "src/app/(main)/websites/[websiteId]/google-ads/GoogleAdsPage.tsx",
+      "start": 366,
+      "end": 382,
+      "name": "GoogleAdsPlaceholder"
+    }
+  },
+  "43f8eada04": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/web/components/apps/btcpayserver/Setup.tsx",
+      "start": 35,
+      "end": 71,
+      "name": "BTCPaySetupCallback"
+    },
+    "b": {
+      "file": "apps/web/components/apps/alby/Setup.tsx",
+      "start": 27,
+      "end": 66,
+      "name": "AlbySetupCallback"
+    }
+  },
+  "15c6e438b5": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "literals",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/email/templates/organisation-leave.tsx",
+      "start": 19,
+      "end": 65,
+      "name": "OrganisationLeaveEmailTemplate"
+    },
+    "b": {
+      "file": "packages/email/templates/organisation-join.tsx",
+      "start": 19,
+      "end": 65,
+      "name": "OrganisationJoinEmailTemplate"
+    }
+  },
+  "183937ea27": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/element/src/bounds.ts",
+      "start": 427,
+      "end": 441,
+      "name": "_isRectanguloidElement"
+    },
+    "b": {
+      "file": "packages/element/src/typeChecks.ts",
+      "start": 184,
+      "end": 202,
+      "name": "isBindableElement"
+    }
+  },
+  "1d99f0e11a": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "fields",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/app/api/internal/api-keys/serializers.ts",
+      "start": 21,
+      "end": 27,
+      "name": "TApiKeyRow"
+    },
+    "b": {
+      "file": "apps/web/app/api/internal/api-keys/serializers.ts",
+      "start": 8,
+      "end": 14,
+      "name": "TApiKeyResource"
+    }
+  },
+  "0321e300c0": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/actions/assistant-chat.ts",
+      "start": 25,
+      "end": 50,
+      "name": "confirmAssistantEmailAction"
+    },
+    "b": {
+      "file": "apps/web/utils/actions/assistant-chat.ts",
+      "start": 52,
+      "end": 69,
+      "name": "confirmAssistantCreateRule"
+    }
+  },
+  "62584bce39": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/db/migrations/20260123144431_add-identity-project-creation-rate-limits.ts",
+      "start": 22,
+      "end": 37,
+      "name": "down"
+    },
+    "b": {
+      "file": "backend/src/db/migrations/20240530044702_universal-text-in-secret-sharing.ts",
+      "start": 20,
+      "end": 33,
+      "name": "down"
+    }
+  },
+  "dbac94bd20": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/in-app-agent/components/useSmoothStreamingMessages.ts",
+      "start": 634,
+      "end": 646,
+      "name": "areToolApprovalsEqual"
+    },
+    "b": {
+      "file": "web/src/features/annotation-queues/components/AnnotationQueueSetupForm.tsx",
+      "start": 51,
+      "end": 59,
+      "name": "sameIds"
+    }
+  },
+  "bf2f5369f1": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/explore/tags.jsx",
+      "start": 22,
+      "end": 64,
+      "name": "Tags"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/features/explore/links.jsx",
+      "start": 23,
+      "end": 79,
+      "name": "Links"
+    }
+  },
+  "d47843ee8a": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/dashboard/src/components/chat/chat-invalidation.ts",
+      "start": 82,
+      "end": 85,
+      "name": "invalidateInbox"
+    },
+    "b": {
+      "file": "apps/dashboard/src/components/chat/chat-invalidation.ts",
+      "start": 13,
+      "end": 17,
+      "name": "invalidateCustomers"
+    }
+  },
+  "fb336f66fd": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "hook",
+    "reason": "similar",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "lib/swr/use-dataroom.ts",
+      "start": 164,
+      "end": 188,
+      "name": "useDataroomDocuments"
+    },
+    "b": {
+      "file": "lib/swr/use-dataroom.ts",
+      "start": 71,
+      "end": 92,
+      "name": "useDataroomLinks"
+    }
+  },
+  "9c075449e5": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/workspace-notifications/sidebar/loader.tsx",
+      "start": 9,
+      "end": 26,
+      "name": "NotificationsLoader"
+    },
+    "b": {
+      "file": "apps/web/components/ui/loader/cycle-module-list-loader.tsx",
+      "start": 9,
+      "end": 41,
+      "name": "CycleModuleListLayoutLoader"
+    }
+  },
+  "a5b550f564": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "packages/emails/src/templates/event-rsvp-confirmation.tsx",
+      "start": 141,
+      "end": 164,
+      "name": "sendEventRsvpConfirmationEmail"
+    },
+    "b": {
+      "file": "packages/emails/src/templates/account-deletion-scheduled.tsx",
+      "start": 127,
+      "end": 149,
+      "name": "sendAccountDeletionScheduledEmail"
+    }
+  },
+  "e4e82953e4": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePoliciesStaging.generated.ts",
+      "start": 6001,
+      "end": 6005,
+      "name": "ShippingMethodChannelListingUpdateFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 6055,
+      "end": 6059,
+      "name": "ShippingMethodChannelListingUpdateFieldPolicy"
+    }
+  },
+  "cc3c333f82": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "app/(marketing)/blog/[...slug]/page.tsx",
+      "start": 22,
+      "end": 31,
+      "name": "getPostFromParams"
+    },
+    "b": {
+      "file": "app/(marketing)/[...slug]/page.tsx",
+      "start": 19,
+      "end": 28,
+      "name": "getPageFromParams"
+    }
+  },
+  "4d18bf68e3": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "internal-packages/emails/emails/mfa-enabled.tsx",
+      "start": 19,
+      "end": 61,
+      "name": "Email"
+    },
+    "b": {
+      "file": "internal-packages/emails/emails/cli-login-authorized.tsx",
+      "start": 30,
+      "end": 81,
+      "name": "Email"
+    }
+  },
+  "65d2a6f9b6": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/flat-view-field-group/utils/from-destroy-view-field-group-input-to-flat-view-field-group-or-throw.util.ts",
+      "start": 16,
+      "end": 42,
+      "name": "fromDestroyViewFieldGroupInputToFlatViewFieldGroupOrThrow"
+    },
+    "b": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/flat-page-layout-tab/utils/from-destroy-page-layout-tab-input-to-flat-page-layout-tab-or-throw.util.ts",
+      "start": 19,
+      "end": 46,
+      "name": "fromDestroyPageLayoutTabInputToFlatPageLayoutTabOrThrow"
+    }
+  },
+  "8583a17115": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "scripts/seed/index.ts",
+      "start": 55,
+      "end": 69,
+      "name": "batchInsertSessions"
+    },
+    "b": {
+      "file": "scripts/seed/index.ts",
+      "start": 87,
+      "end": 101,
+      "name": "batchInsertEventData"
+    }
+  },
+  "789be2ce81": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "subset",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/features/booking-audit/lib/service/BookingAuditTaskConsumer.ts",
+      "start": 44,
+      "end": 54,
+      "name": "BookingAudit"
+    },
+    "b": {
+      "file": "packages/features/booking-audit/lib/repository/IBookingAuditRepository.ts",
+      "start": 43,
+      "end": 55,
+      "name": "BookingAudit"
+    }
+  },
+  "cb8540e3b0": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/user/assert-user-not-disabled.ts",
+      "start": 58,
+      "end": 72,
+      "name": "getUserDisabledStatus"
+    },
+    "b": {
+      "file": "packages/lib/server-only/user/get-user-by-id.ts",
+      "start": 9,
+      "end": 31,
+      "name": "getUserById"
+    }
+  },
+  "475ce3075d": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/TTDDialog/utils/mermaidError.ts",
+      "start": 100,
+      "end": 101,
+      "name": "escapeRegExp"
+    },
+    "b": {
+      "file": "packages/excalidraw/components/TTDDialog/utils/mermaidAutoFix.ts",
+      "start": 64,
+      "end": 65,
+      "name": "escapeRegExp"
+    }
+  },
+  "bc77202be1": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "packages/types/surveys/types.ts",
+      "start": 1490,
+      "end": 1530,
+      "name": "validateMatrixElement"
+    },
+    "b": {
+      "file": "packages/types/surveys/types.ts",
+      "start": 1436,
+      "end": 1461,
+      "name": "validateElementChoices"
+    }
+  },
+  "b4fc141f3d": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/voice/transcript.ts",
+      "start": 69,
+      "end": 71,
+      "name": "normalizeTurnText"
+    },
+    "b": {
+      "file": "apps/web/utils/snippets/match-snippets.ts",
+      "start": 50,
+      "end": 52,
+      "name": "snippetPreview"
+    }
+  },
+  "94146386bb": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/db/migrations/20251008220303_relay-gateway-health-alarm.ts",
+      "start": 5,
+      "end": 16,
+      "name": "up"
+    },
+    "b": {
+      "file": "backend/src/db/migrations/20251002113756_add-gateway-pam-key.ts",
+      "start": 5,
+      "end": 11,
+      "name": "up"
+    }
+  },
+  "6fcce4ab90": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/audit-logs/server/auditedQuery.ts",
+      "start": 101,
+      "end": 114,
+      "name": "scoreRefs"
+    },
+    "b": {
+      "file": "web/src/features/audit-logs/server/auditedQuery.ts",
+      "start": 87,
+      "end": 98,
+      "name": "observationRefs"
+    }
+  },
+  "dfc7e2710e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "literals",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/selectors/index.js",
+      "start": 122,
+      "end": 125,
+      "name": "makeGetReport"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/selectors/index.js",
+      "start": 117,
+      "end": 120,
+      "name": "makeGetNotification"
+    }
+  },
+  "859f8fb29b": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/dashboard/src/components/tables/transactions/empty-states.tsx",
+      "start": 30,
+      "end": 45,
+      "name": "NoTransactions"
+    },
+    "b": {
+      "file": "apps/dashboard/src/components/inbox/inbox-empty.tsx",
+      "start": 30,
+      "end": 46,
+      "name": "InboxConnectedEmpty"
+    }
+  },
+  "36776c4c9b": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/view/domains/[domain]/[slug]/index.tsx",
+      "start": 47,
+      "end": 51,
+      "name": "DataroomLinkData"
+    },
+    "b": {
+      "file": "pages/view/[linkId]/index.tsx",
+      "start": 47,
+      "end": 51,
+      "name": "DataroomLinkData"
+    }
+  },
+  "f77fd12957": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/account/auth-forms/reset-password.tsx",
+      "start": 30,
+      "end": 34,
+      "name": "TResetPasswordFormValues"
+    },
+    "b": {
+      "file": "apps/space/components/account/auth-forms/password.tsx",
+      "start": 32,
+      "end": 36,
+      "name": "TPasswordFormValues"
+    }
+  },
+  "da2393c840": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "packages/emails/src/templates/space-invite.tsx",
+      "start": 93,
+      "end": 116,
+      "name": "sendSpaceInviteEmail"
+    },
+    "b": {
+      "file": "packages/emails/src/templates/account-deletion-scheduled.tsx",
+      "start": 127,
+      "end": 149,
+      "name": "sendAccountDeletionScheduledEmail"
+    }
+  },
+  "05f648097b": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "renamed",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/graphql/typePoliciesStaging.generated.ts",
+      "start": 4005,
+      "end": 4009,
+      "name": "PageDeleteFieldPolicy"
+    },
+    "b": {
+      "file": "src/graphql/typePolicies.generated.ts",
+      "start": 4048,
+      "end": 4052,
+      "name": "PageCreateFieldPolicy"
+    }
+  },
+  "a2ce42fce7": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "app/(marketing)/blog/page.tsx",
+      "start": 12,
+      "end": 69,
+      "name": "BlogPage"
+    },
+    "b": {
+      "file": "app/(docs)/guides/page.tsx",
+      "start": 14,
+      "end": 65,
+      "name": "GuidesPage"
+    }
+  },
+  "19980c8b82": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.vercel.tsx",
+      "start": 79,
+      "end": 82,
+      "name": "safeJsonParse"
+    },
+    "b": {
+      "file": "packages/redis-worker/src/mollifier/schemas.ts",
+      "start": 84,
+      "end": 86,
+      "name": "deserialiseSnapshot"
+    }
+  },
+  "8d9e84a88e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-front/src/modules/settings/data-model/fields/forms/currency/components/SettingsDataModelFieldCurrencySettingsFormCard.tsx",
+      "start": 18,
+      "end": 50,
+      "name": "SettingsDataModelFieldCurrencySettingsFormCard"
+    },
+    "b": {
+      "file": "packages/twenty-front/src/modules/settings/data-model/fields/forms/address/components/SettingsDataModelFieldAddressSettingsFormCard.tsx",
+      "start": 17,
+      "end": 48,
+      "name": "SettingsDataModelFieldAddressSettingsFormCard"
+    }
+  },
+  "16f22442a8": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "hook",
+    "reason": "similar",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/components/hooks/queries/useWebsiteExpandedMetricsQuery.ts",
+      "start": 16,
+      "end": 47,
+      "name": "useWebsiteExpandedMetricsQuery"
+    },
+    "b": {
+      "file": "src/components/hooks/queries/useWebsiteStatsQuery.ts",
+      "start": 21,
+      "end": 35,
+      "name": "useWebsiteStatsQuery"
+    }
+  },
+  "03c33542ef": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/web/lib/video/[uid]/getServerSideProps.ts",
+      "start": 76,
+      "end": 93,
+      "name": "shouldEnableTranscriptionButton"
+    },
+    "b": {
+      "file": "apps/web/lib/video/[uid]/getServerSideProps.ts",
+      "start": 29,
+      "end": 46,
+      "name": "shouldEnableRecordButton"
+    }
+  },
+  "bdeeeef9b2": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "subset",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/document/delete-document.ts",
+      "start": 19,
+      "end": 24,
+      "name": "DeleteDocumentOptions"
+    },
+    "b": {
+      "file": "packages/lib/server-only/document/cancel-document.ts",
+      "start": 17,
+      "end": 23,
+      "name": "CancelDocumentOptions"
+    }
+  },
+  "e6953f2247": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "subset",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/element/src/types.ts",
+      "start": 152,
+      "end": 159,
+      "name": "ImageCrop"
+    },
+    "b": {
+      "file": "packages/excalidraw/types.ts",
+      "start": 1543,
+      "end": 1548,
+      "name": "FrameNameBounds"
+    }
+  },
+  "10504d547e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "fields",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/ee/billing/lib/organization-billing.ts",
+      "start": 1821,
+      "end": 1826,
+      "name": "TSetupCheckoutUpgradeResult"
+    },
+    "b": {
+      "file": "apps/web/app/api/internal/organizations/[organizationId]/billing/serializers.ts",
+      "start": 44,
+      "end": 49,
+      "name": "TBillingSetupCheckoutUpgradeResource"
+    }
+  },
+  "ed735e9db8": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/email-account-client.ts",
+      "start": 67,
+      "end": 84,
+      "name": "getOutlookAndAccessTokenForEmail"
+    },
+    "b": {
+      "file": "apps/web/utils/email-account-client.ts",
+      "start": 12,
+      "end": 28,
+      "name": "getGmailClientForEmail"
+    }
+  },
+  "7949c48fab": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "hook",
+    "reason": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/hooks/api/pam/mutations.tsx",
+      "start": 83,
+      "end": 99,
+      "name": "useUpdatePamFolder"
+    },
+    "b": {
+      "file": "frontend/src/hooks/api/projectTemplates/mutations.tsx",
+      "start": 27,
+      "end": 43,
+      "name": "useUpdateProjectTemplate"
+    }
+  },
+  "22ca0d6b9e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "packages/shared/src/features/memberships/projectMembershipRepository.ts",
+      "start": 43,
+      "end": 56,
+      "name": "createProjectMembership"
+    },
+    "b": {
+      "file": "packages/shared/src/features/memberships/projectMembershipRepository.ts",
+      "start": 59,
+      "end": 76,
+      "name": "findOrCreateProjectMembership"
+    }
+  },
+  "0b0e89d268": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/actions/blocks.js",
+      "start": 15,
+      "end": 26,
+      "name": "fetchBlocks"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/actions/accounts.js",
+      "start": 510,
+      "end": 520,
+      "name": "fetchFollowRequests"
+    }
+  },
+  "9f3c6c7011": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/dashboard/src/components/invoice/form-context.tsx",
+      "start": 69,
+      "end": 212,
+      "name": "recurringConfigSchema"
+    },
+    "b": {
+      "file": "apps/api/src/schemas/invoice-recurring.ts",
+      "start": 35,
+      "end": 299,
+      "name": "createInvoiceRecurringSchema"
+    }
+  },
+  "49dbf7a858": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/datarooms/[id]/settings/introduction.tsx",
+      "start": 9,
+      "end": 40,
+      "name": "Introduction"
+    },
+    "b": {
+      "file": "pages/datarooms/[id]/analytics/audit-log.tsx",
+      "start": 10,
+      "end": 59,
+      "name": "DataroomAuditLogPage"
+    }
+  },
+  "5d426db0e5": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/space/app/root.tsx",
+      "start": 53,
+      "end": 70,
+      "name": "Layout"
+    },
+    "b": {
+      "file": "apps/admin/app/root.tsx",
+      "start": 44,
+      "end": 59,
+      "name": "Layout"
+    }
+  },
+  "d0a95e3ea6": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/features/space/mutations.ts",
+      "start": 108,
+      "end": 119,
+      "name": "updateSpaceShared"
+    },
+    "b": {
+      "file": "apps/web/src/features/space/mutations.ts",
+      "start": 64,
+      "end": 80,
+      "name": "updateSpace"
+    }
+  },
+  "c3c786fcb8": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/translations/useCachedLocales.tsx",
+      "start": 18,
+      "end": 30,
+      "name": "readStoredLocales"
+    },
+    "b": {
+      "file": "src/extensions/installed-apps-snapshot.ts",
+      "start": 12,
+      "end": 20,
+      "name": "readInstalledAppsSnapshot"
+    }
+  },
+  "2cad749226": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "contentlayer.config.js",
+      "start": 128,
+      "end": 142,
+      "name": "Page"
+    },
+    "b": {
+      "file": "contentlayer.config.js",
+      "start": 104,
+      "end": 126,
+      "name": "Author"
+    }
+  },
+  "9f4df6745c": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/routes/storybook.design-engineer-test.$scenario/mockTrace.ts",
+      "start": 738,
+      "end": 756,
+      "name": "exceptionFromError"
+    },
+    "b": {
+      "file": "apps/webapp/app/v3/eventRepository/common.server.ts",
+      "start": 117,
+      "end": 148,
+      "name": "createExceptionPropertiesFromError"
+    }
+  },
+  "dc4dca7554": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "fields",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-front/src/generated-metadata/schema.ts",
+      "start": 772,
+      "end": 777,
+      "name": "ApplicationExportApplication"
+    },
+    "b": {
+      "file": "packages/twenty-client-sdk/src/metadata/generated/schema.ts",
+      "start": 596,
+      "end": 601,
+      "name": "ApplicationExportApplication"
+    }
+  },
+  "732af949e3": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "hook",
+    "reason": "similar",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/components/hooks/queries/useWebsiteEventsSeriesQuery.ts",
+      "start": 6,
+      "end": 32,
+      "name": "useWebsiteEventsSeriesQuery"
+    },
+    "b": {
+      "file": "src/components/hooks/queries/useSessionDataPropertiesQuery.ts",
+      "start": 7,
+      "end": 47,
+      "name": "useSessionDataPropertiesQuery"
+    }
+  },
+  "ce060d0b9e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/testing/src/lib/bookingScenario/expects.ts",
+      "start": 645,
+      "end": 673,
+      "name": "expectBrokenIntegrationEmails"
+    },
+    "b": {
+      "file": "packages/testing/src/lib/bookingScenario/expects.ts",
+      "start": 841,
+      "end": 860,
+      "name": "expectAwaitingPaymentEmails"
+    }
+  },
+  "e998653780": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "apps/remix/app/routes/_recipient+/sign.$token+/_index.tsx",
+      "start": 408,
+      "end": 422,
+      "name": "SigningPage"
+    },
+    "b": {
+      "file": "apps/remix/app/routes/_recipient+/d.$token+/_index.tsx",
+      "start": 211,
+      "end": 225,
+      "name": "DirectTemplatePage"
+    }
+  },
+  "4580c417a8": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/element/src/shape.ts",
+      "start": 1393,
+      "end": 1395,
+      "name": "med"
+    },
+    "b": {
+      "file": "packages/math/src/point.ts",
+      "start": 184,
+      "end": 186,
+      "name": "pointCenter"
+    }
+  },
+  "e08e2b12fc": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/app/lib/templates.ts",
+      "start": 4136,
+      "end": 4269,
+      "name": "understandLowEngagement"
+    },
+    "b": {
+      "file": "apps/web/app/lib/templates.ts",
+      "start": 3530,
+      "end": 3748,
+      "name": "identifySignUpBarriers"
+    }
+  },
+  "389451cf56": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/app/api/mobile/otps/summary.ts",
+      "start": 102,
+      "end": 120,
+      "name": "normalizeThreads"
+    },
+    "b": {
+      "file": "apps/web/app/api/mobile/all-inboxes/summary.ts",
+      "start": 155,
+      "end": 175,
+      "name": "normalizeThreads"
+    }
+  },
+  "15bed43eba": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "endpoint",
+    "reason": "endpoint",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/ee/services/secret-rotation-v2/gcp-service-account-key/gcp-service-account-key-rotation-fns.ts",
+      "start": 49,
+      "end": 275,
+      "name": "gcpServiceAccountKeyRotationFactory"
+    },
+    "b": {
+      "file": "backend/src/ee/services/secret-rotation-v2/open-router-api-key/open-router-api-key-rotation-fns.ts",
+      "start": 42,
+      "end": 191,
+      "name": "openRouterApiKeyRotationFactory"
+    }
+  },
+  "c71d8e588c": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "fields",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/batch-actions/components/AddObservationsToDatasetDialog/types.ts",
+      "start": 40,
+      "end": 45,
+      "name": "DatasetInfo"
+    },
+    "b": {
+      "file": "web/src/features/datasets/utils/datasetItemUtils.ts",
+      "start": 30,
+      "end": 35,
+      "name": "DatasetSchema"
+    }
+  },
+  "e8251e3491": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/actions/timelines.js",
+      "start": 157,
+      "end": 157,
+      "name": "expandPublicTimeline"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/actions/timelines.js",
+      "start": 158,
+      "end": 158,
+      "name": "expandCommunityTimeline"
+    }
+  },
+  "7415d97167": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/dashboard/src/components/mcp-setup-instructions.tsx",
+      "start": 247,
+      "end": 284,
+      "name": "ZedSetupInstructions"
+    },
+    "b": {
+      "file": "apps/dashboard/src/components/mcp-setup-instructions.tsx",
+      "start": 84,
+      "end": 128,
+      "name": "ChatGPTSetupInstructions"
+    }
+  },
+  "bf71c07266": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/settings/webhooks/index.tsx",
+      "start": 185,
+      "end": 202,
+      "name": "EmptyState"
+    },
+    "b": {
+      "file": "pages/settings/tags.tsx",
+      "start": 336,
+      "end": 354,
+      "name": "EmptyState"
+    }
+  },
+  "a86696be24": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/app/(all)/[workspaceSlug]/(settings)/settings/projects/[projectId]/features/intake/page.tsx",
+      "start": 24,
+      "end": 63,
+      "name": "FeaturesIntakeSettingsPage"
+    },
+    "b": {
+      "file": "apps/web/app/(all)/[workspaceSlug]/(settings)/settings/projects/[projectId]/features/cycles/page.tsx",
+      "start": 24,
+      "end": 63,
+      "name": "FeaturesCyclesSettingsPage"
+    }
+  },
+  "c2125f3b8d": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/lib/datetime/format.ts",
+      "start": 188,
+      "end": 198,
+      "name": "calendarDayNumber"
+    },
+    "b": {
+      "file": "apps/web/src/lib/datetime/utils.ts",
+      "start": 25,
+      "end": 35,
+      "name": "getCalendarDate"
+    }
+  },
+  "6efb5a484a": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/customers/components/CustomerBulkDeleteDialog/CustomerBulkDeleteDialog.tsx",
+      "start": 18,
+      "end": 72,
+      "name": "CustomerBulkDeleteDialog"
+    },
+    "b": {
+      "file": "src/components/DeleteFilterTabDialog/DeleteFilterTabDialog.tsx",
+      "start": 18,
+      "end": 71,
+      "name": "DeleteFilterTabDialog"
+    }
+  },
+  "b73b3d984e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "contentlayer.config.js",
+      "start": 67,
+      "end": 102,
+      "name": "Post"
+    },
+    "b": {
+      "file": "contentlayer.config.js",
+      "start": 104,
+      "end": 126,
+      "name": "Author"
+    }
+  },
+  "be4d6d91e7": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/mcp/tools/format/environments.ts",
+      "start": 45,
+      "end": 54,
+      "name": "environmentLabelForPreview"
+    },
+    "b": {
+      "file": "apps/webapp/app/mcp/tools/format/environments.ts",
+      "start": 56,
+      "end": 65,
+      "name": "environmentLabelForAgent"
+    }
+  },
+  "0a56189102": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "hook",
+    "reason": "similar",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-front/src/modules/object-record/record-field/ui/meta-types/hooks/useLinksField.ts",
+      "start": 15,
+      "end": 40,
+      "name": "useLinksField"
+    },
+    "b": {
+      "file": "packages/twenty-front/src/modules/object-record/record-field/ui/meta-types/hooks/useFullNameField.ts",
+      "start": 14,
+      "end": 43,
+      "name": "useFullNameField"
+    }
+  },
+  "2278b0b870": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "subset",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/queries/sql/events/getEventDataEvents.ts",
+      "start": 8,
+      "end": 14,
+      "name": "WebsiteEventData"
+    },
+    "b": {
+      "file": "src/lib/types.ts",
+      "start": 214,
+      "end": 218,
+      "name": "PropertyMetric"
+    }
+  },
+  "c0fcb707e6": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/web/app/(use-page-wrapper)/settings/(settings-layout)/SettingsLayoutAppDirClient.tsx",
+      "start": 381,
+      "end": 393,
+      "name": "BackButtonInSidebar"
+    },
+    "b": {
+      "file": "apps/web/modules/troubleshooter/components/TroubleshooterSidebar.tsx",
+      "start": 11,
+      "end": 26,
+      "name": "BackButtonInSidebar"
+    }
+  },
+  "0bb1f2b1f4": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/api/v1/examples/07-remove-a-recipient.ts",
+      "start": 5,
+      "end": 26,
+      "name": "main"
+    },
+    "b": {
+      "file": "packages/api/v1/examples/04-remove-a-field.ts",
+      "start": 5,
+      "end": 26,
+      "name": "main"
+    }
+  },
+  "9a99523cda": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/element/src/binding.ts",
+      "start": 3025,
+      "end": 3033,
+      "name": "isFixedPoint"
+    },
+    "b": {
+      "file": "packages/math/src/segment.ts",
+      "start": 40,
+      "end": 46,
+      "name": "isLineSegment"
+    }
+  },
+  "4c868be50f": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/app/api/internal/languages/lib/operations.ts",
+      "start": 65,
+      "end": 65,
+      "name": "operationLog"
+    },
+    "b": {
+      "file": "apps/web/app/api/internal/ai-translations/lib/operations.ts",
+      "start": 45,
+      "end": 45,
+      "name": "operationLog"
+    }
+  },
+  "93582a891e": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/app/(app)/[emailAccountId]/mail/thread-list-behavior.ts",
+      "start": 152,
+      "end": 168,
+      "name": "scrollElementIntoContainer"
+    },
+    "b": {
+      "file": "packages/mail-ui/src/MailboxSurface.tsx",
+      "start": 317,
+      "end": 333,
+      "name": "scrollElementIntoContainer"
+    }
+  },
+  "ab992b6ad7": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/pages/agent-vault/AgentVaultSessionsPage/components/SessionMachineIdentityField.tsx",
+      "start": 53,
+      "end": 56,
+      "name": "isNoUniversalAuthError"
+    },
+    "b": {
+      "file": "frontend/src/helpers/mfaSession.ts",
+      "start": 31,
+      "end": 36,
+      "name": "isMfaLockoutError"
+    }
+  },
+  "4aedb42189": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/batch-exports/components/BatchExportsSettingsPage.tsx",
+      "start": 6,
+      "end": 30,
+      "name": "BatchExportsSettingsPage"
+    },
+    "b": {
+      "file": "web/src/ee/features/audit-log-viewer/AuditLogsSettingsPage.tsx",
+      "start": 7,
+      "end": 46,
+      "name": "AuditLogsSettingsPage"
+    }
+  },
+  "3ddef6b201": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/actions/favourites.js",
+      "start": 13,
+      "end": 29,
+      "name": "fetchFavouritedStatuses"
+    },
+    "b": {
+      "file": "app/javascript/mastodon/actions/bookmarks.js",
+      "start": 13,
+      "end": 29,
+      "name": "fetchBookmarkedStatuses"
+    }
+  },
+  "a3f45dccbf": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "type",
+    "reason": "subset",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "packages/insights/src/content/prompts/slots.ts",
+      "start": 24,
+      "end": 33,
+      "name": "OverdueSlot"
+    },
+    "b": {
+      "file": "packages/insights/src/content/prompts/slots.ts",
+      "start": 38,
+      "end": 43,
+      "name": "DraftSlot"
+    }
+  },
+  "03f01038cf": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/api/teams/[teamId]/datarooms/[id]/faqs/index.ts",
+      "start": 5,
+      "end": 10,
+      "name": "handler"
+    },
+    "b": {
+      "file": "pages/api/teams/[teamId]/datarooms/[id]/faqs/[faqId].ts",
+      "start": 5,
+      "end": 10,
+      "name": "handler"
+    }
+  },
+  "fcc2e9f19b": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "renamed",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/issues/workspace-draft/draft-issue-properties.tsx",
+      "start": 69,
+      "end": 72,
+      "name": "handleEventPropagation"
+    },
+    "b": {
+      "file": "packages/blocks/src/work-item-properties/properties-overflow-menu.tsx",
+      "start": 26,
+      "end": 29,
+      "name": "swallowRowEvent"
+    }
+  },
+  "2f62eecfe4": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/lib/safe-action/server.ts",
+      "start": 188,
+      "end": 201,
+      "name": "optionalUserActionClient"
+    },
+    "b": {
+      "file": "apps/web/src/lib/safe-action/server.ts",
+      "start": 164,
+      "end": 182,
+      "name": "authActionClient"
+    }
+  },
+  "1b7bea4cff": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/products/index.tsx",
+      "start": 65,
+      "end": 78,
+      "name": "ProductUpdate"
+    },
+    "b": {
+      "file": "src/customerTypes/index.tsx",
+      "start": 37,
+      "end": 45,
+      "name": "CustomerTypeDetails"
+    }
+  },
+  "04068c7ad8": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "component",
+    "reason": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "app/(docs)/guides/[...slug]/page.tsx",
+      "start": 85,
+      "end": 117,
+      "name": "GuidePage"
+    },
+    "b": {
+      "file": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "start": 83,
+      "end": 107,
+      "name": "DocPage"
+    }
+  },
+  "acb692f136": {
+    "tool": "reuse",
+    "tier": "likely",
+    "kind": "utility",
+    "reason": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/models/api-key.server.ts",
+      "start": 850,
+      "end": 858,
+      "name": "rootApiKeyAuditFields"
+    },
+    "b": {
+      "file": "apps/webapp/app/models/api-key.server.ts",
+      "start": 860,
+      "end": 872,
+      "name": "additionalApiKeyAuditFields"
+    }
+  },
+  "037feb1826": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/api/v2/src/platform/event-types/event-types_2024_04_15/services/event-types.service.ts",
+      "start": 106,
+      "end": 118
+    },
+    "b": {
+      "file": "apps/api/v2/src/platform/event-types/event-types_2024_06_14/services/event-types.service.ts",
+      "start": 221,
+      "end": 233
+    }
+  },
+  "3db4148c43": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/ui/primitives/document-flow/field-items-advanced-settings/checkbox-field.tsx",
+      "start": 244,
+      "end": 261
+    },
+    "b": {
+      "file": "packages/ui/primitives/document-flow/field-items-advanced-settings/radio-field.tsx",
+      "start": 180,
+      "end": 197
+    }
+  },
+  "79e22d5060": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/charts/charts.bar.ts",
+      "start": 79,
+      "end": 114
+    },
+    "b": {
+      "file": "packages/excalidraw/charts/charts.line.ts",
+      "start": 106,
+      "end": 141
+    }
+  },
+  "c352563cc2": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/survey/lib/element-presets.ts",
+      "start": 23,
+      "end": 34
+    },
+    "b": {
+      "file": "apps/web/modules/survey/lib/element-presets.ts",
+      "start": 38,
+      "end": 49
+    }
+  },
+  "6c80cd8416": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/outlook/thread.ts",
+      "start": 194,
+      "end": 206
+    },
+    "b": {
+      "file": "apps/web/utils/outlook/thread.ts",
+      "start": 230,
+      "end": 242
+    }
+  },
+  "e980ab41f9": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/ee/routes/v1/secret-version-router.ts",
+      "start": 28,
+      "end": 45
+    },
+    "b": {
+      "file": "backend/src/server/routes/v1/dashboard-router.ts",
+      "start": 2114,
+      "end": 2131
+    }
+  },
+  "8dfd36e91c": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/scores-chart-view/fns/scoreChartConfig.ts",
+      "start": 202,
+      "end": 215
+    },
+    "b": {
+      "file": "web/src/features/scores-chart-view/fns/scoreChartConfig.ts",
+      "start": 313,
+      "end": 325
+    }
+  },
+  "9a66777d13": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/notifications_v2/components/notification_follow.tsx",
+      "start": 12,
+      "end": 22
+    },
+    "b": {
+      "file": "app/javascript/mastodon/features/notifications_v2/components/notification_reblog.tsx",
+      "start": 6,
+      "end": 16
+    }
+  },
+  "fdbbf83cf3": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/dashboard/src/components/invoice-actions.tsx",
+      "start": 104,
+      "end": 120
+    },
+    "b": {
+      "file": "apps/dashboard/src/components/tables/invoices/actions-menu.tsx",
+      "start": 182,
+      "end": 197
+    }
+  },
+  "adf9f829cd": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/api/teams/[teamId]/invitations/index.ts",
+      "start": 21,
+      "end": 36
+    },
+    "b": {
+      "file": "pages/api/teams/[teamId]/invitations/index.ts",
+      "start": 67,
+      "end": 82
+    }
+  },
+  "b82453829a": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/inbox/modals/create-modal/create-root.tsx",
+      "start": 72,
+      "end": 77
+    },
+    "b": {
+      "file": "apps/web/components/issues/issue-modal/form.tsx",
+      "start": 110,
+      "end": 116
+    }
+  },
+  "fc56534867": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/features/scheduled-event/data.ts",
+      "start": 356,
+      "end": 377
+    },
+    "b": {
+      "file": "apps/web/src/features/scheduled-event/data.ts",
+      "start": 402,
+      "end": 423
+    }
+  },
+  "45ea118e85": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/attributes/fixtures.ts",
+      "start": 138,
+      "end": 154
+    },
+    "b": {
+      "file": "src/attributes/fixtures.ts",
+      "start": 877,
+      "end": 893
+    }
+  },
+  "ec819ffa1e": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "app/api/posts/[postId]/route.ts",
+      "start": 69,
+      "end": 81
+    },
+    "b": {
+      "file": "app/api/users/[userId]/route.ts",
+      "start": 38,
+      "end": 50
+    }
+  },
+  "181726ea17": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "internal-packages/run-engine/src/engine/index.ts",
+      "start": 2763,
+      "end": 2793
+    },
+    "b": {
+      "file": "internal-packages/run-engine/src/engine/systems/waitpointSystem.ts",
+      "start": 1436,
+      "end": 1467
+    }
+  },
+  "7dc65e7353": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/ai/ai-chat/resolvers/agent-chat-history.resolver.ts",
+      "start": 25,
+      "end": 40
+    },
+    "b": {
+      "file": "packages/twenty-server/src/engine/metadata-modules/ai/ai-chat/resolvers/workspace-setup-chat.resolver.ts",
+      "start": 23,
+      "end": 38
+    }
+  },
+  "2a6c1c7dae": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/app/api/admin/websites/contract.generated.ts",
+      "start": 95,
+      "end": 114
+    },
+    "b": {
+      "file": "src/app/api/links/[linkId]/contract.generated.ts",
+      "start": 232,
+      "end": 251
+    }
+  },
+  "82ae120fba": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/features/flags/features.repository.integration-test.ts",
+      "start": 229,
+      "end": 243
+    },
+    "b": {
+      "file": "packages/features/flags/features.repository.integration-test.ts",
+      "start": 836,
+      "end": 850
+    }
+  },
+  "0f6c54e559": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/template/get-template-by-direct-link-token.ts",
+      "start": 61,
+      "end": 74
+    },
+    "b": {
+      "file": "packages/lib/utils/templates.ts",
+      "start": 54,
+      "end": 67
+    }
+  },
+  "d71a644f57": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/icons.tsx",
+      "start": 1519,
+      "end": 1529
+    },
+    "b": {
+      "file": "packages/excalidraw/components/icons.tsx",
+      "start": 1535,
+      "end": 1545
+    }
+  },
+  "fc3aca0c0c": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/app/(app)/workspaces/[workspaceId]/settings/workspace/integrations/google-sheets/components/AddIntegrationModal.tsx",
+      "start": 350,
+      "end": 364
+    },
+    "b": {
+      "file": "apps/web/app/(app)/workspaces/[workspaceId]/settings/workspace/integrations/notion/components/AddIntegrationModal.tsx",
+      "start": 403,
+      "end": 417
+    }
+  },
+  "a93fd884a7": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/drive/providers/google.ts",
+      "start": 110,
+      "end": 123
+    },
+    "b": {
+      "file": "apps/web/utils/drive/providers/microsoft.ts",
+      "start": 110,
+      "end": 123
+    }
+  },
+  "1118f623fd": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/services/signer/signer-service.ts",
+      "start": 1334,
+      "end": 1340
+    },
+    "b": {
+      "file": "backend/src/services/signer/signer-service.ts",
+      "start": 1348,
+      "end": 1354
+    }
+  },
+  "72ad5337b9": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/events/components/outlier-strip/EventsOutlierStrip.tsx",
+      "start": 310,
+      "end": 323
+    },
+    "b": {
+      "file": "web/src/features/scores-chart-view/components/ScoresOutlierStrip.tsx",
+      "start": 229,
+      "end": 242
+    }
+  },
+  "cb777c78a3": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/features/audio/index.tsx",
+      "start": 364,
+      "end": 376
+    },
+    "b": {
+      "file": "app/javascript/mastodon/features/audio/index.tsx",
+      "start": 376,
+      "end": 388
+    }
+  },
+  "a295cc85b6": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/api/src/mcp/tools/categories.ts",
+      "start": 48,
+      "end": 56
+    },
+    "b": {
+      "file": "apps/api/src/mcp/tools/invoice-products.ts",
+      "start": 57,
+      "end": 65
+    }
+  },
+  "53bf806476": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "components/links/link-sheet/og-section.tsx",
+      "start": 55,
+      "end": 64
+    },
+    "b": {
+      "file": "pages/datarooms/[id]/branding/index.tsx",
+      "start": 438,
+      "end": 447
+    }
+  },
+  "0cc8d7f8d9": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/common/empty-state.tsx",
+      "start": 37,
+      "end": 50
+    },
+    "b": {
+      "file": "apps/web/components/project/empty-state.tsx",
+      "start": 38,
+      "end": 51
+    }
+  },
+  "2475e7a22a": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/landing/src/app/[locale]/(main)/(seo)/scheduling-for/assistants/page.tsx",
+      "start": 46,
+      "end": 80
+    },
+    "b": {
+      "file": "apps/landing/src/app/[locale]/(main)/(seo)/scheduling-for/legal/page.tsx",
+      "start": 46,
+      "end": 80
+    }
+  },
+  "612d2b8def": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/discounts/fixtures.ts",
+      "start": 314,
+      "end": 337
+    },
+    "b": {
+      "file": "src/discounts/fixtures.ts",
+      "start": 350,
+      "end": 373
+    }
+  },
+  "664f09be00": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "app/api/posts/[postId]/route.ts",
+      "start": 14,
+      "end": 25
+    },
+    "b": {
+      "file": "app/api/posts/[postId]/route.ts",
+      "start": 44,
+      "end": 55
+    }
+  },
+  "83fedc9ff8": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts",
+      "start": 1413,
+      "end": 1437
+    },
+    "b": {
+      "file": "apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts",
+      "start": 1501,
+      "end": 1525
+    }
+  },
+  "5e81f54ad3": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/workspace-manager/dev-seeder/core/utils/seed-metadata-entities.util.ts",
+      "start": 236,
+      "end": 251
+    },
+    "b": {
+      "file": "packages/twenty-server/src/engine/workspace-manager/dev-seeder/core/utils/seed-metadata-entities.util.ts",
+      "start": 316,
+      "end": 331
+    }
+  },
+  "b5ad675ef6": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/app/api/boards/[boardId]/shares/contract.generated.ts",
+      "start": 646,
+      "end": 662
+    },
+    "b": {
+      "file": "src/app/api/teams/[teamId]/contract.generated.ts",
+      "start": 355,
+      "end": 371
+    }
+  },
+  "9c8faed04f": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/web/playwright/fixtures/users.ts",
+      "start": 542,
+      "end": 549
+    },
+    "b": {
+      "file": "apps/web/playwright/fixtures/users.ts",
+      "start": 654,
+      "end": 661
+    }
+  },
+  "8688d43218": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/lib/server-only/auth/find-passkeys.ts",
+      "start": 59,
+      "end": 71
+    },
+    "b": {
+      "file": "packages/trpc/server/admin-router/find-email-domains.ts",
+      "start": 80,
+      "end": 92
+    }
+  },
+  "2ec88fc08a": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/MobileToolbar.tsx",
+      "start": 338,
+      "end": 345
+    },
+    "b": {
+      "file": "packages/excalidraw/components/Toolbar.tsx",
+      "start": 174,
+      "end": 181
+    }
+  },
+  "1530a6f3e8": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "packages/types/surveys/types.ts",
+      "start": 2780,
+      "end": 2793
+    },
+    "b": {
+      "file": "packages/types/surveys/types.ts",
+      "start": 3029,
+      "end": 3042
+    }
+  },
+  "93a54a6ff7": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "packages/mail-sqlite/src/store-read-utils.ts",
+      "start": 82,
+      "end": 100
+    },
+    "b": {
+      "file": "packages/mail-sqlite/src/store.ts",
+      "start": 3188,
+      "end": 3206
+    }
+  },
+  "0bb878d974": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "backend/src/ee/routes/v2/secret-rotation-v2-routers/secret-rotation-v2-endpoints.ts",
+      "start": 12,
+      "end": 19
+    },
+    "b": {
+      "file": "backend/src/server/routes/v1/app-connection-routers/app-connection-endpoints.ts",
+      "start": 5,
+      "end": 12
+    }
+  },
+  "c66fce6297": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "packages/native/index.js",
+      "start": 79,
+      "end": 87
+    },
+    "b": {
+      "file": "packages/native/index.js",
+      "start": 200,
+      "end": 208
+    }
+  },
+  "e7903c1bfb": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/components/admin/Counter.jsx",
+      "start": 51,
+      "end": 62
+    },
+    "b": {
+      "file": "app/javascript/mastodon/components/admin/Trends.jsx",
+      "start": 25,
+      "end": 36
+    }
+  },
+  "3f1552f347": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "apps/worker/src/processors/accounting/base.ts",
+      "start": 40,
+      "end": 60
+    },
+    "b": {
+      "file": "packages/db/src/queries/accounting-sync.ts",
+      "start": 196,
+      "end": 216
+    }
+  },
+  "bf967cea1d": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "ee/features/billing/cancellation/api/cancel-route.ts",
+      "start": 1,
+      "end": 13
+    },
+    "b": {
+      "file": "ee/features/billing/cancellation/api/cancellation-feedback-route.ts",
+      "start": 3,
+      "end": 14
+    }
+  },
+  "9f3a8ab6cc": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/components/onboarding/create-workspace.tsx",
+      "start": 7,
+      "end": 16
+    },
+    "b": {
+      "file": "apps/web/components/workspace/create-workspace-form.tsx",
+      "start": 8,
+      "end": 15
+    }
+  },
+  "ce6fd2baa3": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/app/api/event/[...route]/route.ts",
+      "start": 30,
+      "end": 49
+    },
+    "b": {
+      "file": "apps/web/src/features/scheduled-event/actions.ts",
+      "start": 97,
+      "end": 116
+    }
+  },
+  "32f8c16884": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/orders/fixtures/OrderFixture.ts",
+      "start": 494,
+      "end": 527
+    },
+    "b": {
+      "file": "src/orders/fixtures/OrderFixture.ts",
+      "start": 531,
+      "end": 564
+    }
+  },
+  "d4681cc296": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "contentlayer.config.js",
+      "start": 41,
+      "end": 58
+    },
+    "b": {
+      "file": "contentlayer.config.js",
+      "start": 69,
+      "end": 86
+    }
+  },
+  "8deb2a0424": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "internal-packages/run-engine/src/run-queue/index.ts",
+      "start": 2248,
+      "end": 2263
+    },
+    "b": {
+      "file": "internal-packages/run-engine/src/run-queue/index.ts",
+      "start": 4919,
+      "end": 4934
+    }
+  },
+  "00b4ef2107": {
+    "tool": "jscpd",
+    "tier": "exact",
+    "kind": "exact",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/test/integration/caldav/suites/caldav-events-import.integration-spec.ts",
+      "start": 131,
+      "end": 148
+    },
+    "b": {
+      "file": "packages/twenty-server/test/integration/imap/suites/imap-rev2-empty-search.integration-spec.ts",
+      "start": 78,
+      "end": 95
+    }
+  },
+  "8b04f5a35a": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/web/app/(booking-page-wrapper)/d/[link]/[slug]/page.tsx",
+      "start": 32,
+      "end": 37
+    },
+    "b": {
+      "file": "apps/web/app/(use-page-wrapper)/apps/[slug]/setup/page.tsx",
+      "start": 32,
+      "end": 37
+    }
+  },
+  "306fe08a78": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "apps/remix/app/components/embed/authoring/configure-document-context.tsx",
+      "start": 60,
+      "end": 68
+    },
+    "b": {
+      "file": "apps/remix/app/providers/user-preferences.tsx",
+      "start": 38,
+      "end": 46
+    }
+  },
+  "1058f81154": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/main-menu/DefaultItems.tsx",
+      "start": 622,
+      "end": 641
+    },
+    "b": {
+      "file": "packages/excalidraw/components/main-menu/DefaultItems.tsx",
+      "start": 643,
+      "end": 661
+    }
+  },
+  "07236ac307": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/lib/workspace/service.ts",
+      "start": 75,
+      "end": 95
+    },
+    "b": {
+      "file": "apps/web/modules/organization/settings/teams/lib/membership.ts",
+      "start": 191,
+      "end": 211
+    }
+  },
+  "49d4b7d939": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/hooks/useDriveSourceChildren.ts",
+      "start": 5,
+      "end": 17
+    },
+    "b": {
+      "file": "apps/web/hooks/useDriveSubfolders.ts",
+      "start": 7,
+      "end": 15
+    }
+  },
+  "3fedc01ab5": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/pages/secret-manager/IntegrationsDetailsByIDPage/route.tsx",
+      "start": 11,
+      "end": 30
+    },
+    "b": {
+      "file": "frontend/src/pages/secret-manager/integrations/GitlabOauthCallbackPage/route.tsx",
+      "start": 19,
+      "end": 38
+    }
+  },
+  "fc7be871e5": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "packages/shared/src/server/evals/awsLambdaCodeEvalDispatcher.ts",
+      "start": 140,
+      "end": 169
+    },
+    "b": {
+      "file": "packages/shared/src/server/evals/externalCodeEvalDispatcher.ts",
+      "start": 89,
+      "end": 115
+    }
+  },
+  "8fb8793c1e": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/actions/accounts.js",
+      "start": 313,
+      "end": 320
+    },
+    "b": {
+      "file": "app/javascript/mastodon/actions/compose.js",
+      "start": 812,
+      "end": 819
+    }
+  },
+  "ddf8cd7860": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "packages/db/src/schema.ts",
+      "start": 554,
+      "end": 597
+    },
+    "b": {
+      "file": "packages/db/src/schema.ts",
+      "start": 1420,
+      "end": 1452
+    }
+  },
+  "003e26ac5c": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "pages/api/teams/[teamId]/global-block-list.ts",
+      "start": 11,
+      "end": 78
+    },
+    "b": {
+      "file": "pages/api/teams/[teamId]/ignored-domains.ts",
+      "start": 11,
+      "end": 78
+    }
+  },
+  "4419557672": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/app/(all)/[workspaceSlug]/(projects)/active-cycles/layout.tsx",
+      "start": 14,
+      "end": 23
+    },
+    "b": {
+      "file": "apps/web/app/(all)/[workspaceSlug]/(projects)/projects/(detail)/[projectId]/archives/issues/(detail)/layout.tsx",
+      "start": 13,
+      "end": 22
+    }
+  },
+  "217e6b3af5": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/features/space/actions.ts",
+      "start": 383,
+      "end": 390
+    },
+    "b": {
+      "file": "apps/web/src/features/user/actions.ts",
+      "start": 188,
+      "end": 195
+    }
+  },
+  "13fee4b098": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "e2e-legacy/pages/basePage.ts",
+      "start": 262,
+      "end": 276
+    },
+    "b": {
+      "file": "e2e-legacy/pages/basePage.ts",
+      "start": 278,
+      "end": 290
+    }
+  },
+  "4e4f3dca31": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "components/ui/navigation-menu.tsx",
+      "start": 85,
+      "end": 96
+    },
+    "b": {
+      "file": "components/ui/switch.tsx",
+      "start": 11,
+      "end": 26
+    }
+  },
+  "3c44457203": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "internal-packages/tsql/src/grammar/TSQLParser.ts",
+      "start": 7665,
+      "end": 7671
+    },
+    "b": {
+      "file": "internal-packages/tsql/src/grammar/TSQLParser.ts",
+      "start": 11687,
+      "end": 11693
+    }
+  },
+  "7451c943ee": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/dataloaders/dataloader.service.ts",
+      "start": 893,
+      "end": 917
+    },
+    "b": {
+      "file": "packages/twenty-server/src/engine/dataloaders/dataloader.service.ts",
+      "start": 945,
+      "end": 969
+    }
+  },
+  "50de85b922": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/components/hooks/queries/useAttributionQuery.ts",
+      "start": 9,
+      "end": 14
+    },
+    "b": {
+      "file": "src/components/hooks/queries/useHeatmapQuery.ts",
+      "start": 6,
+      "end": 11
+    }
+  },
+  "6b3088f8a8": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "apps/api/v2/src/modules/users/users.repository.ts",
+      "start": 257,
+      "end": 264
+    },
+    "b": {
+      "file": "packages/features/tasker/repository.ts",
+      "start": 157,
+      "end": 166
+    }
+  },
+  "ff9962c082": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "apps/remix/app/routes/_authenticated+/admin+/email-transports._index.tsx",
+      "start": 9,
+      "end": 35
+    },
+    "b": {
+      "file": "apps/remix/app/routes/_authenticated+/admin+/organisations._index.tsx",
+      "start": 8,
+      "end": 32
+    }
+  },
+  "a966f3e3a1": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/excalidraw/components/main-menu/DefaultItems.tsx",
+      "start": 516,
+      "end": 532
+    },
+    "b": {
+      "file": "packages/excalidraw/components/main-menu/DefaultItems.tsx",
+      "start": 663,
+      "end": 679
+    }
+  },
+  "751661f832": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/modules/survey/multi-language-surveys/lib/utils.ts",
+      "start": 90,
+      "end": 96
+    },
+    "b": {
+      "file": "apps/web/modules/survey/multi-language-surveys/lib/utils.ts",
+      "start": 98,
+      "end": 104
+    }
+  },
+  "bf1ec21f8e": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "packages/transactional-email/src/send.tsx",
+      "start": 295,
+      "end": 320
+    },
+    "b": {
+      "file": "packages/transactional-email/src/send.tsx",
+      "start": 322,
+      "end": 347
+    }
+  },
+  "1ea51fa3b7": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/components/v3/generic/AlertDialog/AlertDialog.tsx",
+      "start": 157,
+      "end": 168
+    },
+    "b": {
+      "file": "frontend/src/components/v3/generic/InputGroup/InputGroup.tsx",
+      "start": 124,
+      "end": 134
+    }
+  },
+  "3a9a9812a7": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "web/src/features/app-shell/contexts/AppShellSidebarProvider.tsx",
+      "start": 77,
+      "end": 85
+    },
+    "b": {
+      "file": "web/src/features/traces/contexts/SelectionProvider.tsx",
+      "start": 83,
+      "end": 89
+    }
+  },
+  "e84c981dde": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/actions/importer/normalizer.js",
+      "start": 23,
+      "end": 30
+    },
+    "b": {
+      "file": "app/javascript/mastodon/actions/importer/statuses.ts",
+      "start": 180,
+      "end": 187
+    }
+  },
+  "e153bb6a64": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "packages/notifications/src/types/invoice-reminder-sent.ts",
+      "start": 24,
+      "end": 49
+    },
+    "b": {
+      "file": "packages/notifications/src/types/invoice-sent.ts",
+      "start": 24,
+      "end": 65
+    }
+  },
+  "a309534919": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "components/shared/icons/advanced-sheet.tsx",
+      "start": 1,
+      "end": 23
+    },
+    "b": {
+      "file": "components/shared/icons/arrow-up.tsx",
+      "start": 1,
+      "end": 19
+    }
+  },
+  "328f9dff2d": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "apps/web/services/issue/issue_label.service.ts",
+      "start": 50,
+      "end": 56
+    },
+    "b": {
+      "file": "apps/web/services/module.service.ts",
+      "start": 71,
+      "end": 77
+    }
+  },
+  "ee05b9b236": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/landing/src/app/[locale]/(main)/cookie-policy/page.tsx",
+      "start": 85,
+      "end": 93
+    },
+    "b": {
+      "file": "apps/landing/src/app/[locale]/(main)/security/page.tsx",
+      "start": 436,
+      "end": 445
+    }
+  },
+  "ce4f6135e1": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "src/components/ModalFilters/entityConfigs/ModalCategoryFilterProvider.tsx",
+      "start": 54,
+      "end": 64
+    },
+    "b": {
+      "file": "src/components/ModalFilters/entityConfigs/ModalPageFilterProvider.tsx",
+      "start": 79,
+      "end": 87
+    }
+  },
+  "1d8e6bb4dc": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "components/ui/context-menu.tsx",
+      "start": 79,
+      "end": 89
+    },
+    "b": {
+      "file": "components/ui/dropdown-menu.tsx",
+      "start": 146,
+      "end": 156
+    }
+  },
+  "56463b2917": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "internal-packages/tsql/src/grammar/TSQLParser.ts",
+      "start": 7665,
+      "end": 7671
+    },
+    "b": {
+      "file": "internal-packages/tsql/src/grammar/TSQLParser.ts",
+      "start": 9595,
+      "end": 9601
+    }
+  },
+  "3d26bf5e51": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-server/src/engine/core-modules/api-key/services/api-key-role.service.ts",
+      "start": 23,
+      "end": 33
+    },
+    "b": {
+      "file": "packages/twenty-server/src/engine/core-modules/api-key/services/api-key.service.ts",
+      "start": 26,
+      "end": 32
+    }
+  },
+  "8c373471d2": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "a": {
+      "file": "src/components/hooks/queries/useBoardsQuery.ts",
+      "start": 6,
+      "end": 24
+    },
+    "b": {
+      "file": "src/components/hooks/queries/useLinksQuery.ts",
+      "start": 6,
+      "end": 24
+    }
+  },
+  "ba047e6b9c": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "a": {
+      "file": "packages/features/booking-audit/lib/service/BookingAuditTaskerProducerService.ts",
+      "start": 140,
+      "end": 154
+    },
+    "b": {
+      "file": "packages/features/booking-audit/lib/service/BookingAuditTaskerProducerService.ts",
+      "start": 300,
+      "end": 314
+    }
+  },
+  "d80fe176d7": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "a": {
+      "file": "packages/trpc/server/folder-router/router.ts",
+      "start": 33,
+      "end": 65
+    },
+    "b": {
+      "file": "packages/trpc/server/folder-router/router.ts",
+      "start": 109,
+      "end": 141
+    }
+  },
+  "52e7ee48bb": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "a": {
+      "file": "packages/element/src/zindex.ts",
+      "start": 642,
+      "end": 652
+    },
+    "b": {
+      "file": "packages/element/src/zindex.ts",
+      "start": 654,
+      "end": 664
+    }
+  },
+  "dd8e934343": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "a": {
+      "file": "apps/web/app/api/v3/lib/response.ts",
+      "start": 380,
+      "end": 388
+    },
+    "b": {
+      "file": "apps/web/app/api/v3/lib/response.ts",
+      "start": 613,
+      "end": 621
+    }
+  },
+  "1bd879dfe1": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "a": {
+      "file": "apps/web/utils/docs-sources/docs-index.ts",
+      "start": 130,
+      "end": 136
+    },
+    "b": {
+      "file": "apps/web/utils/mcp/safe-fetch.ts",
+      "start": 140,
+      "end": 146
+    }
+  },
+  "730eb62e50": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "a": {
+      "file": "frontend/src/helpers/secretSyncs.ts",
+      "start": 446,
+      "end": 452
+    },
+    "b": {
+      "file": "frontend/src/helpers/secretSyncs.ts",
+      "start": 466,
+      "end": 472
+    }
+  },
+  "c29baf510d": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "langfuse",
+    "commit": "4122225",
+    "a": {
+      "file": "packages/shared/src/server/redis/codeEvalExecutionQueue.ts",
+      "start": 25,
+      "end": 40
+    },
+    "b": {
+      "file": "packages/shared/src/server/redis/traceUpsert.ts",
+      "start": 21,
+      "end": 34
+    }
+  },
+  "a9f5ce14da": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "a": {
+      "file": "app/javascript/mastodon/actions/favourites.js",
+      "start": 81,
+      "end": 87
+    },
+    "b": {
+      "file": "app/javascript/mastodon/actions/mutes.js",
+      "start": 34,
+      "end": 40
+    }
+  },
+  "8c960116f8": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "midday",
+    "commit": "5158731",
+    "a": {
+      "file": "packages/db/src/schema.ts",
+      "start": 3401,
+      "end": 3414
+    },
+    "b": {
+      "file": "packages/db/src/schema.ts",
+      "start": 3685,
+      "end": 3698
+    }
+  },
+  "e04dff018e": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "papermark",
+    "commit": "ed19717",
+    "a": {
+      "file": "components/ui/sidebar.tsx",
+      "start": 392,
+      "end": 404
+    },
+    "b": {
+      "file": "components/ui/sidebar.tsx",
+      "start": 410,
+      "end": 419
+    }
+  },
+  "2dd53afabd": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "plane",
+    "commit": "723bb17",
+    "a": {
+      "file": "packages/blocks/src/empty-state/assets/vertical-stack/archived-module.tsx",
+      "start": 13,
+      "end": 305
+    },
+    "b": {
+      "file": "packages/blocks/src/empty-state/assets/vertical-stack/no-access.tsx",
+      "start": 13,
+      "end": 175
+    }
+  },
+  "d6b20e027e": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "rallly",
+    "commit": "19241aa",
+    "a": {
+      "file": "apps/web/src/app/[locale]/(auth)/loading.tsx",
+      "start": 3,
+      "end": 9
+    },
+    "b": {
+      "file": "apps/web/src/components/page.tsx",
+      "start": 9,
+      "end": 15
+    }
+  },
+  "b07cbea2c4": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "a": {
+      "file": "e2e-legacy/pages/dialogs/assignAttributeDialog.ts",
+      "start": 6,
+      "end": 13
+    },
+    "b": {
+      "file": "e2e-legacy/pages/dialogs/draftOrderCreateDialog.ts",
+      "start": 6,
+      "end": 13
+    }
+  },
+  "4ad3c48330": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "a": {
+      "file": "components/ui/accordion.tsx",
+      "start": 14,
+      "end": 20
+    },
+    "b": {
+      "file": "components/ui/dialog.tsx",
+      "start": 96,
+      "end": 105
+    }
+  },
+  "505b5a99d9": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "a": {
+      "file": "apps/webapp/app/v3/utils/snapshotStoreConnection.server.ts",
+      "start": 47,
+      "end": 79
+    },
+    "b": {
+      "file": "apps/webapp/app/v3/utils/waitpointStoreConnection.server.ts",
+      "start": 44,
+      "end": 74
+    }
+  },
+  "a2d25bae5b": {
+    "tool": "jscpd",
+    "tier": "ast",
+    "kind": "similar",
+    "repo": "twenty",
+    "commit": "975cf493",
+    "a": {
+      "file": "packages/twenty-website/src/sections/customers-hero/CustomersHero.tsx",
+      "start": 41,
+      "end": 68
+    },
+    "b": {
+      "file": "packages/twenty-website/src/sections/why-twenty-hero/WhyTwentyHero.tsx",
+      "start": 44,
+      "end": 70
+    }
+  }
+}

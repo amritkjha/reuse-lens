@@ -1,0 +1,14 @@
+{
+  "name": "@acme/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "@acme/api": "workspace:*",
+    "next": "15.3.2",
+    "react": "^19.1.0"
+  }
+}

@@ -1,0 +1,38 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`hand-made endpoint pairs > explains itself 1`] = `
+"definite definite component fetches what an API function wraps: GET /api/plans; both call GET /api/plans; getPlans wraps only this endpoint
+definite definite fetch with a template id against axios.get with another id name: GET /api/plans/:param; both call GET /api/plans/:param; getPlan wraps only this endpoint
+definite definite POST through fetch options against axios.post: POST /api/plans; both call POST /api/plans; createPlan wraps only this endpoint
+definite definite two hooks for one SWR key: GET /api/me; both call GET /api/me; useMe wraps only this endpoint; useProfile is itself a client of it
+definite definite string concatenation against a template: GET /api/orders/:param; both call GET /api/orders/:param; getOrder wraps only this endpoint
+definite definite axios config object against a method call: DELETE /api/items/:param; both call DELETE /api/items/:param; deleteItem wraps only this endpoint
+definite definite one configured client on both sides: GET /api/resumes/status; both call GET /api/resumes/status; hasResume wraps only this endpoint
+definite definite one base-URL variable on both sides: GET /teams; both call GET /teams; getTeams wraps only this endpoint
+definite definite one URL constant and base on both sides: GET /@OPERATION.GET_ALL_CLIENT; both call GET /@OPERATION.GET_ALL_CLIENT; getAllClients wraps only this endpoint
+definite definite URL built in a local const first: GET /@CAMPAIGN_URL.ALL_CAMPAIGN_LIST; both call GET /@CAMPAIGN_URL.ALL_CAMPAIGN_LIST; getCampaigns wraps only this endpoint
+likely   likely   base URL variable against a configured client: maybe one backend: GET /users/:param; both call GET /users/:param; fetchUser wraps only this endpoint; resolved against API_URL and the api client
+likely   likely   client wraps two endpoints: GET /api/plans; both call GET /api/plans; loadBilling wraps 2 endpoints
+likely   likely   paths differ only by a prefix (base URL with /api): GET /api/billing/plans; GET /api/billing/plans and GET /billing/plans differ only by a prefix; getPlans wraps only this endpoint
+likely   likely   hook caller against a plain function client: GET /api/plans; both call GET /api/plans; getPlans wraps only this endpoint; usePlans is itself a client of it
+likely   likely   client in another workspace: GET /api/plans; both call GET /api/plans; getPlans wraps only this endpoint; in different workspaces
+none     none     same URL, different method: -; 
+none     none     different resource: -; 
+none     none     generic path with nothing specific in it: -; 
+none     none     client not exported: -; 
+none     none     client is a loader for many endpoints: -; 
+none     none     navigation, not a request: -; 
+none     none     URL from a variable: -; 
+none     none     two configured clients: two backends: -; 
+none     none     two base-URL variables: two backends: -; 
+none     none     different URL constants: -; 
+none     none     one URL constant on two servers: -; 
+none     none     a local variable named like a constant: -; 
+none     none     route handler calling the same API: server side, not a client: -; 
+none     none     fetching a font file: -; 
+none     none     reading a search param by a constant key: -; 
+none     none     a large job that calls the endpoint once is not a client of it: -; 
+none     none     a base path with a variable path is not an endpoint: -; 
+likely   likely   a hook wrapping several endpoints against a dedicated client: GET /api/v2/mfa-sessions/:param/status; both call GET /api/v2/mfa-sessions/:param/status; useMfaStatus wraps only this endpoint; useExplorerSession is itself a client of it
+none     none     third-party host against the app API: -; "
+`;

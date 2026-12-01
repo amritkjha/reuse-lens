@@ -1,0 +1,57 @@
+name: reuse guard
+description: Flag pull requests that rebuild existing components, hooks, utilities, types or API clients instead of reusing them
+author: Amrit Kumar Jha
+branding:
+  icon: copy
+  color: purple
+
+inputs:
+  base:
+    description: Branch to compare against. Defaults to the pull request's base branch.
+    required: false
+    default: ''
+  path:
+    description: Project root, relative to the repository root.
+    required: false
+    default: '.'
+  fail-on:
+    description: 'Lowest tier that fails the check: definite, likely or never.'
+    required: false
+    default: definite
+  audit:
+    description: Also write the repo's reuse audit to the job summary (true or false).
+    required: false
+    default: 'false'
+  package:
+    description: npm package to run, with an optional version (for example reuse-cli@0.2.0).
+    required: false
+    default: reuse-cli
+
+runs:
+  using: composite
+  steps:
+    - name: Fetch the base branch
+      shell: bash
+      env:
+        BASE: ${{ inputs.base != '' && inputs.base || github.base_ref }}
+      run: |
+        if [ -z "$BASE" ]; then
+          echo "::error::reuse guard needs a base branch: run it on pull_request, or set the base input"
+          exit 2
+        fi
+        git fetch --no-tags origin "+refs/heads/$BASE:refs/remotes/origin/$BASE"
+    - name: Run reuse guard
+      shell: bash
+      env:
+        BASE: ${{ inputs.base != '' && inputs.base || github.base_ref }}
+        PROJECT: ${{ inputs.path }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        PACKAGE: ${{ inputs.package }}
+      run: npx --yes "$PACKAGE" guard --path "$PROJECT" --base "origin/$BASE" --fail-on "$FAIL_ON" --format github
+    - name: Write the audit summary
+      if: ${{ always() && inputs.audit == 'true' }}
+      shell: bash
+      env:
+        PROJECT: ${{ inputs.path }}
+        PACKAGE: ${{ inputs.package }}
+      run: npx --yes "$PACKAGE" audit "$PROJECT" --format markdown --top 10 >> "$GITHUB_STEP_SUMMARY"

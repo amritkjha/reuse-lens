@@ -1,0 +1,1502 @@
+{
+  "003e26ac5c": {
+    "label": "variant",
+    "note": "Team list API handlers for block list vs ignored domains; differ in field and sanitizer.",
+    "by": "draft"
+  },
+  "00b4ef2107": {
+    "label": "false",
+    "note": "Integration-test teardown fragments; common cleanup boilerplate, different services.",
+    "by": "draft"
+  },
+  "0321e300c0": {
+    "label": "variant",
+    "note": "Sibling server actions built the same way, calling different confirm functions.",
+    "by": "draft"
+  },
+  "037feb1826": {
+    "label": "variant",
+    "note": "Same method in two versioned API services; versioned duplication is deliberate.",
+    "by": "draft"
+  },
+  "03c33542ef": {
+    "label": "variant",
+    "note": "Record vs transcription toggles; same logic over different settings fields.",
+    "by": "draft"
+  },
+  "03f01038cf": {
+    "label": "false",
+    "note": "Next.js API route handler boilerplate delegating to shared route.",
+    "by": "draft"
+  },
+  "04068c7ad8": {
+    "label": "variant",
+    "note": "Guide and doc pages share layout but differ in footer (back link vs pager) and grid.",
+    "by": "draft"
+  },
+  "05c7130d93": {
+    "label": "genuine",
+    "note": "Identical KmipPermission enum in frontend and backend.",
+    "by": "draft"
+  },
+  "05f648097b": {
+    "label": "false",
+    "note": "Generated GraphQL type policy types.",
+    "by": "draft"
+  },
+  "07236ac307": {
+    "label": "false",
+    "note": "Common paginated findMany with error handling on different models.",
+    "by": "draft"
+  },
+  "076805cc94": {
+    "label": "genuine",
+    "note": "Identical billing-access check for link and board; one generic entity function suffices.",
+    "by": "draft"
+  },
+  "0a56189102": {
+    "label": "variant",
+    "note": "Field hooks family differing by field type and assertion.",
+    "by": "draft"
+  },
+  "0aa96a43d7": {
+    "label": "genuine",
+    "note": "Identical run view types declared in two files of same feature.",
+    "by": "draft"
+  },
+  "0b0e89d268": {
+    "label": "variant",
+    "note": "Paginated account-list fetch thunks; differ in endpoint, actions, relationships fetch.",
+    "by": "draft"
+  },
+  "0bacdbe1b4": {
+    "label": "genuine",
+    "note": "Identical OAuth client config interfaces for Zoom and Webex providers.",
+    "by": "draft"
+  },
+  "0bb1f2b1f4": {
+    "label": "false",
+    "note": "Standalone API example scripts calling different endpoints.",
+    "by": "draft"
+  },
+  "0bb878d974": {
+    "label": "false",
+    "note": "Import blocks.",
+    "by": "draft"
+  },
+  "0cc8d7f8d9": {
+    "label": "genuine",
+    "note": "Identical EmptyState button/closing markup in two empty-state files; only tail shown.",
+    "by": "draft"
+  },
+  "0f6c54e559": {
+    "label": "genuine",
+    "note": "Same envelope-to-template field mapping repeated; utils/templates mapper exists.",
+    "by": "draft"
+  },
+  "10504d547e": {
+    "label": "variant",
+    "note": "API resource type mirrors internal billing result; deliberate API-layer separation.",
+    "by": "draft"
+  },
+  "1058f81154": {
+    "label": "variant",
+    "note": "View mode vs minimap toggle menu items; sibling checkbox items.",
+    "by": "draft"
+  },
+  "1118f623fd": {
+    "label": "genuine",
+    "note": "Identical find-signer, not-found throw and permission load preamble repeated in same service.",
+    "by": "draft"
+  },
+  "13fee4b098": {
+    "label": "variant",
+    "note": "Sibling pointer-gesture test helpers; differ in event sequence.",
+    "by": "draft"
+  },
+  "140c872a46": {
+    "label": "genuine",
+    "note": "Identical escapeSqlLikePattern util pasted into two apps.",
+    "by": "draft"
+  },
+  "1530a6f3e8": {
+    "label": "genuine",
+    "note": "Same conditional-logic variable validation duplicated in one file.",
+    "by": "draft"
+  },
+  "15bed43eba": {
+    "label": "false",
+    "note": "Different provider rotation logic; only share factory interface shape. Sides cut off.",
+    "by": "draft"
+  },
+  "15c6e438b5": {
+    "label": "genuine",
+    "note": "Leave/join email templates identical apart from text and image asset.",
+    "by": "draft"
+  },
+  "16f22442a8": {
+    "label": "variant",
+    "note": "Sibling react-query hooks for different website endpoints.",
+    "by": "draft"
+  },
+  "1796fa73b5": {
+    "label": "genuine",
+    "note": "Same assignSingle helper pasted in two search-query files; only type names differ.",
+    "by": "draft"
+  },
+  "181726ea17": {
+    "label": "genuine",
+    "note": "Engine facade repeats identical createManualWaitpoint parameter type; share one type.",
+    "by": "draft"
+  },
+  "183937ea27": {
+    "label": "false",
+    "note": "Different type guards with different element sets and locked check.",
+    "by": "draft"
+  },
+  "1882e479bc": {
+    "label": "genuine",
+    "note": "Identical recipientExists query helper pasted in two finders.",
+    "by": "draft"
+  },
+  "19980c8b82": {
+    "label": "false",
+    "note": "Both JSON.parse but different wrappers: safe Result vs plain typed deserialise.",
+    "by": "draft"
+  },
+  "19d9556e91": {
+    "label": "variant",
+    "note": "Issue activity components family; differ in icon and message.",
+    "by": "draft"
+  },
+  "1b7bea4cff": {
+    "label": "false",
+    "note": "Per-route wrapper boilerplate parsing query string; different params handling (ids array).",
+    "by": "draft"
+  },
+  "1bd879dfe1": {
+    "label": "false",
+    "note": "Different URL parts and fallbacks; only share try/catch shape.",
+    "by": "draft"
+  },
+  "1d8e6bb4dc": {
+    "label": "false",
+    "note": "shadcn primitives for different Radix parts; shared forwardRef/cn syntax.",
+    "by": "draft"
+  },
+  "1d99f0e11a": {
+    "label": "false",
+    "note": "DB row type vs serialized API resource; field types deliberately differ.",
+    "by": "draft"
+  },
+  "1ddd11af16": {
+    "label": "variant",
+    "note": "Info tooltips with same structure but distinct content for different settings.",
+    "by": "draft"
+  },
+  "1ea51fa3b7": {
+    "label": "false",
+    "note": "shadcn-style wrapper components with different elements and classes.",
+    "by": "draft"
+  },
+  "2004b56632": {
+    "label": "genuine",
+    "note": "Identical EErrorAlertType enum declared in admin and web apps.",
+    "by": "draft"
+  },
+  "217e6b3af5": {
+    "label": "variant",
+    "note": "Space icon vs avatar upload-url actions; differ in profile and entity.",
+    "by": "draft"
+  },
+  "2278b0b870": {
+    "label": "false",
+    "note": "Different interfaces with overlapping fields; small lookalike.",
+    "by": "draft"
+  },
+  "22ca0d6b9e": {
+    "label": "variant",
+    "note": "create vs findOrCreate membership; same guards, create vs upsert.",
+    "by": "draft"
+  },
+  "2475e7a22a": {
+    "label": "variant",
+    "note": "Family of SEO landing pages sharing layout; differ in FAQ content.",
+    "by": "draft"
+  },
+  "25accf3645": {
+    "label": "false",
+    "note": "Small QueryClientProvider wrappers; one wraps specific content, other generic with options.",
+    "by": "draft"
+  },
+  "276f70c2a3": {
+    "label": "genuine",
+    "note": "DailyVideoCallData duplicates shared VideoCallData interface exactly.",
+    "by": "draft"
+  },
+  "27b07553c1": {
+    "label": "false",
+    "note": "Different API handlers sharing only auth/method boilerplate. Both sides cut off.",
+    "by": "draft"
+  },
+  "2847b558b7": {
+    "label": "genuine",
+    "note": "Identical shared IntersectionObserver observe helper pasted in two files.",
+    "by": "draft"
+  },
+  "284c4dff5c": {
+    "label": "variant",
+    "note": "Public vs private upload schemas sharing base fields and refine; different extra fields.",
+    "by": "draft"
+  },
+  "29e7195500": {
+    "label": "genuine",
+    "note": "Same HomepageFeatures component duplicated in index.tsx and index.js.",
+    "by": "draft"
+  },
+  "2a6c1c7dae": {
+    "label": "false",
+    "note": "Generated OpenAPI contract schema fragments.",
+    "by": "draft"
+  },
+  "2c50abf6ba": {
+    "label": "genuine",
+    "note": "Identical hasPermissions function in enums and utils permissions files.",
+    "by": "draft"
+  },
+  "2cad749226": {
+    "label": "false",
+    "note": "Contentlayer document type config objects with different fields.",
+    "by": "draft"
+  },
+  "2cf28c50dd": {
+    "label": "genuine",
+    "note": "Same extractAadstsCode helper defined in two files.",
+    "by": "draft"
+  },
+  "2d64ce219d": {
+    "label": "genuine",
+    "note": "Identical parseInputDate helper in two search-query modules.",
+    "by": "draft"
+  },
+  "2d7f6c0684": {
+    "label": "genuine",
+    "note": "Identical importConfig in managed and dev index workers.",
+    "by": "draft"
+  },
+  "2dd53afabd": {
+    "label": "false",
+    "note": "Different SVG illustrations; only share svg/path markup syntax. Sides cut off.",
+    "by": "draft"
+  },
+  "2eaac6c42c": {
+    "label": "genuine",
+    "note": "Identical SigningAlgorithm enum in frontend and backend, only order and comments differ.",
+    "by": "draft"
+  },
+  "2ec88fc08a": {
+    "label": "variant",
+    "note": "Same bucket-fill menu item in mobile and desktop toolbars; JSX fragment.",
+    "by": "draft"
+  },
+  "2f62eecfe4": {
+    "label": "variant",
+    "note": "Sibling action-client middlewares: optional user vs required auth with ability.",
+    "by": "draft"
+  },
+  "306fe08a78": {
+    "label": "false",
+    "note": "Standard useContext guard hook boilerplate for different contexts.",
+    "by": "draft"
+  },
+  "316f5fb008": {
+    "label": "genuine",
+    "note": "Identical isDataRef type guard in app and workflows package.",
+    "by": "draft"
+  },
+  "328f9dff2d": {
+    "label": "false",
+    "note": "Standard service delete methods hitting different endpoints.",
+    "by": "draft"
+  },
+  "32f8c16884": {
+    "label": "false",
+    "note": "Test fixture data entries differing in code characters.",
+    "by": "draft"
+  },
+  "342c17b35f": {
+    "label": "genuine",
+    "note": "isRecord and isPlainObject are the same plain-object type guard.",
+    "by": "draft"
+  },
+  "353b766517": {
+    "label": "variant",
+    "note": "Filter schemas with same date refine, differing in fields; refine could be shared.",
+    "by": "draft"
+  },
+  "3652ccccd7": {
+    "label": "genuine",
+    "note": "Identical four-field type declared in builder and gate module; should share one type.",
+    "by": "draft"
+  },
+  "36776c4c9b": {
+    "label": "genuine",
+    "note": "Identical DataroomLinkData type declared in two page files.",
+    "by": "draft"
+  },
+  "3694e22bbc": {
+    "label": "false",
+    "note": "Generic x/y/width/height box shape in unrelated server and canvas code.",
+    "by": "draft"
+  },
+  "373dd64d38": {
+    "label": "false",
+    "note": "Welcome screen tunnel parts rendering different content.",
+    "by": "draft"
+  },
+  "37924c5f68": {
+    "label": "false",
+    "note": "Generated GraphQL type policies.",
+    "by": "draft"
+  },
+  "3841385f12": {
+    "label": "genuine",
+    "note": "Identical job status union declared in two job stores.",
+    "by": "draft"
+  },
+  "389451cf56": {
+    "label": "genuine",
+    "note": "normalizeThreads behaviorally identical in two summary routes.",
+    "by": "draft"
+  },
+  "39096f25dc": {
+    "label": "genuine",
+    "note": "Local union type duplicates ApiSuggestionSourceJSON from api_types.",
+    "by": "draft"
+  },
+  "3a9a9812a7": {
+    "label": "false",
+    "note": "Common context-guard idiom in unrelated features.",
+    "by": "draft"
+  },
+  "3c44457203": {
+    "label": "false",
+    "note": "Generated ANTLR parser accessors.",
+    "by": "draft"
+  },
+  "3c8e6a84ef": {
+    "label": "genuine",
+    "note": "Identical safeSend helper pasted in two worker entry points.",
+    "by": "draft"
+  },
+  "3d26bf5e51": {
+    "label": "false",
+    "note": "NestJS constructor injection with different dependencies.",
+    "by": "draft"
+  },
+  "3db4148c43": {
+    "label": "variant",
+    "note": "Checkbox and radio values-editor tails; shared list-editor pattern, fragment only.",
+    "by": "draft"
+  },
+  "3ddef6b201": {
+    "label": "variant",
+    "note": "Favourites vs bookmarks fetch thunks; same pattern, different endpoints and actions.",
+    "by": "draft"
+  },
+  "3dede3f06e": {
+    "label": "false",
+    "note": "Trivial tuple equality one-liners over different domain types.",
+    "by": "draft"
+  },
+  "3dff2b0716": {
+    "label": "variant",
+    "note": "Same numeric-pair runtime check as guards for distinct Vector and Point types.",
+    "by": "draft"
+  },
+  "3e9bbfbf63": {
+    "label": "genuine",
+    "note": "Same restoreVolume helper in video and audio; both are HTMLMediaElement.",
+    "by": "draft"
+  },
+  "3f1552f347": {
+    "label": "genuine",
+    "note": "Same transaction field block with docs duplicated in worker and db query types.",
+    "by": "draft"
+  },
+  "3fedc01ab5": {
+    "label": "false",
+    "note": "Route beforeLoad breadcrumb boilerplate differing in final label.",
+    "by": "draft"
+  },
+  "41b341d010": {
+    "label": "variant",
+    "note": "Per-notification-type components identical in JSX; rely on own labelRenderer.",
+    "by": "draft"
+  },
+  "42c998cf1d": {
+    "label": "genuine",
+    "note": "Identical TravelSchedule type in app lib and shared types package.",
+    "by": "draft"
+  },
+  "42d8d73bd3": {
+    "label": "genuine",
+    "note": "Identical formatDuration in two replay tables.",
+    "by": "draft"
+  },
+  "43f8eada04": {
+    "label": "genuine",
+    "note": "OAuth setup callback copied; differs in message type prefix, error text, alert.",
+    "by": "draft"
+  },
+  "4419557672": {
+    "label": "false",
+    "note": "Route layout boilerplate with different header components.",
+    "by": "draft"
+  },
+  "4580c417a8": {
+    "label": "genuine",
+    "note": "med reimplements midpoint already provided by pointCenter in math package.",
+    "by": "draft"
+  },
+  "45beb1f1d8": {
+    "label": "false",
+    "note": "Different endpoints and modules; only share a GET fetch shape.",
+    "by": "draft"
+  },
+  "45ea118e85": {
+    "label": "false",
+    "note": "Fixture data entries; repeated GraphQL shape only.",
+    "by": "draft"
+  },
+  "475ce3075d": {
+    "label": "genuine",
+    "note": "Identical escapeRegExp helper pasted in two sibling utils files.",
+    "by": "draft"
+  },
+  "49d4b7d939": {
+    "label": "variant",
+    "note": "Sibling SWR hooks for different drive endpoints and response types.",
+    "by": "draft"
+  },
+  "49dbf7a858": {
+    "label": "variant",
+    "note": "Dataroom settings/analytics pages sharing header layout, different content.",
+    "by": "draft"
+  },
+  "49f1fef73c": {
+    "label": "genuine",
+    "note": "Identical normalizeCaseInsensitiveFilter in helm chart and docker cube.js copies.",
+    "by": "draft"
+  },
+  "4ac3672da3": {
+    "label": "genuine",
+    "note": "Identical environment type union declared in core and plugins packages.",
+    "by": "draft"
+  },
+  "4ad3c48330": {
+    "label": "false",
+    "note": "shadcn forwardRef wrapper boilerplate around different primitives.",
+    "by": "draft"
+  },
+  "4aedb42189": {
+    "label": "variant",
+    "note": "Settings pages with same access-gated layout; different scopes, entitlement logic and tables.",
+    "by": "draft"
+  },
+  "4c868be50f": {
+    "label": "false",
+    "note": "Trivial one-line logger context helper; not worth consolidating.",
+    "by": "draft"
+  },
+  "4d18bf68e3": {
+    "label": "variant",
+    "note": "Email templates sharing the same layout; different content and props.",
+    "by": "draft"
+  },
+  "4da27c8da5": {
+    "label": "genuine",
+    "note": "Two identical type declarations in the same schema file.",
+    "by": "draft"
+  },
+  "4e4f3dca31": {
+    "label": "false",
+    "note": "shadcn forwardRef primitives wrapping different Radix components.",
+    "by": "draft"
+  },
+  "4e89cc1a37": {
+    "label": "genuine",
+    "note": "Identical handleDragFinished callback in Dimension and MultiDimension stats.",
+    "by": "draft"
+  },
+  "4ea4235989": {
+    "label": "variant",
+    "note": "Sibling migration checklist sections with different state, text and row options.",
+    "by": "draft"
+  },
+  "505b5a99d9": {
+    "label": "genuine",
+    "note": "Same redis cluster options builder copied; differs in error text and one retry option.",
+    "by": "draft"
+  },
+  "50de85b922": {
+    "label": "false",
+    "note": "Thin typed wrappers already delegating to shared useAnalyticsQuery.",
+    "by": "draft"
+  },
+  "514849a683": {
+    "label": "variant",
+    "note": "Family of field-display hooks differing only in value/metadata types.",
+    "by": "draft"
+  },
+  "52e7ee48bb": {
+    "label": "variant",
+    "note": "Left/right mirror wrappers differing only in direction argument.",
+    "by": "draft"
+  },
+  "53bf806476": {
+    "label": "genuine",
+    "note": "Same image size/type validation pasted in two upload handlers; extractable validator.",
+    "by": "draft"
+  },
+  "56463b2917": {
+    "label": "false",
+    "note": "Generated ANTLR parser accessor methods.",
+    "by": "draft"
+  },
+  "56b4f20a4d": {
+    "label": "genuine",
+    "note": "Identical tag combobox item renderer in two files.",
+    "by": "draft"
+  },
+  "57be326951": {
+    "label": "genuine",
+    "note": "Identical sparkline blank-state components in two files.",
+    "by": "draft"
+  },
+  "58dce951a1": {
+    "label": "genuine",
+    "note": "Identical event type for Lark and Feishu calendars, same API.",
+    "by": "draft"
+  },
+  "595ad55877": {
+    "label": "genuine",
+    "note": "Identical CompressedGap type in two sibling timeline modules.",
+    "by": "draft"
+  },
+  "5a308abe29": {
+    "label": "genuine",
+    "note": "Identical positionX/positionY/width/height box type declared in tests and lib.",
+    "by": "draft"
+  },
+  "5d426db0e5": {
+    "label": "false",
+    "note": "Framework root Layout boilerplate per app.",
+    "by": "draft"
+  },
+  "5e0264a4fb": {
+    "label": "genuine",
+    "note": "Identical SyncCertificatesResult interface in two PKI sync providers.",
+    "by": "draft"
+  },
+  "5e1c8a4270": {
+    "label": "genuine",
+    "note": "Identical senderEmailIs query helper pasted into two files.",
+    "by": "draft"
+  },
+  "5e81f54ad3": {
+    "label": "false",
+    "note": "Seed data entries with repeated field values.",
+    "by": "draft"
+  },
+  "5e9f98b3a6": {
+    "label": "genuine",
+    "note": "Identical debounce in example utils and common package.",
+    "by": "draft"
+  },
+  "605628bda2": {
+    "label": "false",
+    "note": "Bundled minified seed output.",
+    "by": "draft"
+  },
+  "60aec5bf1b": {
+    "label": "variant",
+    "note": "Per-entity flat converters of one pattern; differ only in metadata name.",
+    "by": "draft"
+  },
+  "612d2b8def": {
+    "label": "false",
+    "note": "Test fixture data entries differing by id.",
+    "by": "draft"
+  },
+  "62584bce39": {
+    "label": "false",
+    "note": "Migration down functions dropping different columns; boilerplate.",
+    "by": "draft"
+  },
+  "62c97e23b3": {
+    "label": "false",
+    "note": "Safe-action boilerplate updating different fields; one has lock check.",
+    "by": "draft"
+  },
+  "62ee898ec4": {
+    "label": "false",
+    "note": "Trivial div wrapper components; small lookalikes for different purposes.",
+    "by": "draft"
+  },
+  "64830564b9": {
+    "label": "false",
+    "note": "Generated GraphQL field policy types.",
+    "by": "draft"
+  },
+  "65d2a6f9b6": {
+    "label": "variant",
+    "note": "Per-entity destroy-input-to-flat-entity utils; same pattern, different entity and exception.",
+    "by": "draft"
+  },
+  "664f09be00": {
+    "label": "false",
+    "note": "Route handler preamble fragment (param parse, access check) shared by DELETE and PATCH.",
+    "by": "draft"
+  },
+  "66cb7a4d6d": {
+    "label": "genuine",
+    "note": "Two plan predicates with identical bodies in same file; share one plan-tier check.",
+    "by": "draft"
+  },
+  "6ab184a88f": {
+    "label": "genuine",
+    "note": "Identical anySurveyHasFilters in two utils modules.",
+    "by": "draft"
+  },
+  "6b3088f8a8": {
+    "label": "false",
+    "note": "Different Prisma update calls on unrelated models.",
+    "by": "draft"
+  },
+  "6c80cd8416": {
+    "label": "genuine",
+    "note": "Same Graph messages-from-sender query differing only in selected subject field; shown parts cut.",
+    "by": "draft"
+  },
+  "6efb5a484a": {
+    "label": "variant",
+    "note": "Delete confirmation dialogs built the same way for different entities and messages.",
+    "by": "draft"
+  },
+  "6fcce4ab90": {
+    "label": "variant",
+    "note": "Ref builders for score vs observation rows differing in fields.",
+    "by": "draft"
+  },
+  "70885c25ee": {
+    "label": "genuine",
+    "note": "Identical getTextChunkRole helper in two agent server files.",
+    "by": "draft"
+  },
+  "72ad5337b9": {
+    "label": "genuine",
+    "note": "Identical pulse:drill_in capture payload and spanBuckets math in two outlier strips; shared helper fits.",
+    "by": "draft"
+  },
+  "730eb62e50": {
+    "label": "variant",
+    "note": "Label map entries for two behaviour enums; differ in names and wording.",
+    "by": "draft"
+  },
+  "732af949e3": {
+    "label": "variant",
+    "note": "Sibling react-query hooks; same shape, different endpoints, params and filters.",
+    "by": "draft"
+  },
+  "7415d97167": {
+    "label": "variant",
+    "note": "MCP setup instruction components with same layout, different steps and structure.",
+    "by": "draft"
+  },
+  "7451c943ee": {
+    "label": "variant",
+    "note": "Dataloader factories for view filters vs groups; same shape, different maps and DTOs.",
+    "by": "draft"
+  },
+  "751661f832": {
+    "label": "variant",
+    "note": "Background vs text progress color mappers; mirror functions with different classes.",
+    "by": "draft"
+  },
+  "757b0cdf96": {
+    "label": "false",
+    "note": "Generated GraphQL type policies in staging and main generated files.",
+    "by": "draft"
+  },
+  "7594cbf109": {
+    "label": "variant",
+    "note": "Identical styled p slot components with distinct semantic roles in one file.",
+    "by": "draft"
+  },
+  "789be2ce81": {
+    "label": "genuine",
+    "note": "Local BookingAudit type redeclares repository type; repository adds source, operationId.",
+    "by": "draft"
+  },
+  "7949c48fab": {
+    "label": "variant",
+    "note": "Update mutation hooks for different resources following same pattern.",
+    "by": "draft"
+  },
+  "79e22d5060": {
+    "label": "variant",
+    "note": "Bar and line charts share identical base/labels/legend tail; series rendering differs.",
+    "by": "draft"
+  },
+  "7dc65e7353": {
+    "label": "false",
+    "note": "Import lines and guard decorator config boilerplate; application setting differs.",
+    "by": "draft"
+  },
+  "7ec2d1e1bf": {
+    "label": "genuine",
+    "note": "Two identical options types in same file, differing only in a comment.",
+    "by": "draft"
+  },
+  "7f0dfe91b6": {
+    "label": "genuine",
+    "note": "Identical getValidAppKeys in Lark and Feishu calendar apps.",
+    "by": "draft"
+  },
+  "82ae120fba": {
+    "label": "false",
+    "note": "Test setup fragments creating fixtures; normal test repetition.",
+    "by": "draft"
+  },
+  "8358a9a3fc": {
+    "label": "false",
+    "note": "Standard redux makeMapStateToProps container boilerplate.",
+    "by": "draft"
+  },
+  "83fedc9ff8": {
+    "label": "variant",
+    "note": "Completed vs failed run event builders; identical base event, differ in status/exception.",
+    "by": "draft"
+  },
+  "8474ae3f1b": {
+    "label": "genuine",
+    "note": "Identical KeyField component in hitpay and btcpayserver apps. Sides cut at 80 lines.",
+    "by": "draft"
+  },
+  "84972a8820": {
+    "label": "genuine",
+    "note": "Identical pagination components in two pages, only the name differs.",
+    "by": "draft"
+  },
+  "8583a17115": {
+    "label": "genuine",
+    "note": "Batch insert helpers identical except Prisma model and label; one generic batchInsert fits.",
+    "by": "draft"
+  },
+  "859f8fb29b": {
+    "label": "false",
+    "note": "Empty-state components with different layout, content and styling.",
+    "by": "draft"
+  },
+  "8688d43218": {
+    "label": "false",
+    "note": "Pagination return fragment; common boilerplate tail of different find queries.",
+    "by": "draft"
+  },
+  "87230fb1e4": {
+    "label": "genuine",
+    "note": "Placeholder components identical apart from icon and translation namespace.",
+    "by": "draft"
+  },
+  "8940e49dc4": {
+    "label": "variant",
+    "note": "UI-string and blog-post prompt builders share structure, rules differ by purpose.",
+    "by": "draft"
+  },
+  "8aafd509a4": {
+    "label": "genuine",
+    "note": "Identical CodeBlock component copied in two website components.",
+    "by": "draft"
+  },
+  "8b04f5a35a": {
+    "label": "false",
+    "note": "Next.js server page boilerplate rendering different views.",
+    "by": "draft"
+  },
+  "8c373471d2": {
+    "label": "variant",
+    "note": "Paged list query hooks differing only by resource; factory possible, family pattern.",
+    "by": "draft"
+  },
+  "8c960116f8": {
+    "label": "false",
+    "note": "Drizzle relations declarations for different tables; schema boilerplate.",
+    "by": "draft"
+  },
+  "8ce971af96": {
+    "label": "genuine",
+    "note": "Credential views identical apart from component name; generic API-key view fits.",
+    "by": "draft"
+  },
+  "8d9e84a88e": {
+    "label": "variant",
+    "note": "Field settings form cards for currency vs address; same layout, different forms.",
+    "by": "draft"
+  },
+  "8deb2a0424": {
+    "label": "genuine",
+    "note": "Same parse-raw-message-and-log-error block repeated in one file; extractable helper.",
+    "by": "draft"
+  },
+  "8dfd36e91c": {
+    "label": "variant",
+    "note": "Two builders in one file share identical metric/dimension setup but produce different output types.",
+    "by": "draft"
+  },
+  "8e3fcd0916": {
+    "label": "false",
+    "note": "Generated GraphQL field policy types.",
+    "by": "draft"
+  },
+  "8f4ebe9e1d": {
+    "label": "variant",
+    "note": "Sibling settings cards (display name vs email) with same form layout; different fields and validation.",
+    "by": "draft"
+  },
+  "8fb8793c1e": {
+    "label": "false",
+    "note": "Unrelated redux action creators sharing object-literal shape.",
+    "by": "draft"
+  },
+  "9343621de3": {
+    "label": "genuine",
+    "note": "Identical ExportStatus interface in two export-visits modals.",
+    "by": "draft"
+  },
+  "93582a891e": {
+    "label": "genuine",
+    "note": "scrollElementIntoContainer copied verbatim into mail-ui package and app.",
+    "by": "draft"
+  },
+  "93a54a6ff7": {
+    "label": "genuine",
+    "note": "Same SQLite row-to-metadata mapping duplicated in store.ts and store-read-utils.ts.",
+    "by": "draft"
+  },
+  "94146386bb": {
+    "label": "false",
+    "note": "Migration up functions adding different columns; framework boilerplate.",
+    "by": "draft"
+  },
+  "9a66777d13": {
+    "label": "false",
+    "note": "Import block plus start of per-type labelRenderer; message ids differ. Cut.",
+    "by": "draft"
+  },
+  "9a99523cda": {
+    "label": "false",
+    "note": "Different type guards; only share array-length-2 syntax.",
+    "by": "draft"
+  },
+  "9c075449e5": {
+    "label": "false",
+    "note": "Different skeleton loaders sharing only pulse/range markup style.",
+    "by": "draft"
+  },
+  "9c8faed04f": {
+    "label": "genuine",
+    "note": "Identical logout fixture function duplicated in same file.",
+    "by": "draft"
+  },
+  "9f3a8ab6cc": {
+    "label": "false",
+    "note": "Import blocks.",
+    "by": "draft"
+  },
+  "9f3c6c7011": {
+    "label": "variant",
+    "note": "Dashboard form schema vs API OpenAPI schema for recurring invoices; overlapping rules. Both cut.",
+    "by": "draft"
+  },
+  "9f4df6745c": {
+    "label": "genuine",
+    "note": "Storybook mock reimplements createExceptionPropertiesFromError; same logic.",
+    "by": "draft"
+  },
+  "9fc1bd5546": {
+    "label": "variant",
+    "note": "Same status mapping for text vs border token types; deliberate parallel mappers.",
+    "by": "draft"
+  },
+  "a11e809f90": {
+    "label": "genuine",
+    "note": "resolvablePromise copied from packages/common into example utils.",
+    "by": "draft"
+  },
+  "a25686de2f": {
+    "label": "genuine",
+    "note": "Same EventPayloadType declared twice; b is superset with few extra fields.",
+    "by": "draft"
+  },
+  "a2741567c8": {
+    "label": "variant",
+    "note": "Dataroom group pages with shared layout, different main content.",
+    "by": "draft"
+  },
+  "a295cc85b6": {
+    "label": "false",
+    "note": "MCP tool registration boilerplate; only outputSchema/annotations lines shared.",
+    "by": "draft"
+  },
+  "a2ce42fce7": {
+    "label": "variant",
+    "note": "Blog vs guides list pages; same filtering, different layout and cards.",
+    "by": "draft"
+  },
+  "a2d25bae5b": {
+    "label": "variant",
+    "note": "Hero sections with same layout; differ in background, scheme, text and visual.",
+    "by": "draft"
+  },
+  "a309534919": {
+    "label": "false",
+    "note": "Different SVG icon components; only wrapper syntax shared.",
+    "by": "draft"
+  },
+  "a3f45dccbf": {
+    "label": "false",
+    "note": "Distinct slot types sharing four basic fields; small overlap.",
+    "by": "draft"
+  },
+  "a556a8f5c0": {
+    "label": "false",
+    "note": "Contentlayer document type config objects; different fields.",
+    "by": "draft"
+  },
+  "a5b550f564": {
+    "label": "variant",
+    "note": "Family of send-email functions; same wrapper, different template and subject.",
+    "by": "draft"
+  },
+  "a86696be24": {
+    "label": "variant",
+    "note": "Family of project feature settings pages; differ in feature key, header, property.",
+    "by": "draft"
+  },
+  "a8f3ca9a3c": {
+    "label": "false",
+    "note": "Small corner string union in unrelated modules with different meaning.",
+    "by": "draft"
+  },
+  "a93fd884a7": {
+    "label": "variant",
+    "note": "Google vs Microsoft drive provider methods; same interface, different APIs.",
+    "by": "draft"
+  },
+  "a966f3e3a1": {
+    "label": "variant",
+    "note": "Snap mode vs stats toggle menu items; sibling checkbox items.",
+    "by": "draft"
+  },
+  "a9f5ce14da": {
+    "label": "false",
+    "note": "Plain redux action creators with different types and payloads.",
+    "by": "draft"
+  },
+  "ab992b6ad7": {
+    "label": "false",
+    "note": "Different axios error predicates checking different statuses and messages.",
+    "by": "draft"
+  },
+  "acb692f136": {
+    "label": "variant",
+    "note": "Root vs additional API key audit field builders; differ in target and keyLast4s.",
+    "by": "draft"
+  },
+  "accd7a474a": {
+    "label": "false",
+    "note": "Standard Redux makeMapStateToProps idiom repeated per component.",
+    "by": "draft"
+  },
+  "adf9f829cd": {
+    "label": "genuine",
+    "note": "Same team-membership check repeated in GET and POST handlers; extract helper.",
+    "by": "draft"
+  },
+  "af53bf2366": {
+    "label": "genuine",
+    "note": "Identical WorkflowStep interface declared in page and component.",
+    "by": "draft"
+  },
+  "b07cbea2c4": {
+    "label": "false",
+    "note": "Page-object constructors with different test-id locators.",
+    "by": "draft"
+  },
+  "b23bafa6f7": {
+    "label": "genuine",
+    "note": "Identical cron tag generator copied between jobs package and worker app.",
+    "by": "draft"
+  },
+  "b33506aeef": {
+    "label": "genuine",
+    "note": "Two page components identical apart from name, both render TeamProvider+TeamSettings.",
+    "by": "draft"
+  },
+  "b4fc141f3d": {
+    "label": "false",
+    "note": "Trivial whitespace-collapse one-liner in unrelated domains.",
+    "by": "draft"
+  },
+  "b5ad675ef6": {
+    "label": "false",
+    "note": "Generated OpenAPI contract tail.",
+    "by": "draft"
+  },
+  "b73b3d984e": {
+    "label": "false",
+    "note": "Contentlayer document type config objects; different fields per document type.",
+    "by": "draft"
+  },
+  "b82453829a": {
+    "label": "false",
+    "note": "Run of useRef declarations; syntax-only similarity.",
+    "by": "draft"
+  },
+  "b862ce96e4": {
+    "label": "false",
+    "note": "Generated type policies duplicated between staging and main schema files.",
+    "by": "draft"
+  },
+  "ba047e6b9c": {
+    "label": "variant",
+    "note": "Family of queueXAudit methods differing by action type and data schema.",
+    "by": "draft"
+  },
+  "bc59e4f1cd": {
+    "label": "genuine",
+    "note": "Identical getAnswerKind in Helm chart and docker copies of cube.js.",
+    "by": "draft"
+  },
+  "bc77202be1": {
+    "label": "variant",
+    "note": "Matrix vs choice label validators; same pattern over different element fields.",
+    "by": "draft"
+  },
+  "bd03e1f39e": {
+    "label": "variant",
+    "note": "Per-provider app-list fetchers; differ in URL, endpoint and headers.",
+    "by": "draft"
+  },
+  "bdb85ab797": {
+    "label": "false",
+    "note": "Unrelated key-string builders that only share template syntax.",
+    "by": "draft"
+  },
+  "bdeeeef9b2": {
+    "label": "variant",
+    "note": "Delete vs cancel options types; cancel adds optional reason. Sibling operation option types.",
+    "by": "draft"
+  },
+  "be4d6d91e7": {
+    "label": "variant",
+    "note": "Preview vs agent label functions differing only in branch-name quoting function.",
+    "by": "draft"
+  },
+  "bea34fdd60": {
+    "label": "genuine",
+    "note": "VoteOption and IconDescription are the same component renamed.",
+    "by": "draft"
+  },
+  "bf1ec21f8e": {
+    "label": "variant",
+    "note": "Sibling email senders; differ in subject, template and tag.",
+    "by": "draft"
+  },
+  "bf2f5369f1": {
+    "label": "variant",
+    "note": "Explore Tags and Links components with same lifecycle; render different items.",
+    "by": "draft"
+  },
+  "bf71c07266": {
+    "label": "genuine",
+    "note": "EmptyState components identical apart from icon and visible text.",
+    "by": "draft"
+  },
+  "bf967cea1d": {
+    "label": "false",
+    "note": "Import blocks only.",
+    "by": "draft"
+  },
+  "c0eb283d5a": {
+    "label": "genuine",
+    "note": "Identical rootCall helper in scan.ts and mutations.ts.",
+    "by": "draft"
+  },
+  "c0fcb707e6": {
+    "label": "genuine",
+    "note": "Same BackButtonInSidebar component copied; differs only in href and classes.",
+    "by": "draft"
+  },
+  "c2125f3b8d": {
+    "label": "variant",
+    "note": "Both parse Intl date parts in a timezone; return day number vs date string.",
+    "by": "draft"
+  },
+  "c29baf510d": {
+    "label": "genuine",
+    "note": "Same shard-index parsing helper differing only in queue name constant.",
+    "by": "draft"
+  },
+  "c352563cc2": {
+    "label": "variant",
+    "note": "Switch-case presets for single vs multi choice; per-type preset bodies. Fragments only.",
+    "by": "draft"
+  },
+  "c36a6b5785": {
+    "label": "false",
+    "note": "Unrelated: WebSocket session hook vs MFA status query (side a cut at 80 lines).",
+    "by": "draft"
+  },
+  "c3c786fcb8": {
+    "label": "false",
+    "note": "Small localStorage read lookalikes with different keys, defaults and validation.",
+    "by": "draft"
+  },
+  "c66fce6297": {
+    "label": "false",
+    "note": "Generated napi-rs native binding loader branches.",
+    "by": "draft"
+  },
+  "c6d2e539c8": {
+    "label": "genuine",
+    "note": "AuthContainer duplicates exported FormContainer exactly.",
+    "by": "draft"
+  },
+  "c71d8e588c": {
+    "label": "genuine",
+    "note": "Same dataset id/name/schema shape declared twice; differ only in schema field typing.",
+    "by": "draft"
+  },
+  "cb777c78a3": {
+    "label": "genuine",
+    "note": "handleMouseEnter and handleMouseMove bodies identical; one handler suffices.",
+    "by": "draft"
+  },
+  "cb8540e3b0": {
+    "label": "false",
+    "note": "Common prisma find-or-throw; different selects and error details, different purposes.",
+    "by": "draft"
+  },
+  "cbd511e817": {
+    "label": "genuine",
+    "note": "EPageTypes enum duplicated in app instead of using constants package.",
+    "by": "draft"
+  },
+  "cc3c333f82": {
+    "label": "variant",
+    "note": "Slug lookup for posts vs pages; could parameterize the collection.",
+    "by": "draft"
+  },
+  "ce060d0b9e": {
+    "label": "false",
+    "note": "Different email expectation helpers with different recipients and titles.",
+    "by": "draft"
+  },
+  "ce4f6135e1": {
+    "label": "variant",
+    "note": "Sibling filter-provider context hooks; could share a factory but each own context.",
+    "by": "draft"
+  },
+  "ce6fd2baa3": {
+    "label": "genuine",
+    "note": "Same location/conferencing/description assembly in route and action; both cut mid-logic.",
+    "by": "draft"
+  },
+  "d0a95e3ea6": {
+    "label": "false",
+    "note": "Small Prisma updates of different fields; trivial lookalike.",
+    "by": "draft"
+  },
+  "d22d9df483": {
+    "label": "genuine",
+    "note": "DemoCursor component copied between web and landing apps; cut off but identical as shown.",
+    "by": "draft"
+  },
+  "d4681cc296": {
+    "label": "false",
+    "note": "Contentlayer document type config objects.",
+    "by": "draft"
+  },
+  "d47843ee8a": {
+    "label": "variant",
+    "note": "Per-entity query invalidation helpers; same pattern, different tRPC routers and keys.",
+    "by": "draft"
+  },
+  "d66bd81565": {
+    "label": "genuine",
+    "note": "useStableTriggerRef hook copied verbatim into two design-system components.",
+    "by": "draft"
+  },
+  "d6b20e027e": {
+    "label": "false",
+    "note": "Unrelated small components sharing only JSX shape.",
+    "by": "draft"
+  },
+  "d71a644f57": {
+    "label": "variant",
+    "note": "Arrowhead icon family sharing the same flip wrapper; differ in path data. Sides cut.",
+    "by": "draft"
+  },
+  "d78359c8c2": {
+    "label": "genuine",
+    "note": "Near-identical item-to-NDJSON mapping; differs only in task id access and lockToVersion source.",
+    "by": "draft"
+  },
+  "d80fe176d7": {
+    "label": "genuine",
+    "note": "Two folder query handlers identical except return key folders vs data.",
+    "by": "draft"
+  },
+  "d9d20235d6": {
+    "label": "false",
+    "note": "Generated GraphQL type policy types.",
+    "by": "draft"
+  },
+  "da2393c840": {
+    "label": "variant",
+    "note": "Sibling email send functions; differ in template, subject key and props.",
+    "by": "draft"
+  },
+  "da3d3a4668": {
+    "label": "false",
+    "note": "Generic rect shape shared by unrelated concepts.",
+    "by": "draft"
+  },
+  "dbac94bd20": {
+    "label": "false",
+    "note": "Different array equality checks; one compares id and status of objects.",
+    "by": "draft"
+  },
+  "dc4dca7554": {
+    "label": "false",
+    "note": "Generated schema types in two generated outputs.",
+    "by": "draft"
+  },
+  "dd8e934343": {
+    "label": "false",
+    "note": "Thin wrappers already delegating to problemResponse; differ in status, message, code.",
+    "by": "draft"
+  },
+  "dda36e1cd6": {
+    "label": "genuine",
+    "note": "Same set-equality helper under two names; belongs in a shared util.",
+    "by": "draft"
+  },
+  "ddf8cd7860": {
+    "label": "false",
+    "note": "Drizzle table index/fkey/policy config for different tables.",
+    "by": "draft"
+  },
+  "dfc7e2710e": {
+    "label": "variant",
+    "note": "Selector factories attaching an account; differ in key names.",
+    "by": "draft"
+  },
+  "e04dff018e": {
+    "label": "false",
+    "note": "shadcn sidebar forwardRef wrappers for different elements.",
+    "by": "draft"
+  },
+  "e08e2b12fc": {
+    "label": "false",
+    "note": "Different survey template definitions already using shared builders; content differs. Both sides cut.",
+    "by": "draft"
+  },
+  "e153bb6a64": {
+    "label": "variant",
+    "note": "Sibling invoice notification emails; shared link logic, different templates and data.",
+    "by": "draft"
+  },
+  "e25e6c5b26": {
+    "label": "genuine",
+    "note": "Identical TOAuthOption type declared in blocks and types packages.",
+    "by": "draft"
+  },
+  "e33949e299": {
+    "label": "false",
+    "note": "Unrelated functions: document processing vs permission-group API handler. Both cut.",
+    "by": "draft"
+  },
+  "e4dc4942aa": {
+    "label": "genuine",
+    "note": "Identical getSupportedDateOperators in two filter config modules.",
+    "by": "draft"
+  },
+  "e4e82953e4": {
+    "label": "false",
+    "note": "Generated type policies duplicated between staging and main schema files.",
+    "by": "draft"
+  },
+  "e5a9316206": {
+    "label": "genuine",
+    "note": "Identical SchedulerInfo type in sibling list/delete scripts.",
+    "by": "draft"
+  },
+  "e6953f2247": {
+    "label": "false",
+    "note": "Small unrelated types sharing x/y/width/height fields.",
+    "by": "draft"
+  },
+  "e6c24397db": {
+    "label": "variant",
+    "note": "Paginated list-expand thunks; same pattern, different lists, one extra relationships fetch.",
+    "by": "draft"
+  },
+  "e7903c1bfb": {
+    "label": "false",
+    "note": "Fetch-then-setState fragment; different endpoints and components.",
+    "by": "draft"
+  },
+  "e8251e3491": {
+    "label": "variant",
+    "note": "Public vs community timeline thunks; deliberate siblings over expandTimeline with different params.",
+    "by": "draft"
+  },
+  "e84c981dde": {
+    "label": "genuine",
+    "note": "Identical stripQuoteFallback in JS normalizer and TS statuses importer.",
+    "by": "draft"
+  },
+  "e8d8deca83": {
+    "label": "genuine",
+    "note": "Identical downloadFile helper copied in two download scripts.",
+    "by": "draft"
+  },
+  "e980ab41f9": {
+    "label": "genuine",
+    "note": "Identical secret-versions route handler in two routers (sides start mid-schema).",
+    "by": "draft"
+  },
+  "e998653780": {
+    "label": "variant",
+    "note": "Two route pages same shape rendering different signing page components.",
+    "by": "draft"
+  },
+  "ec819ffa1e": {
+    "label": "false",
+    "note": "Common route-handler catch/response tail; only error-handling syntax shared.",
+    "by": "draft"
+  },
+  "ec87142ad2": {
+    "label": "genuine",
+    "note": "Inbox empty states identical apart from visible text.",
+    "by": "draft"
+  },
+  "ed735e9db8": {
+    "label": "variant",
+    "note": "Gmail vs Outlook client getters; provider-specific siblings with same token flow.",
+    "by": "draft"
+  },
+  "ee05b9b236": {
+    "label": "false",
+    "note": "Next.js generateMetadata route exports; framework boilerplate.",
+    "by": "draft"
+  },
+  "f0679df021": {
+    "label": "genuine",
+    "note": "Deprecated document route duplicates envelope route handler; differs only in meta.",
+    "by": "draft"
+  },
+  "f4457424b7": {
+    "label": "false",
+    "note": "runQuery Prisma/ClickHouse dispatch boilerplate for different queries.",
+    "by": "draft"
+  },
+  "f579f10cae": {
+    "label": "genuine",
+    "note": "Identical toISO8601String helper pasted in two Zoho CRM services.",
+    "by": "draft"
+  },
+  "f77fd12957": {
+    "label": "false",
+    "note": "Small local form-value types in different apps and forms.",
+    "by": "draft"
+  },
+  "f908170ee2": {
+    "label": "genuine",
+    "note": "getFileURL in space app duplicates identical function in shared utils package.",
+    "by": "draft"
+  },
+  "f9c8643e03": {
+    "label": "false",
+    "note": "Generic CRUD action enum in backend vs frontend, different domains and names.",
+    "by": "draft"
+  },
+  "fb336f66fd": {
+    "label": "variant",
+    "note": "SWR dataroom hooks family differing by endpoint and options.",
+    "by": "draft"
+  },
+  "fbe6bea3e5": {
+    "label": "genuine",
+    "note": "Same morphing-dialog file duplicated under src/components and components.",
+    "by": "draft"
+  },
+  "fbef3424b1": {
+    "label": "genuine",
+    "note": "Same toNumberOrNull helper pasted in two binning modules.",
+    "by": "draft"
+  },
+  "fc3aca0c0c": {
+    "label": "variant",
+    "note": "Footer fragment of sibling integration modals; button variant differs. Fragments only.",
+    "by": "draft"
+  },
+  "fc56534867": {
+    "label": "variant",
+    "note": "Same pagination result tail in sibling event queries; differ in ordering and filters.",
+    "by": "draft"
+  },
+  "fc7be871e5": {
+    "label": "genuine",
+    "note": "dispatch wrapper identical except span name; belongs in shared base or helper.",
+    "by": "draft"
+  },
+  "fcc2e9f19b": {
+    "label": "genuine",
+    "note": "Same stopPropagation+preventDefault helper pasted in two places.",
+    "by": "draft"
+  },
+  "fd53f17171": {
+    "label": "genuine",
+    "note": "Identical attachment filename builder in WhatsApp and LinkedIn apps.",
+    "by": "draft"
+  },
+  "fdbbf83cf3": {
+    "label": "variant",
+    "note": "Invoice vs recurring delete mutations sharing invalidation list; last key differs.",
+    "by": "draft"
+  },
+  "feba3fb9db": {
+    "label": "genuine",
+    "note": "Identical x/y/width/height rect types; canvas type could reuse Rect.",
+    "by": "draft"
+  },
+  "feda9f1678": {
+    "label": "genuine",
+    "note": "Same JSON-to-record guard under two names in two files.",
+    "by": "draft"
+  },
+  "feebd1919e": {
+    "label": "false",
+    "note": "runQuery dispatch boilerplate for different queries.",
+    "by": "draft"
+  },
+  "ff9962c082": {
+    "label": "variant",
+    "note": "Admin list pages with search input; differ in title, dialog and table.",
+    "by": "draft"
+  }
+}

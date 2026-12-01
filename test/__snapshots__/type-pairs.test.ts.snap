@@ -1,0 +1,30 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`hand-made type pairs > explains itself 1`] = `
+"definite definite renamed  interface renamed: same fields with the same types: currency, features, id, name, price
+definite definite renamed  interface against object type, fields reordered and reformatted: same fields with the same types: createdAt, email, id, name, role
+definite definite renamed  same method and index signatures: same fields with the same types: [string], clear, get, set, size
+definite definite renamed  literal union reordered: same members: 'active', 'cancelled', 'expired', 'paused', 'trial'
+definite definite renamed  enum against literal union with the same values: same members: 'active', 'cancelled', 'expired', 'paused', 'trial'
+definite definite renamed  same parents and own fields: same fields with the same types: currency, id, items, status, total
+definite definite renamed  intersection against interface with the same parent: same fields with the same types: amount, customerId, dueAt, id, paid
+definite definite renamed  same shape in a type with a generic field: same fields with the same types: hasMore, items, page, pageSize, total
+likely   likely   renamed  generic four-field shape: identical, but too common to block on: same fields with the same types: height, width, x, y
+likely   likely   renamed  identical but only three fields: same fields with the same types: x, y, z
+likely   likely   fields   same field names, one type differs: same field names; types differ for price
+likely   likely   subset   superset: adds two fields: every field of User is in Member, which adds role, joinedAt
+likely   likely   subset   subset: three of five fields: every field of ProductSummary is in Product, which adds stock, sku
+likely   likely   similar  five of six fields shared, one swapped: 5 of 6 fields in common: email, id, name, phone and 1 more
+likely   likely   fields   optional markers differ: same fields and types; optional markers differ for line2
+likely   likely   fields   same own fields, different parents: same own fields, but they extend different types (Timestamps; nothing)
+likely   likely   renamed  three-member union: same members: 'lg', 'md', 'sm'
+none     none     -        two fields only: 
+none     none     -        different things sharing id, name and createdAt: 
+none     none     -        props types with the same fields: 
+none     none     -        lowercase props types, as in copied component folders: 
+none     none     -        props types not named Props, taken by a component: 
+none     none     -        union inside a larger union: 
+none     none     -        small subset of a large type: 
+none     none     -        union against object type: 
+none     none     -        same names, all types different: "
+`;

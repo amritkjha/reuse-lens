@@ -1,0 +1,9 @@
+{
+  // shared settings; aliases resolve from this file's directory
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@shared/*": ["packages/ui/src/*"],
+    },
+  },
+}

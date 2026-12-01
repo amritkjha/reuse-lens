@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.reuse/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+bench/**/*.local.json
+bench/**/*.local.html

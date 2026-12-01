@@ -1,0 +1,19 @@
+[
+  { "name": "excalidraw", "repo": "excalidraw/excalidraw", "license": "MIT" },
+  { "name": "plane", "repo": "makeplane/plane", "license": "AGPL-3.0" },
+  { "name": "documenso", "repo": "documenso/documenso", "license": "AGPL-3.0" },
+  { "name": "umami", "repo": "umami-software/umami", "license": "MIT" },
+  { "name": "langfuse", "repo": "langfuse/langfuse", "license": "MIT (core)" },
+  { "name": "saleor-dashboard", "repo": "saleor/saleor-dashboard", "license": "BSD-3-Clause" },
+  { "name": "rallly", "repo": "lukevella/rallly", "license": "AGPL-3.0" },
+  { "name": "papermark", "repo": "papermark/papermark", "license": "AGPL-3.0 (core)" },
+  { "name": "inbox-zero", "repo": "elie222/inbox-zero", "license": "AGPL-3.0 (core)" },
+  { "name": "midday", "repo": "midday-ai/midday", "license": "AGPL-3.0" },
+  { "name": "trigger.dev", "repo": "triggerdotdev/trigger.dev", "license": "Apache-2.0" },
+  { "name": "infisical", "repo": "Infisical/infisical", "license": "MIT (core)" },
+  { "name": "formbricks", "repo": "formbricks/formbricks", "license": "AGPL-3.0 (core)" },
+  { "name": "twenty", "repo": "twentyhq/twenty", "license": "AGPL-3.0 (core)" },
+  { "name": "cal.diy", "repo": "calcom/cal.diy", "license": "MIT" },
+  { "name": "mastodon", "repo": "mastodon/mastodon", "license": "AGPL-3.0" },
+  { "name": "taxonomy", "repo": "shadcn-ui/taxonomy", "license": "MIT" }
+]

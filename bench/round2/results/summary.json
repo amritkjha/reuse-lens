@@ -1,0 +1,954 @@
+[
+  {
+    "repo": "excalidraw",
+    "commit": "a0d99e7",
+    "items": 2479,
+    "lines": 96117,
+    "score": 99,
+    "reuse": {
+      "ms": 1792,
+      "clusters": 54,
+      "definite": 6,
+      "likely": 72,
+      "byKind": {
+        "component": 20,
+        "hook": 0,
+        "utility": 51,
+        "type": 7,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 264,
+        "clones": 175,
+        "duplicatedPercent": 1.6147577863320501,
+        "inReuseCluster": 6
+      },
+      "renamed": {
+        "ms": 194,
+        "clones": 532,
+        "duplicatedPercent": 5.267334899765035,
+        "inReuseCluster": 6
+      },
+      "ast": {
+        "ms": 511,
+        "clones": 268,
+        "duplicatedPercent": 2.2363957795838307,
+        "inReuseCluster": 26
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 3,
+        "renamed": 4,
+        "ast": 4
+      },
+      "likely": {
+        "exact": 8,
+        "renamed": 11,
+        "ast": 17
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 2,
+      "likely": 53
+    }
+  },
+  {
+    "repo": "plane",
+    "commit": "723bb17",
+    "items": 5937,
+    "lines": 167644,
+    "score": 97,
+    "reuse": {
+      "ms": 3101,
+      "clusters": 275,
+      "definite": 81,
+      "likely": 343,
+      "byKind": {
+        "component": 175,
+        "hook": 29,
+        "utility": 123,
+        "type": 97,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 332,
+        "clones": 1025,
+        "duplicatedPercent": 6.188096220332733,
+        "inReuseCluster": 94
+      },
+      "renamed": {
+        "ms": 296,
+        "clones": 2728,
+        "duplicatedPercent": 16.06422477209917,
+        "inReuseCluster": 97
+      },
+      "ast": {
+        "ms": 773,
+        "clones": 1588,
+        "duplicatedPercent": 9.943417660680735,
+        "inReuseCluster": 192
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 42,
+        "renamed": 43,
+        "ast": 45
+      },
+      "likely": {
+        "exact": 38,
+        "renamed": 85,
+        "ast": 89
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 32,
+      "likely": 226
+    }
+  },
+  {
+    "repo": "documenso",
+    "commit": "b5d70ee",
+    "items": 4509,
+    "lines": 186527,
+    "score": 97,
+    "reuse": {
+      "ms": 3505,
+      "clusters": 221,
+      "definite": 13,
+      "likely": 309,
+      "byKind": {
+        "component": 91,
+        "hook": 0,
+        "utility": 145,
+        "type": 86,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 221,
+        "clones": 1681,
+        "duplicatedPercent": 10.769392826907097,
+        "inReuseCluster": 141
+      },
+      "renamed": {
+        "ms": 246,
+        "clones": 3429,
+        "duplicatedPercent": 21.289486928397817,
+        "inReuseCluster": 143
+      },
+      "ast": {
+        "ms": 520,
+        "clones": 1863,
+        "duplicatedPercent": 11.77011816902342,
+        "inReuseCluster": 200
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 8,
+        "renamed": 10,
+        "ast": 11
+      },
+      "likely": {
+        "exact": 18,
+        "renamed": 61,
+        "ast": 58
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 1,
+      "likely": 220
+    }
+  },
+  {
+    "repo": "umami",
+    "commit": "dbb8d60",
+    "items": 2452,
+    "lines": 64727,
+    "score": 93,
+    "reuse": {
+      "ms": 1424,
+      "clusters": 181,
+      "definite": 22,
+      "likely": 258,
+      "byKind": {
+        "component": 72,
+        "hook": 41,
+        "utility": 134,
+        "type": 33,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 261,
+        "clones": 1798,
+        "duplicatedPercent": 43.035754175262475,
+        "inReuseCluster": 99
+      },
+      "renamed": {
+        "ms": 298,
+        "clones": 2747,
+        "duplicatedPercent": 57.05885444726226,
+        "inReuseCluster": 69
+      },
+      "ast": {
+        "ms": 467,
+        "clones": 2231,
+        "duplicatedPercent": 45.68391091056953,
+        "inReuseCluster": 198
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 12,
+        "renamed": 15,
+        "ast": 14
+      },
+      "likely": {
+        "exact": 23,
+        "renamed": 56,
+        "ast": 75
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 7,
+      "likely": 166
+    }
+  },
+  {
+    "repo": "langfuse",
+    "commit": "4122225",
+    "items": 17750,
+    "lines": 569372,
+    "score": 98,
+    "reuse": {
+      "ms": 8461,
+      "clusters": 615,
+      "definite": 123,
+      "likely": 685,
+      "byKind": {
+        "component": 101,
+        "hook": 19,
+        "utility": 563,
+        "type": 125,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 826,
+        "clones": 2193,
+        "duplicatedPercent": 3.357899425451752,
+        "inReuseCluster": 137
+      },
+      "renamed": {
+        "ms": 942,
+        "clones": 5353,
+        "duplicatedPercent": 8.918778655900358,
+        "inReuseCluster": 133
+      },
+      "ast": {
+        "ms": 2191,
+        "clones": 2994,
+        "duplicatedPercent": 4.432305987103569,
+        "inReuseCluster": 302
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 45,
+        "renamed": 54,
+        "ast": 70
+      },
+      "likely": {
+        "exact": 60,
+        "renamed": 120,
+        "ast": 139
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 52,
+      "likely": 510
+    }
+  },
+  {
+    "repo": "saleor-dashboard",
+    "commit": "3392f62",
+    "items": 8562,
+    "lines": 241947,
+    "score": 97,
+    "reuse": {
+      "ms": 3541,
+      "clusters": 284,
+      "definite": 47,
+      "likely": 437,
+      "byKind": {
+        "component": 200,
+        "hook": 35,
+        "utility": 167,
+        "type": 82,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 378,
+        "clones": 1510,
+        "duplicatedPercent": 9.364013090570129,
+        "inReuseCluster": 159
+      },
+      "renamed": {
+        "ms": 553,
+        "clones": 4897,
+        "duplicatedPercent": 21.436315186885114,
+        "inReuseCluster": 129
+      },
+      "ast": {
+        "ms": 890,
+        "clones": 1858,
+        "duplicatedPercent": 10.483956637647141,
+        "inReuseCluster": 289
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 15,
+        "renamed": 27,
+        "ast": 28
+      },
+      "likely": {
+        "exact": 29,
+        "renamed": 99,
+        "ast": 87
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 13,
+      "likely": 313
+    }
+  },
+  {
+    "repo": "rallly",
+    "commit": "19241aa",
+    "items": 2993,
+    "lines": 94588,
+    "score": 96,
+    "reuse": {
+      "ms": 1591,
+      "clusters": 120,
+      "definite": 16,
+      "likely": 149,
+      "byKind": {
+        "component": 53,
+        "hook": 5,
+        "utility": 94,
+        "type": 13,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 130,
+        "clones": 326,
+        "duplicatedPercent": 4.722681497068992,
+        "inReuseCluster": 59
+      },
+      "renamed": {
+        "ms": 118,
+        "clones": 578,
+        "duplicatedPercent": 7.745378024951149,
+        "inReuseCluster": 62
+      },
+      "ast": {
+        "ms": 308,
+        "clones": 603,
+        "duplicatedPercent": 7.504236080912895,
+        "inReuseCluster": 103
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 8,
+        "renamed": 11,
+        "ast": 9
+      },
+      "likely": {
+        "exact": 6,
+        "renamed": 15,
+        "ast": 27
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 5,
+      "likely": 119
+    }
+  },
+  {
+    "repo": "papermark",
+    "commit": "ed19717",
+    "items": 3152,
+    "lines": 195850,
+    "score": 97,
+    "reuse": {
+      "ms": 2218,
+      "clusters": 177,
+      "definite": 33,
+      "likely": 231,
+      "byKind": {
+        "component": 72,
+        "hook": 15,
+        "utility": 114,
+        "type": 60,
+        "endpoint": 3
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 196,
+        "clones": 1974,
+        "duplicatedPercent": 14.968454996788067,
+        "inReuseCluster": 115
+      },
+      "renamed": {
+        "ms": 307,
+        "clones": 2891,
+        "duplicatedPercent": 20.826934285143007,
+        "inReuseCluster": 123
+      },
+      "ast": {
+        "ms": 606,
+        "clones": 2218,
+        "duplicatedPercent": 16.081892467269785,
+        "inReuseCluster": 165
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 17,
+        "renamed": 22,
+        "ast": 22
+      },
+      "likely": {
+        "exact": 28,
+        "renamed": 37,
+        "ast": 49
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 7,
+      "likely": 176
+    }
+  },
+  {
+    "repo": "inbox-zero",
+    "commit": "7eec1cc",
+    "items": 10190,
+    "lines": 304408,
+    "score": 98,
+    "reuse": {
+      "ms": 4909,
+      "clusters": 347,
+      "definite": 52,
+      "likely": 450,
+      "byKind": {
+        "component": 63,
+        "hook": 3,
+        "utility": 375,
+        "type": 57,
+        "endpoint": 4
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 306,
+        "clones": 482,
+        "duplicatedPercent": 1.7903614579596043,
+        "inReuseCluster": 62
+      },
+      "renamed": {
+        "ms": 284,
+        "clones": 1455,
+        "duplicatedPercent": 5.0087673641816535,
+        "inReuseCluster": 67
+      },
+      "ast": {
+        "ms": 1053,
+        "clones": 839,
+        "duplicatedPercent": 2.752325980342691,
+        "inReuseCluster": 155
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 18,
+        "renamed": 21,
+        "ast": 29
+      },
+      "likely": {
+        "exact": 24,
+        "renamed": 61,
+        "ast": 79
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 21,
+      "likely": 350
+    }
+  },
+  {
+    "repo": "midday",
+    "commit": "5158731",
+    "items": 4896,
+    "lines": 200664,
+    "score": 95,
+    "reuse": {
+      "ms": 2550,
+      "clusters": 321,
+      "definite": 74,
+      "likely": 421,
+      "byKind": {
+        "component": 191,
+        "hook": 18,
+        "utility": 161,
+        "type": 121,
+        "endpoint": 4
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 233,
+        "clones": 1579,
+        "duplicatedPercent": 9.491904670103061,
+        "inReuseCluster": 257
+      },
+      "renamed": {
+        "ms": 267,
+        "clones": 3702,
+        "duplicatedPercent": 18.998347117885576,
+        "inReuseCluster": 263
+      },
+      "ast": {
+        "ms": 645,
+        "clones": 1977,
+        "duplicatedPercent": 11.324697296819565,
+        "inReuseCluster": 337
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 42,
+        "renamed": 50,
+        "ast": 51
+      },
+      "likely": {
+        "exact": 53,
+        "renamed": 90,
+        "ast": 83
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 21,
+      "likely": 310
+    }
+  },
+  {
+    "repo": "trigger.dev",
+    "commit": "7de4daa",
+    "items": 18658,
+    "lines": 476791,
+    "score": 97,
+    "reuse": {
+      "ms": 9827,
+      "clusters": 789,
+      "definite": 202,
+      "likely": 968,
+      "byKind": {
+        "component": 270,
+        "hook": 4,
+        "utility": 646,
+        "type": 249,
+        "endpoint": 1
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 1013,
+        "clones": 3008,
+        "duplicatedPercent": 5.275165689302196,
+        "inReuseCluster": 216
+      },
+      "renamed": {
+        "ms": 1490,
+        "clones": 7288,
+        "duplicatedPercent": 12.248646726118185,
+        "inReuseCluster": 253
+      },
+      "ast": {
+        "ms": 2666,
+        "clones": 4154,
+        "duplicatedPercent": 6.873383557057523,
+        "inReuseCluster": 409
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 69,
+        "renamed": 83,
+        "ast": 89
+      },
+      "likely": {
+        "exact": 62,
+        "renamed": 137,
+        "ast": 143
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 105,
+      "likely": 782
+    }
+  },
+  {
+    "repo": "infisical",
+    "commit": "70fb951b",
+    "items": 27427,
+    "lines": 1017982,
+    "score": 95,
+    "reuse": {
+      "ms": 32152,
+      "clusters": 1890,
+      "definite": 453,
+      "likely": 3893,
+      "byKind": {
+        "component": 593,
+        "hook": 724,
+        "utility": 1616,
+        "type": 1260,
+        "endpoint": 153
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 11242,
+        "clones": 9105,
+        "duplicatedPercent": 9.91875583634384,
+        "inReuseCluster": 1318
+      },
+      "renamed": {
+        "ms": 12470,
+        "clones": 29188,
+        "duplicatedPercent": 33.54194304255142,
+        "inReuseCluster": 1464
+      },
+      "ast": {
+        "ms": 17405,
+        "clones": 10814,
+        "duplicatedPercent": 11.496377953466611,
+        "inReuseCluster": 1989
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 159,
+        "renamed": 245,
+        "ast": 190
+      },
+      "likely": {
+        "exact": 204,
+        "renamed": 468,
+        "ast": 434
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 188,
+      "likely": 3262
+    }
+  },
+  {
+    "repo": "formbricks",
+    "commit": "2effcf4",
+    "items": 17672,
+    "lines": 382968,
+    "score": 97,
+    "reuse": {
+      "ms": 11423,
+      "clusters": 730,
+      "definite": 174,
+      "likely": 1024,
+      "byKind": {
+        "component": 105,
+        "hook": 18,
+        "utility": 915,
+        "type": 151,
+        "endpoint": 9
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 677,
+        "clones": 1125,
+        "duplicatedPercent": 3.0920535412587933,
+        "inReuseCluster": 155
+      },
+      "renamed": {
+        "ms": 922,
+        "clones": 3704,
+        "duplicatedPercent": 9.217070308984615,
+        "inReuseCluster": 166
+      },
+      "ast": {
+        "ms": 3603,
+        "clones": 1469,
+        "duplicatedPercent": 3.8187533272524434,
+        "inReuseCluster": 312
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 67,
+        "renamed": 82,
+        "ast": 83
+      },
+      "likely": {
+        "exact": 88,
+        "renamed": 152,
+        "ast": 150
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 83,
+      "likely": 831
+    }
+  },
+  {
+    "repo": "twenty",
+    "commit": "975cf493",
+    "items": 32294,
+    "lines": 857388,
+    "score": 96,
+    "reuse": {
+      "ms": 50039,
+      "clusters": 1398,
+      "definite": 290,
+      "likely": 1759,
+      "byKind": {
+        "component": 232,
+        "hook": 114,
+        "utility": 1128,
+        "type": 572,
+        "endpoint": 3
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 11994,
+        "clones": 7304,
+        "duplicatedPercent": 6.534995855578035,
+        "inReuseCluster": 468
+      },
+      "renamed": {
+        "ms": 22105,
+        "clones": 21736,
+        "duplicatedPercent": 17.589996345778484,
+        "inReuseCluster": 539
+      },
+      "ast": {
+        "ms": 15559,
+        "clones": 10934,
+        "duplicatedPercent": 9.149447543105303,
+        "inReuseCluster": 974
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 124,
+        "renamed": 159,
+        "ast": 164
+      },
+      "likely": {
+        "exact": 169,
+        "renamed": 395,
+        "ast": 398
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 116,
+      "likely": 1223
+    }
+  },
+  {
+    "repo": "cal.diy",
+    "commit": "ae027bb",
+    "items": 7313,
+    "lines": 205693,
+    "score": 97,
+    "reuse": {
+      "ms": 6473,
+      "clusters": 366,
+      "definite": 81,
+      "likely": 464,
+      "byKind": {
+        "component": 126,
+        "hook": 33,
+        "utility": 213,
+        "type": 163,
+        "endpoint": 10
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 1371,
+        "clones": 2527,
+        "duplicatedPercent": 9.489256087257086,
+        "inReuseCluster": 139
+      },
+      "renamed": {
+        "ms": 3010,
+        "clones": 4650,
+        "duplicatedPercent": 17.177058529841002,
+        "inReuseCluster": 116
+      },
+      "ast": {
+        "ms": 8215,
+        "clones": 3154,
+        "duplicatedPercent": 10.980360233962932,
+        "inReuseCluster": 237
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 41,
+        "renamed": 45,
+        "ast": 50
+      },
+      "likely": {
+        "exact": 68,
+        "renamed": 106,
+        "ast": 103
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 28,
+      "likely": 329
+    }
+  },
+  {
+    "repo": "mastodon",
+    "commit": "1c639d6",
+    "items": 2622,
+    "lines": 70666,
+    "score": 98,
+    "reuse": {
+      "ms": 1713,
+      "clusters": 74,
+      "definite": 6,
+      "likely": 100,
+      "byKind": {
+        "component": 27,
+        "hook": 4,
+        "utility": 68,
+        "type": 6,
+        "endpoint": 1
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 167,
+        "clones": 97,
+        "duplicatedPercent": 1.2242202580514072,
+        "inReuseCluster": 14
+      },
+      "renamed": {
+        "ms": 130,
+        "clones": 301,
+        "duplicatedPercent": 4.851163263232754,
+        "inReuseCluster": 16
+      },
+      "ast": {
+        "ms": 365,
+        "clones": 245,
+        "duplicatedPercent": 2.577136537505454,
+        "inReuseCluster": 34
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 0,
+        "renamed": 2,
+        "ast": 3
+      },
+      "likely": {
+        "exact": 3,
+        "renamed": 28,
+        "ast": 16
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 2,
+      "likely": 60
+    }
+  },
+  {
+    "repo": "taxonomy",
+    "commit": "298a885",
+    "items": 274,
+    "lines": 5156,
+    "score": 97,
+    "reuse": {
+      "ms": 619,
+      "clusters": 5,
+      "definite": 0,
+      "likely": 10,
+      "byKind": {
+        "component": 3,
+        "hook": 0,
+        "utility": 7,
+        "type": 0,
+        "endpoint": 0
+      }
+    },
+    "jscpd": {
+      "exact": {
+        "ms": 51,
+        "clones": 5,
+        "duplicatedPercent": 0.7921049214387741,
+        "inReuseCluster": 1
+      },
+      "renamed": {
+        "ms": 53,
+        "clones": 120,
+        "duplicatedPercent": 21.37384755226594,
+        "inReuseCluster": 2
+      },
+      "ast": {
+        "ms": 62,
+        "clones": 106,
+        "duplicatedPercent": 14.675592173017508,
+        "inReuseCluster": 3
+      }
+    },
+    "alsoFoundByJscpd": {
+      "definite": {
+        "exact": 0,
+        "renamed": 0,
+        "ast": 0
+      },
+      "likely": {
+        "exact": 0,
+        "renamed": 1,
+        "ast": 1
+      }
+    },
+    "foundByNoJscpdConfig": {
+      "definite": 0,
+      "likely": 9
+    }
+  }
+]
