@@ -1,6 +1,6 @@
 {
   "name": "reuse-lens",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Finds components, hooks, utilities, fetch calls and types that agent-written frontend code rebuilds instead of reusing.",
   "type": "module",
   "license": "MIT",
@@ -29,7 +29,8 @@
     "typecheck": "tsc -p tsconfig.json",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
-    "check": "npm run lint && npm run typecheck && npm test && npm run build"
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "npm run check"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.12.0",

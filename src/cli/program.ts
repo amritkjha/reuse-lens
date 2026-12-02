@@ -4,7 +4,7 @@ import { guardCommand } from './commands/guard.js'
 import { inventoryCommand } from './commands/inventory.js'
 import { searchCommand } from './commands/search.js'
 
-export const VERSION = '0.2.0'
+export const VERSION = '0.2.1'
 
 /** Builds the CLI. Kept separate from bin.ts so tests can inspect it without running it. */
 export function createProgram(): Command {
