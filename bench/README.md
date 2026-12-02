@@ -39,7 +39,11 @@ The pairs are spread round-robin across repos, in a fixed pseudo-random order. E
 
 Blindness is partial. jscpd's exact clones are often fragments (a run of lines starting mid-function), while reuse always reports whole declarations, so the shape of a pair can hint at its source. jscpd's AST pairs are whole functions, like reuse's.
 
-The first labels are drafts, written by Claude subagents from the same rubric and blind in the same way. `node bench/review.mjs --round <n>` builds a local page to check and change each one; exported labels carry `reviewed: true`. `bench/RESULTS.md` states how many labels a person has reviewed, and the results are only final when that count is all of them.
+Labels come from a panel of three AI reviewers, each labelling every pair blind and independently from the rubric above:
+- **Claude Opus** wrote the first labels (`round<n>/labels.json`), as subagents.
+- **Claude Sonnet** and **Claude Haiku** labelled the same pairs with `node bench/crosscheck.mjs --round <n> --reviewer <model>` (`round<n>/labels-<model>.json`). They never saw the first labels, the tool or the tier.
+
+The reported precision is the **majority vote**: a pair counts as genuine when at least two of the three call it genuine. `RESULTS.md` also gives each reviewer's own numbers, the share where all three agree, and pairwise agreement with Cohen's kappa (0.54 to 0.74, moderate to substantial). The reviewers are three models from one vendor, so they may share blind spots; no labels have been checked by a person. `node bench/review.mjs --round <n>` builds a local page for a person to label pairs, with nothing pre-selected; only pairs a person picks are marked `reviewed`.
 
 ## Rounds
 

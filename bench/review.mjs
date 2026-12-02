@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Builds bench/labels/review.local.html: every blind pair side by side, with
 // the draft label (bench/labels/labels.json) pre-selected. Change any label,
-// then "Export" downloads labels.json to replace the draft. Choices persist in
+// then "Export" downloads labels.json to replace the draft; only pairs
+// a person set are marked reviewed. Choices persist in
 // the browser's localStorage between visits. Contains code: local only.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -68,7 +69,7 @@ const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'
 pairs.forEach((p, i) => {
   const el = document.createElement('section');
   el.className = 'pair';
-  const cur = current(p.id);
+  const cur = saved[p.id] || {}; // nothing pre-selected: a person picks every label
   const d = draft[p.id] || {};
   el.innerHTML = \`<div class="meta"><b>\${i + 1}.</b><span class="muted">\${esc(p.repo)} · \${p.id}</span>
     <span class="labels">\${['genuine','variant','false'].map((l) => \`<label class="\${l}"><input type="radio" name="l-\${p.id}" value="\${l}" \${cur.label === l ? 'checked' : ''}>\${l}</label>\`).join('')}</span>
@@ -89,7 +90,7 @@ function persist() {
 }
 persist();
 document.getElementById('export').addEventListener('click', () => {
-  const out = Object.fromEntries(pairs.map((p) => [p.id, { ...current(p.id), reviewed: true }]));
+  const out = Object.fromEntries(pairs.map((p) => [p.id, saved[p.id]?.label ? { ...current(p.id), reviewed: true } : (draft[p.id] || {})]));
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2) + '\\n'], { type: 'application/json' }));
   a.download = 'labels.json';

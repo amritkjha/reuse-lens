@@ -1,0 +1,1502 @@
+{
+  "49d4b7d939": {
+    "label": "variant",
+    "note": "Two SWR hooks for different drive endpoints and types; same shape but distinct purposes, small.",
+    "by": "sonnet"
+  },
+  "87230fb1e4": {
+    "label": "genuine",
+    "note": "Placeholder components identical apart from icon and translation namespace; could be one shared component.",
+    "by": "sonnet"
+  },
+  "cb8540e3b0": {
+    "label": "false",
+    "note": "Both are small prisma findFirst lookups by id with different selects and errors; different purposes.",
+    "by": "sonnet"
+  },
+  "514849a683": {
+    "label": "variant",
+    "note": "Sibling field-display hooks per field type, same pattern, differing only in types.",
+    "by": "sonnet"
+  },
+  "d22d9df483": {
+    "label": "genuine",
+    "note": "Near-identical DemoCursor component copied across web and landing apps; only a comment differs (cut off).",
+    "by": "sonnet"
+  },
+  "664f09be00": {
+    "label": "false",
+    "note": "Route handler preamble boilerplate in different HTTP methods; shared syntax only.",
+    "by": "sonnet"
+  },
+  "00b4ef2107": {
+    "label": "false",
+    "note": "Test afterAll cleanup boilerplate in separate integration specs; fragment, differs in stop target.",
+    "by": "sonnet"
+  },
+  "bea34fdd60": {
+    "label": "genuine",
+    "note": "Identical component with different names in two files; should be one shared component.",
+    "by": "sonnet"
+  },
+  "37924c5f68": {
+    "label": "false",
+    "note": "Generated GraphQL type policies; generated code.",
+    "by": "sonnet"
+  },
+  "342c17b35f": {
+    "label": "genuine",
+    "note": "Same plain-object type guard duplicated in two files; should share one helper.",
+    "by": "sonnet"
+  },
+  "9fc1bd5546": {
+    "label": "variant",
+    "note": "Two status-to-color mappers over different theme token groups (text vs border); same shape, distinct return types, could be generic but defensible.",
+    "by": "sonnet"
+  },
+  "d47843ee8a": {
+    "label": "variant",
+    "note": "Per-entity query invalidation helpers in one file; different entities and keys, deliberate sibling pattern.",
+    "by": "sonnet"
+  },
+  "d66bd81565": {
+    "label": "genuine",
+    "note": "Identical useStableTriggerRef hook pasted in two design-system components; should be a shared hook.",
+    "by": "sonnet"
+  },
+  "2dd53afabd": {
+    "label": "false",
+    "note": "Different SVG illustrations (archived module vs no access); generated-like path data. Code cut off; only structure shared.",
+    "by": "sonnet"
+  },
+  "b33506aeef": {
+    "label": "variant",
+    "note": "Two tiny wrapper pages (settings vs admin) with identical body; separate routes, trivial, defensible to keep.",
+    "by": "sonnet"
+  },
+  "cb777c78a3": {
+    "label": "variant",
+    "note": "Adjacent mouse-enter and mouse-move handlers with identical bodies; could be one callback but trivial and intentional.",
+    "by": "sonnet"
+  },
+  "29e7195500": {
+    "label": "genuine",
+    "note": "Same HomepageFeatures component duplicated as .tsx and .js in same folder; identical apart from type annotation.",
+    "by": "sonnet"
+  },
+  "fc7be871e5": {
+    "label": "variant",
+    "note": "Dispatch wrapper in two sibling dispatcher classes; same tracing/metric boilerplate, differing span name. Could share a base, but sibling design.",
+    "by": "sonnet"
+  },
+  "732af949e3": {
+    "label": "variant",
+    "note": "Two react-query hooks with same date/filter boilerplate but different endpoints and params; sibling hook family.",
+    "by": "sonnet"
+  },
+  "475ce3075d": {
+    "label": "genuine",
+    "note": "Identical escapeRegExp helper copied in two files of the same utils folder; should be shared.",
+    "by": "sonnet"
+  },
+  "c3c786fcb8": {
+    "label": "variant",
+    "note": "Similar try/catch localStorage JSON array readers, but different keys, validation and types; small, defensible separately.",
+    "by": "sonnet"
+  },
+  "66cb7a4d6d": {
+    "label": "genuine",
+    "note": "Identical plan-check bodies in same file under different names; should share one helper.",
+    "by": "sonnet"
+  },
+  "f908170ee2": {
+    "label": "genuine",
+    "note": "Identical getFileURL helper pasted in space app and shared utils package; should import the shared one.",
+    "by": "sonnet"
+  },
+  "93a54a6ff7": {
+    "label": "genuine",
+    "note": "Row-to-message mapping duplicated across store.ts and store-read-utils.ts; differs only in bcc parsing. Both sides cut off.",
+    "by": "sonnet"
+  },
+  "e6953f2247": {
+    "label": "false",
+    "note": "Unrelated type declarations; share only x/y/width/height fields.",
+    "by": "sonnet"
+  },
+  "a2d25bae5b": {
+    "label": "variant",
+    "note": "Sibling hero sections using same layout components with different text; one adds a visual and background.",
+    "by": "sonnet"
+  },
+  "4580c417a8": {
+    "label": "genuine",
+    "note": "med is a midpoint helper on raw arrays; equivalent to existing pointCenter in math package.",
+    "by": "sonnet"
+  },
+  "9f3a8ab6cc": {
+    "label": "false",
+    "note": "Import blocks only, with minor differences.",
+    "by": "sonnet"
+  },
+  "15c6e438b5": {
+    "label": "variant",
+    "note": "Join and leave email templates with same structure; differ in text and image. Could share a base, but defensible.",
+    "by": "sonnet"
+  },
+  "f0679df021": {
+    "label": "variant",
+    "note": "Deprecated document-router route and envelope route with same handler; differing metadata, kept for API compatibility.",
+    "by": "sonnet"
+  },
+  "ee05b9b236": {
+    "label": "false",
+    "note": "Next.js generateMetadata boilerplate with different page-specific strings; framework convention.",
+    "by": "sonnet"
+  },
+  "a5b550f564": {
+    "label": "variant",
+    "note": "Per-template send functions with the same structure but different subjects and components; deliberate sibling pattern.",
+    "by": "sonnet"
+  },
+  "e6c24397db": {
+    "label": "variant",
+    "note": "Mastodon expand-list action creators for different lists; parallel pattern, mutes also fetches relationships; could be a factory.",
+    "by": "sonnet"
+  },
+  "93582a891e": {
+    "label": "genuine",
+    "note": "Identical scrollElementIntoContainer function in two files, differing only in padding constant name; should be shared.",
+    "by": "sonnet"
+  },
+  "8b04f5a35a": {
+    "label": "false",
+    "note": "Next.js page wrapper boilerplate; different pages and components, short lookalike.",
+    "by": "sonnet"
+  },
+  "276f70c2a3": {
+    "label": "genuine",
+    "note": "Identical interface declarations differing only in name; the adapter could import the shared VideoCallData type.",
+    "by": "sonnet"
+  },
+  "8688d43218": {
+    "label": "false",
+    "note": "Pagination result return tail shared across find functions; boilerplate fragment, different queries.",
+    "by": "sonnet"
+  },
+  "c6d2e539c8": {
+    "label": "genuine",
+    "note": "Identical container component copied under a different name; AuthContainer should use FormContainer.",
+    "by": "sonnet"
+  },
+  "9a99523cda": {
+    "label": "false",
+    "note": "Different type guards for different shapes; only share Array.isArray/length check syntax.",
+    "by": "sonnet"
+  },
+  "4aedb42189": {
+    "label": "variant",
+    "note": "Settings pages with the same layout (access check, header, banner), different scopes and content; audit page adds entitlement.",
+    "by": "sonnet"
+  },
+  "181726ea17": {
+    "label": "genuine",
+    "note": "Identical createManualWaitpoint signature in engine and waitpointSystem; engine is a wrapper that could reuse a shared params type.",
+    "by": "sonnet"
+  },
+  "62c97e23b3": {
+    "label": "false",
+    "note": "Small server actions sharing only the standard actionClient/prisma update skeleton; different fields and logic.",
+    "by": "sonnet"
+  },
+  "3f1552f347": {
+    "label": "genuine",
+    "note": "Same transaction fields and attachments shape duplicated as types in worker and db package; should share one type.",
+    "by": "sonnet"
+  },
+  "4e89cc1a37": {
+    "label": "genuine",
+    "note": "Identical handleDragFinished function pasted in MultiDimension and Dimension; should be shared.",
+    "by": "sonnet"
+  },
+  "730eb62e50": {
+    "label": "variant",
+    "note": "Parallel behavior-description entries for two enums with similar but differing text; deliberate config siblings.",
+    "by": "sonnet"
+  },
+  "fdbbf83cf3": {
+    "label": "variant",
+    "note": "Delete mutations for invoice vs recurring invoice with similar invalidation lists; different mutations and extra invalidations.",
+    "by": "sonnet"
+  },
+  "45ea118e85": {
+    "label": "false",
+    "note": "Test fixture data fragments with repeated null fields; no meaningful logic to consolidate.",
+    "by": "sonnet"
+  },
+  "60aec5bf1b": {
+    "label": "variant",
+    "note": "Per-metadata-entity converters of identical structure differing by metadataName; deliberate pattern, could be generic factory.",
+    "by": "sonnet"
+  },
+  "e8d8deca83": {
+    "label": "genuine",
+    "note": "Identical downloadFile helper pasted in two scripts; should be a shared script utility.",
+    "by": "sonnet"
+  },
+  "13fee4b098": {
+    "label": "variant",
+    "note": "Sibling test helpers simulating different pointer sequences; share setup but each tests a distinct scenario.",
+    "by": "sonnet"
+  },
+  "1b7bea4cff": {
+    "label": "variant",
+    "note": "Route wrapper components following the same parse-query pattern; each has different params handling and component.",
+    "by": "sonnet"
+  },
+  "f9c8643e03": {
+    "label": "false",
+    "note": "Small identical enum in backend vs frontend, different domains and packages; not worth consolidating.",
+    "by": "sonnet"
+  },
+  "f579f10cae": {
+    "label": "genuine",
+    "note": "Identical toISO8601String helper pasted in two CRM service files; should be shared.",
+    "by": "sonnet"
+  },
+  "af53bf2366": {
+    "label": "genuine",
+    "note": "Identical WorkflowStep interface declared in two files; should share one type.",
+    "by": "sonnet"
+  },
+  "0b0e89d268": {
+    "label": "variant",
+    "note": "Paginated fetch thunks for different endpoints in same Redux style; could be factored but distinct.",
+    "by": "sonnet"
+  },
+  "2d64ce219d": {
+    "label": "genuine",
+    "note": "Identical parseInputDate helper copied in two search-query files; should be shared.",
+    "by": "sonnet"
+  },
+  "adf9f829cd": {
+    "label": "variant",
+    "note": "Same team-membership check at start of different API handlers; boilerplate auth preamble, could be middleware.",
+    "by": "sonnet"
+  },
+  "19980c8b82": {
+    "label": "false",
+    "note": "Different purposes: safe Result-wrapped parse vs generic typed deserializer; trivial lookalikes.",
+    "by": "sonnet"
+  },
+  "ce4f6135e1": {
+    "label": "variant",
+    "note": "Context hook per provider with identical structure; sibling pattern for different contexts, defensible to keep.",
+    "by": "sonnet"
+  },
+  "183937ea27": {
+    "label": "false",
+    "note": "Type guards over different element type sets; overlapping lists but distinct predicates.",
+    "by": "sonnet"
+  },
+  "e153bb6a64": {
+    "label": "variant",
+    "note": "Sibling notification email builders sharing link setup; different templates, fields and subject logic.",
+    "by": "sonnet"
+  },
+  "2278b0b870": {
+    "label": "variant",
+    "note": "Overlapping interfaces; one is a superset with eventName and propertyValue. Different query result shapes.",
+    "by": "sonnet"
+  },
+  "bc77202be1": {
+    "label": "variant",
+    "note": "Sibling element validators for different types, same label-issue pattern; Matrix handles rows and columns.",
+    "by": "sonnet"
+  },
+  "3c8e6a84ef": {
+    "label": "genuine",
+    "note": "Identical safeSend helper copied across two worker entry points; should be shared.",
+    "by": "sonnet"
+  },
+  "353b766517": {
+    "label": "genuine",
+    "note": "Same startDate/endDate refine block duplicated; could share a common filter schema with date validation.",
+    "by": "sonnet"
+  },
+  "ab992b6ad7": {
+    "label": "false",
+    "note": "Different axios error predicates checking different statuses and messages; only share isAxiosError syntax.",
+    "by": "sonnet"
+  },
+  "27b07553c1": {
+    "label": "false",
+    "note": "Different API handlers sharing auth/boilerplate; distinct logic (link transfer vs permission-group CRUD). Truncated.",
+    "by": "sonnet"
+  },
+  "0321e300c0": {
+    "label": "variant",
+    "note": "Sibling next-safe-action wrappers delegating to different confirm functions with different inputs.",
+    "by": "sonnet"
+  },
+  "16f22442a8": {
+    "label": "variant",
+    "note": "Sibling react-query hooks for different endpoints with same date/filter pattern; each has own params.",
+    "by": "sonnet"
+  },
+  "15bed43eba": {
+    "label": "variant",
+    "note": "Rotation factories for different providers following the same TRotationFactory pattern; provider logic differs. Truncated.",
+    "by": "sonnet"
+  },
+  "bd03e1f39e": {
+    "label": "variant",
+    "note": "Per-integration app-list fetchers for Supabase and Checkly; same shape, different endpoints and headers; defensible siblings.",
+    "by": "sonnet"
+  },
+  "a3f45dccbf": {
+    "label": "false",
+    "note": "Small distinct type declarations sharing a few fields; OverdueSlot has extra anomaly fields.",
+    "by": "sonnet"
+  },
+  "3a9a9812a7": {
+    "label": "false",
+    "note": "Standard context-hook boilerplate for different contexts, with different error messages.",
+    "by": "sonnet"
+  },
+  "c36a6b5785": {
+    "label": "false",
+    "note": "Large WebSocket session hook versus small polling query; only incidental overlap. Side a is cut off.",
+    "by": "sonnet"
+  },
+  "82ae120fba": {
+    "label": "false",
+    "note": "Repeated test setup fixtures in one integration test file; fragments, not worth consolidating.",
+    "by": "sonnet"
+  },
+  "45beb1f1d8": {
+    "label": "false",
+    "note": "Different API client functions for different endpoints; similar fetch pattern only.",
+    "by": "sonnet"
+  },
+  "2c50abf6ba": {
+    "label": "genuine",
+    "note": "Identical hasPermissions function duplicated across two files in the platform package.",
+    "by": "sonnet"
+  },
+  "dda36e1cd6": {
+    "label": "genuine",
+    "note": "Identical set-equality helper in two files, differing only in names; should be a shared util.",
+    "by": "sonnet"
+  },
+  "dfc7e2710e": {
+    "label": "variant",
+    "note": "Sibling Redux selector factories in one file, each attaching a different account key.",
+    "by": "sonnet"
+  },
+  "b4fc141f3d": {
+    "label": "genuine",
+    "note": "Both collapse whitespace and trim with identical code; shared normalize helper would serve both.",
+    "by": "sonnet"
+  },
+  "cbd511e817": {
+    "label": "genuine",
+    "note": "Identical EPageTypes enum declared in constants package and space app; should be imported from shared package.",
+    "by": "sonnet"
+  },
+  "284c4dff5c": {
+    "label": "variant",
+    "note": "Public and private upload request schemas share fields and refine call but differ in purpose and extra fields.",
+    "by": "sonnet"
+  },
+  "a93fd884a7": {
+    "label": "variant",
+    "note": "Parallel Google and Microsoft drive provider methods; similar structure but different provider APIs and helpers.",
+    "by": "sonnet"
+  },
+  "f77fd12957": {
+    "label": "genuine",
+    "note": "Identical form-values type in two apps differing only by name; could share one type.",
+    "by": "sonnet"
+  },
+  "9f4df6745c": {
+    "label": "genuine",
+    "note": "Storybook mock copies createExceptionPropertiesFromError logic; same mapping per error type, could import the real function.",
+    "by": "sonnet"
+  },
+  "a2ce42fce7": {
+    "label": "variant",
+    "note": "Blog and guides listing pages share filter/sort pattern but have different layouts and content types.",
+    "by": "sonnet"
+  },
+  "e7903c1bfb": {
+    "label": "false",
+    "note": "Small API fetch-then-setState boilerplate with different endpoints and components.",
+    "by": "sonnet"
+  },
+  "1bd879dfe1": {
+    "label": "false",
+    "note": "Tiny try/catch URL helpers returning different parts and fallbacks; different purposes.",
+    "by": "sonnet"
+  },
+  "595ad55877": {
+    "label": "genuine",
+    "note": "Identical CompressedGap type declared in two sibling files; should be shared.",
+    "by": "sonnet"
+  },
+  "7f0dfe91b6": {
+    "label": "genuine",
+    "note": "Identical getValidAppKeys helper pasted in Lark and Feishu calendar files; Feishu is a Lark copy.",
+    "by": "sonnet"
+  },
+  "bdeeeef9b2": {
+    "label": "variant",
+    "note": "Option types for sibling delete/cancel operations; cancel adds reason; small shape overlap, separate purposes.",
+    "by": "sonnet"
+  },
+  "5a308abe29": {
+    "label": "genuine",
+    "note": "Identical four-field box type; test constant could import PercentageBox from geometry.",
+    "by": "sonnet"
+  },
+  "e8251e3491": {
+    "label": "variant",
+    "note": "Sibling timeline action creators with differing params and endpoints options; deliberate one-liner family.",
+    "by": "sonnet"
+  },
+  "53bf806476": {
+    "label": "genuine",
+    "note": "Same image upload validation (5MB, png/jpeg) copy-pasted; could be a shared validator.",
+    "by": "sonnet"
+  },
+  "2a6c1c7dae": {
+    "label": "false",
+    "note": "Generated OpenAPI contract fragments sharing common field definitions.",
+    "by": "sonnet"
+  },
+  "a295cc85b6": {
+    "label": "false",
+    "note": "MCP tool registration boilerplate; shared outputSchema and handler wrapper skeleton only.",
+    "by": "sonnet"
+  },
+  "9f3c6c7011": {
+    "label": "variant",
+    "note": "Frontend form recurring schema and API schema validate same domain but with different layers; shown parts differ (superRefine vs openapi).",
+    "by": "sonnet"
+  },
+  "feba3fb9db": {
+    "label": "genuine",
+    "note": "Identical Rect type declared twice; canvas type could reuse geometry Rect.",
+    "by": "sonnet"
+  },
+  "25accf3645": {
+    "label": "variant",
+    "note": "Both wrap QueryClientProvider with a state-held client; different props and options, small.",
+    "by": "sonnet"
+  },
+  "ed735e9db8": {
+    "label": "variant",
+    "note": "Gmail and Outlook client getters follow same pattern but use different provider clients.",
+    "by": "sonnet"
+  },
+  "4ad3c48330": {
+    "label": "false",
+    "note": "Shadcn forwardRef boilerplate; different primitives and classes, only shared syntax.",
+    "by": "sonnet"
+  },
+  "1118f623fd": {
+    "label": "variant",
+    "note": "Same signer lookup and permission load prologue in sibling service methods; could extract helper but defensible.",
+    "by": "sonnet"
+  },
+  "2847b558b7": {
+    "label": "genuine",
+    "note": "Identical shared IntersectionObserver helper copy-pasted across two lazy row files.",
+    "by": "sonnet"
+  },
+  "8358a9a3fc": {
+    "label": "variant",
+    "note": "Standard redux makeMapStateToProps boilerplate in two containers; identical but idiomatic and tiny.",
+    "by": "sonnet"
+  },
+  "ff9962c082": {
+    "label": "variant",
+    "note": "Admin list pages with same search-input layout; differ in header, placeholder and table; sibling pages.",
+    "by": "sonnet"
+  },
+  "acb692f136": {
+    "label": "variant",
+    "note": "Two audit-field builders for root vs additional keys; similar shape, different target and fields.",
+    "by": "sonnet"
+  },
+  "03f01038cf": {
+    "label": "false",
+    "note": "Route handler boilerplate delegating to shared publishFAQRoute; already consolidated.",
+    "by": "sonnet"
+  },
+  "05f648097b": {
+    "label": "false",
+    "note": "Generated GraphQL type policies for different types; generated code.",
+    "by": "sonnet"
+  },
+  "d9d20235d6": {
+    "label": "false",
+    "note": "Generated Apollo field policy types for different mutations; generated code.",
+    "by": "sonnet"
+  },
+  "ec819ffa1e": {
+    "label": "false",
+    "note": "Next.js route handler response/error boilerplate tail; small lookalike, different resources.",
+    "by": "sonnet"
+  },
+  "e980ab41f9": {
+    "label": "genuine",
+    "note": "Identical getSecretVersions handler and response schema tail pasted in two routers; one route should be shared.",
+    "by": "sonnet"
+  },
+  "cc3c333f82": {
+    "label": "variant",
+    "note": "Same lookup helper for posts vs pages (with identical no-op null bug); parallel siblings, could be generic but defensible.",
+    "by": "sonnet"
+  },
+  "bf1ec21f8e": {
+    "label": "variant",
+    "note": "Sibling send functions differing in subject, template and tag; same wrapper pattern, each purposeful.",
+    "by": "sonnet"
+  },
+  "2d7f6c0684": {
+    "label": "genuine",
+    "note": "Identical importConfig function copied across managed and dev index workers; should be shared.",
+    "by": "sonnet"
+  },
+  "da2393c840": {
+    "label": "variant",
+    "note": "Per-template send functions following one pattern; differ in subject, template and props type.",
+    "by": "sonnet"
+  },
+  "1530a6f3e8": {
+    "label": "genuine",
+    "note": "Duplicated variable-validation logic blocks within same file with identical messages; near-identical copies, extract helper.",
+    "by": "sonnet"
+  },
+  "4c868be50f": {
+    "label": "false",
+    "note": "One-line logger context helper; trivial lookalike.",
+    "by": "sonnet"
+  },
+  "58dce951a1": {
+    "label": "genuine",
+    "note": "Identical event type declarations for Lark and Feishu apart from name; should share one type.",
+    "by": "sonnet"
+  },
+  "e5a9316206": {
+    "label": "genuine",
+    "note": "Identical SchedulerInfo type declared in two sibling scripts; should be shared.",
+    "by": "sonnet"
+  },
+  "da3d3a4668": {
+    "label": "false",
+    "note": "Generic x/y/width/height rect shape; unrelated semantic types, trivial lookalike.",
+    "by": "sonnet"
+  },
+  "65d2a6f9b6": {
+    "label": "variant",
+    "note": "Same destroy-input-to-flat-entity lookup pattern for different entities; sibling utils, could be generic but each has own exception types.",
+    "by": "sonnet"
+  },
+  "fd53f17171": {
+    "label": "genuine",
+    "note": "Identical attachment filename helper copied across whatsapp and linkedin apps, differing only in function name.",
+    "by": "sonnet"
+  },
+  "2cf28c50dd": {
+    "label": "genuine",
+    "note": "Same extractAadstsCode function duplicated in two files with near-identical logic; one should import the other.",
+    "by": "sonnet"
+  },
+  "b5ad675ef6": {
+    "label": "false",
+    "note": "Generated OpenAPI contract file tail; boilerplate error response and operations export.",
+    "by": "sonnet"
+  },
+  "1882e479bc": {
+    "label": "genuine",
+    "note": "Identical recipientExists helper pasted in find-envelopes and find-documents; should be shared.",
+    "by": "sonnet"
+  },
+  "1058f81154": {
+    "label": "variant",
+    "note": "Sibling menu toggle items with same structure, different action and state; defensible as separate components.",
+    "by": "sonnet"
+  },
+  "0f6c54e559": {
+    "label": "genuine",
+    "note": "Same envelope-to-template field mapping repeated; direct-link function could reuse the util in templates.ts.",
+    "by": "sonnet"
+  },
+  "e04dff018e": {
+    "label": "false",
+    "note": "Shadcn sidebar subcomponents with forwardRef wrapper skeleton; different elements and purposes.",
+    "by": "sonnet"
+  },
+  "8fb8793c1e": {
+    "label": "false",
+    "note": "Trivial Redux action creators returning small objects; only share syntax.",
+    "by": "sonnet"
+  },
+  "c71d8e588c": {
+    "label": "genuine",
+    "note": "Near-identical dataset type declarations (id, name, schemas); differ only in unknown vs Prisma.JsonValue|null; should share one type.",
+    "by": "sonnet"
+  },
+  "d4681cc296": {
+    "label": "variant",
+    "note": "Contentlayer document type configs for guides and blog; same field schema, different path. Deliberate sibling definitions.",
+    "by": "sonnet"
+  },
+  "83fedc9ff8": {
+    "label": "variant",
+    "note": "Span event builders for OK vs ERROR status; near-identical bodies but differing purposes; could share a helper.",
+    "by": "sonnet"
+  },
+  "3c44457203": {
+    "label": "false",
+    "note": "Generated ANTLR parser accessor methods; generated code.",
+    "by": "sonnet"
+  },
+  "605628bda2": {
+    "label": "false",
+    "note": "Minified bundled build output including React runtime; generated code.",
+    "by": "sonnet"
+  },
+  "a966f3e3a1": {
+    "label": "variant",
+    "note": "Sibling checkbox menu items toggling different settings; same pattern, different action and label.",
+    "by": "sonnet"
+  },
+  "ddf8cd7860": {
+    "label": "false",
+    "note": "Drizzle table config with RLS policies and indexes; schema boilerplate for different tables.",
+    "by": "sonnet"
+  },
+  "dbac94bd20": {
+    "label": "false",
+    "note": "Small array equality helpers comparing different things (approval id/status vs string ids).",
+    "by": "sonnet"
+  },
+  "e33949e299": {
+    "label": "false",
+    "note": "Unrelated: document processing function vs API route handler; shown fragments only share generic structure.",
+    "by": "sonnet"
+  },
+  "c66fce6297": {
+    "label": "false",
+    "note": "Generated napi-rs loader boilerplate for different platform bindings.",
+    "by": "sonnet"
+  },
+  "1ddd11af16": {
+    "label": "variant",
+    "note": "Tooltip components with same layout explaining different settings (auth vs signature types); different content.",
+    "by": "sonnet"
+  },
+  "b73b3d984e": {
+    "label": "variant",
+    "note": "Contentlayer Post and Author document type definitions; same config pattern, different fields and purposes.",
+    "by": "sonnet"
+  },
+  "1796fa73b5": {
+    "label": "genuine",
+    "note": "Identical assignSingle helper in two search-query files, differing only in type and variable name; could be shared.",
+    "by": "sonnet"
+  },
+  "d71a644f57": {
+    "label": "false",
+    "note": "Icon components sharing wrapper boilerplate; differ in the SVG path they draw.",
+    "by": "sonnet"
+  },
+  "8583a17115": {
+    "label": "variant",
+    "note": "Batch insert helpers for different Prisma tables; could be generic but each is simple and distinct.",
+    "by": "sonnet"
+  },
+  "84972a8820": {
+    "label": "genuine",
+    "note": "Pagination component copied verbatim across two pages, differing only in name; should be one shared component.",
+    "by": "sonnet"
+  },
+  "03c33542ef": {
+    "label": "variant",
+    "note": "Same gating logic for transcription vs recording, reading different settings fields; could be parameterized but defensible.",
+    "by": "sonnet"
+  },
+  "316f5fb008": {
+    "label": "genuine",
+    "note": "Identical isDataRef type guard defined in two files; differs only in the parameter type annotation.",
+    "by": "sonnet"
+  },
+  "c352563cc2": {
+    "label": "variant",
+    "note": "Preset cases for single vs multi choice elements with identical default choices; deliberate sibling switch branches.",
+    "by": "sonnet"
+  },
+  "7415d97167": {
+    "label": "variant",
+    "note": "Per-client MCP setup instruction components with the same layout but client-specific steps and text.",
+    "by": "sonnet"
+  },
+  "859f8fb29b": {
+    "label": "false",
+    "note": "Different empty states with different content and layout; only share generic centering markup.",
+    "by": "sonnet"
+  },
+  "c0eb283d5a": {
+    "label": "genuine",
+    "note": "Identical rootCall helper pasted in scan.ts and mutations.ts; should be shared.",
+    "by": "sonnet"
+  },
+  "389451cf56": {
+    "label": "genuine",
+    "note": "Same normalizeThreads logic duplicated in two summary files, differing only in filter style and a comment.",
+    "by": "sonnet"
+  },
+  "ce060d0b9e": {
+    "label": "variant",
+    "note": "Test expectation helpers for different email types; same pattern but distinct assertions and parameters.",
+    "by": "sonnet"
+  },
+  "70885c25ee": {
+    "label": "genuine",
+    "note": "Identical getTextChunkRole function in two files within the same package; should be shared.",
+    "by": "sonnet"
+  },
+  "dc4dca7554": {
+    "label": "false",
+    "note": "Generated GraphQL schema types from two different generators, with different syntax; generated code.",
+    "by": "sonnet"
+  },
+  "a556a8f5c0": {
+    "label": "variant",
+    "note": "Contentlayer document type definitions with the same structure but different fields; deliberate siblings.",
+    "by": "sonnet"
+  },
+  "1ea51fa3b7": {
+    "label": "false",
+    "note": "Small UI wrappers with different elements and styles; they share only the className/props pattern.",
+    "by": "sonnet"
+  },
+  "32f8c16884": {
+    "label": "variant",
+    "note": "Fixture gift card entries almost identical apart from last4CodeChars; repeated test data, defensible.",
+    "by": "sonnet"
+  },
+  "4d18bf68e3": {
+    "label": "variant",
+    "note": "Email templates sharing a layout with different content and props; siblings of one pattern.",
+    "by": "sonnet"
+  },
+  "a309534919": {
+    "label": "false",
+    "note": "Different SVG icons that share only the svg wrapper boilerplate.",
+    "by": "sonnet"
+  },
+  "d80fe176d7": {
+    "label": "variant",
+    "note": "Two query handlers in same router, near-identical; differ only in response shape (data: folders). Could share helper but separate endpoints.",
+    "by": "sonnet"
+  },
+  "789be2ce81": {
+    "label": "genuine",
+    "note": "Same BookingAudit type declared twice with minor field differences; should share one type.",
+    "by": "sonnet"
+  },
+  "9a66777d13": {
+    "label": "false",
+    "note": "Import lines and start of labelRenderer; sibling notification components with different message ids and types.",
+    "by": "sonnet"
+  },
+  "41b341d010": {
+    "label": "variant",
+    "note": "Sibling notification components identical apart from type names; deliberate per-notification-type pattern.",
+    "by": "sonnet"
+  },
+  "3e9bbfbf63": {
+    "label": "genuine",
+    "note": "Identical restoreVolume helper pasted in video and audio, differing only in variable name/element type.",
+    "by": "sonnet"
+  },
+  "328f9dff2d": {
+    "label": "false",
+    "note": "Small boilerplate service delete methods hitting different endpoints; standard per-service API pattern.",
+    "by": "sonnet"
+  },
+  "fc3aca0c0c": {
+    "label": "false",
+    "note": "Dialog footer JSX fragments in different integration modals; only syntax overlap, button variant differs.",
+    "by": "sonnet"
+  },
+  "79e22d5060": {
+    "label": "variant",
+    "note": "Bar and line chart renderers share identical tail (base elements, labels, legend) but differ in chart-specific elements; extractable but sibling.",
+    "by": "sonnet"
+  },
+  "6b3088f8a8": {
+    "label": "false",
+    "note": "Trivial single-field prisma update methods on different entities.",
+    "by": "sonnet"
+  },
+  "7451c943ee": {
+    "label": "variant",
+    "note": "View filter and view group dataloaders built identically with different entity keys; could be a factory but deliberate siblings.",
+    "by": "sonnet"
+  },
+  "5e9f98b3a6": {
+    "label": "genuine",
+    "note": "Identical debounce helper pasted into example and common package; example could import it.",
+    "by": "sonnet"
+  },
+  "bf2f5369f1": {
+    "label": "variant",
+    "note": "Sibling explore tabs (Tags/Links) share structure but render different items and dispatch different actions.",
+    "by": "sonnet"
+  },
+  "07236ac307": {
+    "label": "variant",
+    "note": "Paginated findMany service functions for different entities; same pattern, different models and filters.",
+    "by": "sonnet"
+  },
+  "0bb878d974": {
+    "label": "false",
+    "note": "Import blocks with mostly shared imports; not meaningful duplication.",
+    "by": "sonnet"
+  },
+  "8aafd509a4": {
+    "label": "genuine",
+    "note": "Identical CodeBlock copy-to-clipboard component duplicated across two files; should be shared.",
+    "by": "sonnet"
+  },
+  "8474ae3f1b": {
+    "label": "genuine",
+    "note": "KeyField component copied verbatim between hitpay and btcpayserver apps (only line endings differ); cut off, judged from shown part.",
+    "by": "sonnet"
+  },
+  "8e3fcd0916": {
+    "label": "false",
+    "note": "Generated GraphQL type policies; identical shape by construction.",
+    "by": "sonnet"
+  },
+  "22ca0d6b9e": {
+    "label": "variant",
+    "note": "Create vs find-or-create membership; same guards, deliberately different write semantics (create vs upsert).",
+    "by": "sonnet"
+  },
+  "c2125f3b8d": {
+    "label": "false",
+    "note": "Both use Intl formatToParts but compute different things: day number vs date string; small lookalike.",
+    "by": "sonnet"
+  },
+  "003e26ac5c": {
+    "label": "variant",
+    "note": "Two API handlers with identical auth/role scaffolding but different fields and sanitization; could share a factory.",
+    "by": "sonnet"
+  },
+  "3fedc01ab5": {
+    "label": "variant",
+    "note": "Route breadcrumb configs identical except the last label; typical per-route boilerplate with deliberate differences.",
+    "by": "sonnet"
+  },
+  "49f1fef73c": {
+    "label": "genuine",
+    "note": "Identical function copied between helm chart and docker cube.js; should be shared or synced.",
+    "by": "sonnet"
+  },
+  "4419557672": {
+    "label": "false",
+    "note": "Small layout components with different headers; routine boilerplate wrapper.",
+    "by": "sonnet"
+  },
+  "757b0cdf96": {
+    "label": "false",
+    "note": "Generated type policies files with identical output across staging and main schemas.",
+    "by": "sonnet"
+  },
+  "3dede3f06e": {
+    "label": "genuine",
+    "note": "Same tuple equality helper in two files; compareHeading could be reused for grid addresses.",
+    "by": "sonnet"
+  },
+  "e25e6c5b26": {
+    "label": "genuine",
+    "note": "Identical TOAuthOption type declared in two packages; should be one shared type.",
+    "by": "sonnet"
+  },
+  "0bacdbe1b4": {
+    "label": "variant",
+    "note": "Provider config interfaces identical across Zoom and Webex; sibling OAuth providers, defensible separately.",
+    "by": "sonnet"
+  },
+  "b07cbea2c4": {
+    "label": "false",
+    "note": "Page object constructors share only a pattern; different locators and purposes.",
+    "by": "sonnet"
+  },
+  "64830564b9": {
+    "label": "false",
+    "note": "Generated GraphQL type policies for different types sharing field names.",
+    "by": "sonnet"
+  },
+  "fc56534867": {
+    "label": "variant",
+    "note": "Paginated event queries differ in filter and sort order; shared pagination tail could be factored but siblings are deliberate.",
+    "by": "sonnet"
+  },
+  "d0a95e3ea6": {
+    "label": "false",
+    "note": "Small prisma update functions with different fields; trivial lookalike, not worth consolidating.",
+    "by": "sonnet"
+  },
+  "ba047e6b9c": {
+    "label": "variant",
+    "note": "Sibling queueXAudit methods with identical signature shape, differing in action service type; deliberate per-action API.",
+    "by": "sonnet"
+  },
+  "3841385f12": {
+    "label": "genuine",
+    "note": "Identical status union declared twice (ExportJobStatus and DownloadJobStatus); could share one type.",
+    "by": "sonnet"
+  },
+  "9343621de3": {
+    "label": "genuine",
+    "note": "Identical ExportStatus interface duplicated in two export-visits modals; should be shared.",
+    "by": "sonnet"
+  },
+  "b82453829a": {
+    "label": "false",
+    "note": "Common ref declarations in two different modal components; boilerplate lookalike.",
+    "by": "sonnet"
+  },
+  "8c373471d2": {
+    "label": "variant",
+    "note": "Parallel paged query hooks for boards and links differing only in resource name; could be a factory but sibling pattern.",
+    "by": "sonnet"
+  },
+  "4e4f3dca31": {
+    "label": "false",
+    "note": "Different shadcn UI components (navigation viewport vs switch); only share forwardRef/cn syntax.",
+    "by": "sonnet"
+  },
+  "0a56189102": {
+    "label": "variant",
+    "note": "Per-field-type hooks (links vs full name) with same structure; deliberate sibling family, differing types and assertions.",
+    "by": "sonnet"
+  },
+  "bdb85ab797": {
+    "label": "false",
+    "note": "Different key-building one-liners for unrelated domains; small lookalike.",
+    "by": "sonnet"
+  },
+  "fb336f66fd": {
+    "label": "variant",
+    "note": "Sibling SWR hooks for dataroom links and documents; same pattern, different endpoints, types and options.",
+    "by": "sonnet"
+  },
+  "6c80cd8416": {
+    "label": "variant",
+    "note": "Two Graph queries in same file differing in selected fields (subject) and return type; could share a helper but defensible.",
+    "by": "sonnet"
+  },
+  "e4e82953e4": {
+    "label": "false",
+    "note": "Generated Apollo type policy in two generated files; generated code, not worth consolidating.",
+    "by": "sonnet"
+  },
+  "5e1c8a4270": {
+    "label": "genuine",
+    "note": "Identical senderEmailIs helper pasted in two files; should be extracted to shared module.",
+    "by": "sonnet"
+  },
+  "39096f25dc": {
+    "label": "genuine",
+    "note": "Same string-union of suggestion sources declared twice; component should reuse the API type.",
+    "by": "sonnet"
+  },
+  "accd7a474a": {
+    "label": "false",
+    "note": "Standard redux makeMapStateToProps boilerplate pattern; tiny and idiomatic per component.",
+    "by": "sonnet"
+  },
+  "5e81f54ad3": {
+    "label": "false",
+    "note": "Seed data objects with repeated field values; fixtures, not logic worth consolidating.",
+    "by": "sonnet"
+  },
+  "1d99f0e11a": {
+    "label": "false",
+    "note": "Row type vs resource type differ (Date vs string, unknown vs TOrganizationAccess); intentionally distinct shapes.",
+    "by": "sonnet"
+  },
+  "a2741567c8": {
+    "label": "variant",
+    "note": "Sibling group pages sharing layout shell; differ in content (links table vs visitors table).",
+    "by": "sonnet"
+  },
+  "6ab184a88f": {
+    "label": "genuine",
+    "note": "Identical anySurveyHasFilters function duplicated in two utils files; should be shared.",
+    "by": "sonnet"
+  },
+  "b23bafa6f7": {
+    "label": "genuine",
+    "note": "Same cron tag function copied across packages; only parameter name differs.",
+    "by": "sonnet"
+  },
+  "8dfd36e91c": {
+    "label": "variant",
+    "note": "Two query builders in same file share setup preamble but produce different output types; could extract helper but defensible.",
+    "by": "sonnet"
+  },
+  "8c960116f8": {
+    "label": "false",
+    "note": "Drizzle relations declarations for different tables; shared syntax only.",
+    "by": "sonnet"
+  },
+  "140c872a46": {
+    "label": "genuine",
+    "note": "Identical escapeSqlLikePattern helper duplicated across two apps; should be shared.",
+    "by": "sonnet"
+  },
+  "bf71c07266": {
+    "label": "variant",
+    "note": "Same empty-state layout with different icon and text; tags version has search state; could share a component.",
+    "by": "sonnet"
+  },
+  "e4dc4942aa": {
+    "label": "genuine",
+    "note": "Identical getSupportedDateOperators function in two packages in same utils package.",
+    "by": "sonnet"
+  },
+  "50de85b922": {
+    "label": "variant",
+    "note": "Thin query hook wrappers following one pattern, differing in endpoint and types.",
+    "by": "sonnet"
+  },
+  "04068c7ad8": {
+    "label": "variant",
+    "note": "Sibling docs/guides page components with similar layout but different footer and breakpoints.",
+    "by": "sonnet"
+  },
+  "8940e49dc4": {
+    "label": "variant",
+    "note": "Two system-prompt builders with shared structure but distinct rules for UI strings versus blog posts.",
+    "by": "sonnet"
+  },
+  "56463b2917": {
+    "label": "false",
+    "note": "Generated ANTLR parser accessor methods for different rule contexts.",
+    "by": "sonnet"
+  },
+  "3db4148c43": {
+    "label": "variant",
+    "note": "Checkbox and radio settings editors end with identical add-value button markup; differ in value handling; fragment only.",
+    "by": "sonnet"
+  },
+  "1d8e6bb4dc": {
+    "label": "false",
+    "note": "Shadcn wrappers for different Radix primitives; share only className/inset boilerplate, styles differ.",
+    "by": "sonnet"
+  },
+  "9c075449e5": {
+    "label": "false",
+    "note": "Skeleton loaders with different layouts and sizes; only share pulse placeholder syntax.",
+    "by": "sonnet"
+  },
+  "e84c981dde": {
+    "label": "genuine",
+    "note": "Identical stripQuoteFallback helper duplicated in JS and TS files; should be shared.",
+    "by": "sonnet"
+  },
+  "a11e809f90": {
+    "label": "genuine",
+    "note": "Identical resolvablePromise helper copied between example utils and common package.",
+    "by": "sonnet"
+  },
+  "b862ce96e4": {
+    "label": "false",
+    "note": "Generated Apollo type policies; identical generated type across staging and main files.",
+    "by": "sonnet"
+  },
+  "10504d547e": {
+    "label": "variant",
+    "note": "Same shape; internal type uses narrower literal targetPlan versus plan type, API serializer resource separate from domain.",
+    "by": "sonnet"
+  },
+  "f4457424b7": {
+    "label": "variant",
+    "note": "Parallel query dispatchers for different entities; same runQuery pattern, different types and args.",
+    "by": "sonnet"
+  },
+  "3d26bf5e51": {
+    "label": "false",
+    "note": "NestJS constructor dependency injection lists; different services with different dependencies.",
+    "by": "sonnet"
+  },
+  "373dd64d38": {
+    "label": "false",
+    "note": "Different welcome screen components sharing only tunnel wrapper boilerplate; different content.",
+    "by": "sonnet"
+  },
+  "7594cbf109": {
+    "label": "genuine",
+    "note": "Two identical components in same file, differing only in name; one could be reused.",
+    "by": "sonnet"
+  },
+  "8deb2a0424": {
+    "label": "variant",
+    "note": "Same parse-and-log block in two methods of one file; differs in span attributes. Could be extracted but minor.",
+    "by": "sonnet"
+  },
+  "2004b56632": {
+    "label": "genuine",
+    "note": "Identical EErrorAlertType enum duplicated across admin and web apps; should be shared.",
+    "by": "sonnet"
+  },
+  "2cad749226": {
+    "label": "variant",
+    "note": "Sibling contentlayer document types with similar fields; Author adds fields. Deliberate config pattern.",
+    "by": "sonnet"
+  },
+  "36776c4c9b": {
+    "label": "genuine",
+    "note": "Identical DataroomLinkData type declared in two page files; should be shared.",
+    "by": "sonnet"
+  },
+  "c29baf510d": {
+    "label": "genuine",
+    "note": "Same getShardIndexFromShardName logic differing only in queue name; could be shared parameterized helper.",
+    "by": "sonnet"
+  },
+  "62ee898ec4": {
+    "label": "false",
+    "note": "Trivial one-line div wrappers in different packages with different purposes.",
+    "by": "sonnet"
+  },
+  "6efb5a484a": {
+    "label": "variant",
+    "note": "Sibling delete confirmation dialogs with same structure but different messages and props.",
+    "by": "sonnet"
+  },
+  "076805cc94": {
+    "label": "variant",
+    "note": "Parallel permission helpers for link and board; could be generic but tiny and entity-specific.",
+    "by": "sonnet"
+  },
+  "3652ccccd7": {
+    "label": "genuine",
+    "note": "Identical type shape for worker action token result; handler args could reuse the exported gate result type.",
+    "by": "sonnet"
+  },
+  "9c8faed04f": {
+    "label": "genuine",
+    "note": "Identical logout fixture method duplicated within same file, apparently in two fixture objects.",
+    "by": "sonnet"
+  },
+  "94146386bb": {
+    "label": "false",
+    "note": "Separate migrations adding different columns; migration boilerplate with hasColumn guard.",
+    "by": "sonnet"
+  },
+  "505b5a99d9": {
+    "label": "variant",
+    "note": "Near-identical cluster option builders for snapshot vs waitpoint stores; could share a factory but separate by design, slight differences.",
+    "by": "sonnet"
+  },
+  "037feb1826": {
+    "label": "genuine",
+    "note": "Identical getEventTypesPublicByUsername method duplicated across 2024_04_15 and 2024_06_14 service versions.",
+    "by": "sonnet"
+  },
+  "4da27c8da5": {
+    "label": "genuine",
+    "note": "Two identical type declarations in the same file; one could alias the other.",
+    "by": "sonnet"
+  },
+  "3dff2b0716": {
+    "label": "genuine",
+    "note": "isVector and isPoint have identical validation bodies; one can delegate to the other.",
+    "by": "sonnet"
+  },
+  "0aa96a43d7": {
+    "label": "genuine",
+    "note": "Identical type shapes in two files; should share one type.",
+    "by": "sonnet"
+  },
+  "2f62eecfe4": {
+    "label": "variant",
+    "note": "Sibling action-client middlewares; optional vs required auth with different behavior (ability, throw).",
+    "by": "sonnet"
+  },
+  "8ce971af96": {
+    "label": "genuine",
+    "note": "Components identical apart from name; could be one shared API-key rotation credentials component.",
+    "by": "sonnet"
+  },
+  "43f8eada04": {
+    "label": "variant",
+    "note": "OAuth popup callback components for different apps, nearly identical; app-specific message types and small differences.",
+    "by": "sonnet"
+  },
+  "d6b20e027e": {
+    "label": "false",
+    "note": "Tiny unrelated components: a loading spinner and a mobile menu button.",
+    "by": "sonnet"
+  },
+  "49dbf7a858": {
+    "label": "variant",
+    "note": "Sibling settings/analytics pages sharing the same page layout and header; different content, tabs and links.",
+    "by": "sonnet"
+  },
+  "feda9f1678": {
+    "label": "genuine",
+    "note": "Identical helper narrowing JsonValue to a record, pasted in two files; only the parameter type differs slightly.",
+    "by": "sonnet"
+  },
+  "fbe6bea3e5": {
+    "label": "genuine",
+    "note": "Identical type declaration in two copies of the same morphing-dialog component across website directories.",
+    "by": "sonnet"
+  },
+  "4ea4235989": {
+    "label": "variant",
+    "note": "Sibling checklist sections with the same structure but different copy, state helpers and props; defensible to keep separate.",
+    "by": "sonnet"
+  },
+  "ce6fd2baa3": {
+    "label": "genuine",
+    "note": "Same location, conferencing and description-building logic duplicated in the API route and the action; extractable helper.",
+    "by": "sonnet"
+  },
+  "ec87142ad2": {
+    "label": "variant",
+    "note": "Empty-state components with identical layout and different text; could share a component but they are deliberate siblings.",
+    "by": "sonnet"
+  },
+  "3694e22bbc": {
+    "label": "genuine",
+    "note": "Identical box type {x,y,width,height} declared twice under different names; one shared type would suffice.",
+    "by": "sonnet"
+  },
+  "c0fcb707e6": {
+    "label": "variant",
+    "note": "Same-named sidebar back buttons with different hrefs and styling in different features; small, similar but separate.",
+    "by": "sonnet"
+  },
+  "42d8d73bd3": {
+    "label": "genuine",
+    "note": "Identical formatDuration helper pasted in two replay table files.",
+    "by": "sonnet"
+  },
+  "bc59e4f1cd": {
+    "label": "genuine",
+    "note": "Identical getAnswerKind function duplicated between the helm chart and docker cube.js copies.",
+    "by": "sonnet"
+  },
+  "72ad5337b9": {
+    "label": "genuine",
+    "note": "Identical drill-in capture handler with spanBuckets computation pasted across two outlier strip components; extractable shared helper.",
+    "by": "sonnet"
+  },
+  "e08e2b12fc": {
+    "label": "variant",
+    "note": "Survey templates built with same builders but different content, logic and ids; deliberate sibling data definitions. Both cut off.",
+    "by": "sonnet"
+  },
+  "8f4ebe9e1d": {
+    "label": "variant",
+    "note": "Settings card forms for different user fields (name vs email) with the same layout; could share a component but defensible.",
+    "by": "sonnet"
+  },
+  "dd8e934343": {
+    "label": "false",
+    "note": "Small problem-response helpers with different status, message and code; one-call wrappers.",
+    "by": "sonnet"
+  },
+  "a25686de2f": {
+    "label": "genuine",
+    "note": "Two near-identical EventPayloadType declarations in the same package, drifting slightly; should be one shared type.",
+    "by": "sonnet"
+  },
+  "fcc2e9f19b": {
+    "label": "false",
+    "note": "Tiny two-line stopPropagation/preventDefault handler in different packages; trivial lookalike.",
+    "by": "sonnet"
+  },
+  "d78359c8c2": {
+    "label": "variant",
+    "note": "Batch item stream transformers for different input shapes, with differing option fields (version, deployment id); similar but purposeful.",
+    "by": "sonnet"
+  },
+  "a8f3ca9a3c": {
+    "label": "false",
+    "note": "Same four-corner string union declared in unrelated modules (resize vs markers); trivial one-line type.",
+    "by": "sonnet"
+  },
+  "7dc65e7353": {
+    "label": "false",
+    "note": "Imports plus the same AccessPolicyGuard decorator boilerplate on different resolvers; framework config, with one differing option.",
+    "by": "sonnet"
+  },
+  "52e7ee48bb": {
+    "label": "variant",
+    "note": "Mirror functions moveAllLeft/moveAllRight, thin wrappers differing only by direction argument.",
+    "by": "sonnet"
+  },
+  "62584bce39": {
+    "label": "false",
+    "note": "Migration down() functions with similar hasColumn/dropColumn skeleton but different tables and columns; routine boilerplate.",
+    "by": "sonnet"
+  },
+  "bf967cea1d": {
+    "label": "false",
+    "note": "Import blocks plus route handler signature; shared imports only, different handlers.",
+    "by": "sonnet"
+  },
+  "612d2b8def": {
+    "label": "false",
+    "note": "Repeated mock fixture data entries in the same test fixtures file, differing in ids; generated-like data.",
+    "by": "sonnet"
+  },
+  "be4d6d91e7": {
+    "label": "variant",
+    "note": "Two label formatters differing only in escaping function (previewQuote vs agentFence); could share a parameter, but each serves its own audience.",
+    "by": "sonnet"
+  },
+  "2eaac6c42c": {
+    "label": "genuine",
+    "note": "Identical SigningAlgorithm enum duplicated between frontend and backend, differing only in member order and comments.",
+    "by": "sonnet"
+  },
+  "2ec88fc08a": {
+    "label": "variant",
+    "note": "Same bucketfill dropdown item in mobile and desktop toolbars; JSX props only, differing in indentation and context.",
+    "by": "sonnet"
+  },
+  "7949c48fab": {
+    "label": "variant",
+    "note": "Parallel update-mutation hooks for different resources with different endpoints and cache keys; standard pattern.",
+    "by": "sonnet"
+  },
+  "306fe08a78": {
+    "label": "false",
+    "note": "Trivial context hook boilerplate for different contexts.",
+    "by": "sonnet"
+  },
+  "5e0264a4fb": {
+    "label": "genuine",
+    "note": "Identical SyncCertificatesResult interface declared in two PKI sync type files; should be one shared type.",
+    "by": "sonnet"
+  },
+  "e998653780": {
+    "label": "variant",
+    "note": "Parallel route components with the same structure but different page components; the routes are deliberate siblings.",
+    "by": "sonnet"
+  },
+  "0bb1f2b1f4": {
+    "label": "variant",
+    "note": "Numbered API example scripts with same skeleton, each demonstrating a different endpoint; deliberate documentation siblings.",
+    "by": "sonnet"
+  },
+  "56b4f20a4d": {
+    "label": "genuine",
+    "note": "Identical renderer for TagSearchResult in two files; could be one shared function.",
+    "by": "sonnet"
+  },
+  "05c7130d93": {
+    "label": "genuine",
+    "note": "Identical KmipPermission enum duplicated between frontend and backend; could be shared.",
+    "by": "sonnet"
+  },
+  "fbef3424b1": {
+    "label": "genuine",
+    "note": "Identical toNumberOrNull helper pasted in two binning files; trivial but should be shared.",
+    "by": "sonnet"
+  },
+  "feebd1919e": {
+    "label": "false",
+    "note": "Tiny runQuery dispatch wrapper; the same pattern repeated for each query, different purposes.",
+    "by": "sonnet"
+  },
+  "a9f5ce14da": {
+    "label": "false",
+    "note": "Trivial Redux action creators with different action types and payload fields.",
+    "by": "sonnet"
+  },
+  "8d9e84a88e": {
+    "label": "variant",
+    "note": "Per-field-type settings form cards with same structure but different field types, form values and watched settings.",
+    "by": "sonnet"
+  },
+  "3ddef6b201": {
+    "label": "variant",
+    "note": "Parallel fetch actions for favourites and bookmarks differing in endpoint and action names; could be factory but deliberate siblings.",
+    "by": "sonnet"
+  },
+  "42c998cf1d": {
+    "label": "genuine",
+    "note": "Identical TravelSchedule type declared in two places; should share one definition.",
+    "by": "sonnet"
+  },
+  "6fcce4ab90": {
+    "label": "variant",
+    "note": "Sibling ref builders for scores and observations in same file, differing in related fields included.",
+    "by": "sonnet"
+  },
+  "7ec2d1e1bf": {
+    "label": "genuine",
+    "note": "Two near-identical option types in same file differing only in name and a comment word; should share one type.",
+    "by": "sonnet"
+  },
+  "a86696be24": {
+    "label": "variant",
+    "note": "Sibling feature settings pages with same layout, differing in feature key and translations; deliberate pattern.",
+    "by": "sonnet"
+  },
+  "2475e7a22a": {
+    "label": "variant",
+    "note": "SEO landing pages for different audiences share template skeleton; differ in FAQ content keys.",
+    "by": "sonnet"
+  },
+  "4ac3672da3": {
+    "label": "false",
+    "note": "One-line identical string-union type in separate packages (core vs plugins); trivial, package boundary justifies it.",
+    "by": "sonnet"
+  },
+  "19d9556e91": {
+    "label": "variant",
+    "note": "Activity renderers for different fields share a skeleton but differ in icon and message text.",
+    "by": "sonnet"
+  },
+  "0cc8d7f8d9": {
+    "label": "false",
+    "note": "Closing JSX tail fragment only; shows no meaningful shared logic by itself.",
+    "by": "sonnet"
+  },
+  "5d426db0e5": {
+    "label": "false",
+    "note": "React Router root Layout boilerplate per app, with small differences; framework scaffolding.",
+    "by": "sonnet"
+  },
+  "751661f832": {
+    "label": "variant",
+    "note": "Parallel threshold functions returning background vs text colour classes; different values, could be a table but defensible.",
+    "by": "sonnet"
+  },
+  "57be326951": {
+    "label": "genuine",
+    "note": "Identical blank-state sparkline placeholder component duplicated in two alert files.",
+    "by": "sonnet"
+  },
+  "217e6b3af5": {
+    "label": "false",
+    "note": "Small action handlers calling shared createAssetUploadUrl with different profile and entity; already delegates.",
+    "by": "sonnet"
+  }
+}

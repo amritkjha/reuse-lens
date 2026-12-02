@@ -1,0 +1,1002 @@
+{
+  "77e543afd9": {
+    "label": "variant",
+    "note": "Same field shape, but one is a DB row with compactId and the other is a split type; related, not identical.",
+    "by": "haiku"
+  },
+  "4d2960ac6d": {
+    "label": "genuine",
+    "note": "Identical getAuthUrl body differing only by type string and URL helper; a parameterized shared helper fits.",
+    "by": "haiku"
+  },
+  "08a8522933": {
+    "label": "genuine",
+    "note": "Identical toNumber helper copied into two files; should be one shared utility.",
+    "by": "haiku"
+  },
+  "aacb5b5bb8": {
+    "label": "variant",
+    "note": "Same search-state shape, but the second is a richer documented result type with isSearching required.",
+    "by": "haiku"
+  },
+  "280ade5144": {
+    "label": "genuine",
+    "note": "Identical billing-access guard differing only by entity vs board getter; shareable with a parameter.",
+    "by": "haiku"
+  },
+  "2af7c4a053": {
+    "label": "variant",
+    "note": "Similar target-record shapes; one has optional record and the other required, so they serve different purposes.",
+    "by": "haiku"
+  },
+  "84e9a97af0": {
+    "label": "genuine",
+    "note": "Identical Section component copied across two dashboard-agent cards; should be shared.",
+    "by": "haiku"
+  },
+  "239b90ff36": {
+    "label": "false",
+    "note": "Two unrelated switch skeletons mapping different enums to different strings and classes.",
+    "by": "haiku"
+  },
+  "d540379dc4": {
+    "label": "variant",
+    "note": "Mirror delete mutations for user vs identity access; same shape but different DTOs and URL helpers.",
+    "by": "haiku"
+  },
+  "3f4b817670": {
+    "label": "genuine",
+    "note": "Same URL refinement with identical message; one should reuse the other schema.",
+    "by": "haiku"
+  },
+  "db8fddee38": {
+    "label": "variant",
+    "note": "Same filter-and-sort-by-numeric-suffix pattern, but different prefix regex and output; could share a helper.",
+    "by": "haiku"
+  },
+  "7aef875b51": {
+    "label": "variant",
+    "note": "Same rotate/attach mutation shape with different endpoints and return values; a factory could serve both.",
+    "by": "haiku"
+  },
+  "404e1a387f": {
+    "label": "genuine",
+    "note": "Identical getInstructionFromPayload duplicated across widget and favorites helpers, differing only in comment wording.",
+    "by": "haiku"
+  },
+  "cb2c8ff9a7": {
+    "label": "variant",
+    "note": "Mirror increment and decrement functions with the same structure; defensible to keep separate.",
+    "by": "haiku"
+  },
+  "1d7476f9e8": {
+    "label": "genuine",
+    "note": "Same generic id-extraction helper written twice; one generic version would replace both.",
+    "by": "haiku"
+  },
+  "0ccd32aa28": {
+    "label": "false",
+    "note": "Different actions with different schemas and bodies; only the action wrapper syntax is shared.",
+    "by": "haiku"
+  },
+  "362887ccfe": {
+    "label": "genuine",
+    "note": "Same password-vs-name/email refinement copied into two schemas; extract it to a shared refine.",
+    "by": "haiku"
+  },
+  "9b8ad056d0": {
+    "label": "variant",
+    "note": "Same signal-aware GET-and-return-data pattern against different endpoints; a sibling family, not one function.",
+    "by": "haiku"
+  },
+  "d153ccb515": {
+    "label": "genuine",
+    "note": "Byte-identical sortUnipileChatsByLastMessage utility copied into two app packages.",
+    "by": "haiku"
+  },
+  "a6bd84cade": {
+    "label": "variant",
+    "note": "Same timezone try/catch scaffold, but one formats HH:mm and the other computes a slot number.",
+    "by": "haiku"
+  },
+  "bb30a7bd40": {
+    "label": "genuine",
+    "note": "Identical stringify helper duplicated across webapp and core packages; one shared util fits.",
+    "by": "haiku"
+  },
+  "d54ab97131": {
+    "label": "genuine",
+    "note": "Same QueryClient provider copied and renamed; only the name and prop typing differ.",
+    "by": "haiku"
+  },
+  "10f82a12c9": {
+    "label": "genuine",
+    "note": "PropertiesButton is byte-identical in two event and session views; should be one component.",
+    "by": "haiku"
+  },
+  "9a7042a631": {
+    "label": "genuine",
+    "note": "Cursor encoders identical apart from parameter type; one generic encoder would replace both.",
+    "by": "haiku"
+  },
+  "eb2d26ea73": {
+    "label": "genuine",
+    "note": "Pixel and board billing-access helpers are identical apart from the entity; share a generic version.",
+    "by": "haiku"
+  },
+  "75dad76ec8": {
+    "label": "variant",
+    "note": "Sibling toggle menu items sharing a pattern but differing in action, shortcut and label; factory defensible.",
+    "by": "haiku"
+  },
+  "611b66c649": {
+    "label": "variant",
+    "note": "Parallel score-name queries with different filters and conditions; shared scaffold possible but each serves its purpose.",
+    "by": "haiku"
+  },
+  "fd1571cf9e": {
+    "label": "genuine",
+    "note": "PixelSelect and LinkSelect are near-identical; differ only in entity hook, icon and labels.",
+    "by": "haiku"
+  },
+  "32ee0bfd90": {
+    "label": "genuine",
+    "note": "Status-by-bucket bar chart duplicated across two files; differs only in naming and config variable.",
+    "by": "haiku"
+  },
+  "514dc63e59": {
+    "label": "genuine",
+    "note": "makeSdkUsageSeries test factory copied verbatim into two test files; should be a shared fixture.",
+    "by": "haiku"
+  },
+  "fd498096bd": {
+    "label": "variant",
+    "note": "Same tuple-constructor body, but returns distinct Line and LineSegment types with different meanings.",
+    "by": "haiku"
+  },
+  "1fc708c9e0": {
+    "label": "variant",
+    "note": "V3 public API and internal segment resource types differ in fields; separate API surfaces.",
+    "by": "haiku"
+  },
+  "1b11f9a3c8": {
+    "label": "genuine",
+    "note": "Identical destination column components differing only in name; should share one implementation.",
+    "by": "haiku"
+  },
+  "5e7f7904b6": {
+    "label": "false",
+    "note": "Contentlayer document-type config objects differing only in their field declarations.",
+    "by": "haiku"
+  },
+  "85891767da": {
+    "label": "genuine",
+    "note": "Same text-extraction helper duplicated in two files, differing only in parameter type name.",
+    "by": "haiku"
+  },
+  "882309860b": {
+    "label": "variant",
+    "note": "Publish and archive action handlers in one file share shape but call different services and messages.",
+    "by": "haiku"
+  },
+  "f5e23b77f5": {
+    "label": "false",
+    "note": "Identical i18n provider wrapper pages differing only in inner component; framework boilerplate.",
+    "by": "haiku"
+  },
+  "d5097456ff": {
+    "label": "variant",
+    "note": "Sibling tRPC analytics routes share structure but differ in inputs and service calls.",
+    "by": "haiku"
+  },
+  "6957301aee": {
+    "label": "genuine",
+    "note": "parseToolCallsFromMessage duplicated with identical logic in two files; one is unexported.",
+    "by": "haiku"
+  },
+  "e4661366ec": {
+    "label": "genuine",
+    "note": "Identical destination column components differing only in name; should share one implementation.",
+    "by": "haiku"
+  },
+  "7b27994505": {
+    "label": "false",
+    "note": "Two different interfaces with different fields and purposes; only the shared fields overlap, so not a duplicate.",
+    "by": "haiku"
+  },
+  "8233592e18": {
+    "label": "genuine",
+    "note": "Same compareCodeUnits helper pasted into a docs script and a schemas package; one should import the other.",
+    "by": "haiku"
+  },
+  "db8a152b14": {
+    "label": "variant",
+    "note": "Parallel docs and marketing page lookups; same shape but different collections, and both are Next.js route boilerplate that could share a helper.",
+    "by": "haiku"
+  },
+  "73aa4275b6": {
+    "label": "genuine",
+    "note": "Identical visibilitySubGroupByGroupCount function copied between the web and space apps; should be shared.",
+    "by": "haiku"
+  },
+  "290699f71d": {
+    "label": "genuine",
+    "note": "Same ModelFamily enum in generated frontend schema and server; the frontend copy should come from the shared source.",
+    "by": "haiku"
+  },
+  "592deffd08": {
+    "label": "genuine",
+    "note": "Same ProjectMembershipRole enum in frontend types and backend models; only comments differ, so one should be the source.",
+    "by": "haiku"
+  },
+  "e2c55e0f90": {
+    "label": "genuine",
+    "note": "Identical sendEmail wrapper copied into recording and auth email services; should be one shared helper.",
+    "by": "haiku"
+  },
+  "86ab8318ff": {
+    "label": "variant",
+    "note": "Parallel route wrappers for shipping zones and attributes; same pattern with different component and query types.",
+    "by": "haiku"
+  },
+  "50f6b243d7": {
+    "label": "genuine",
+    "note": "Identical getTransactionAmount function duplicated across jobs and worker utils; should be one shared module.",
+    "by": "haiku"
+  },
+  "7508a948ff": {
+    "label": "variant",
+    "note": "Sibling converters for report and account warning; same spread pattern, but different types and fields, so a generic helper is optional.",
+    "by": "haiku"
+  },
+  "a3a3235134": {
+    "label": "genuine",
+    "note": "Identical stackFrames helper duplicated across apps/web and packages/logger; should be one shared function.",
+    "by": "haiku"
+  },
+  "888725c296": {
+    "label": "genuine",
+    "note": "VisitorStatus union type is identical in two files; one should import the other.",
+    "by": "haiku"
+  },
+  "37475c7109": {
+    "label": "variant",
+    "note": "Parallel RPC body types; ADCS adds caName. A shared base type with an optional field is possible, but both are defensible.",
+    "by": "haiku"
+  },
+  "66e047c368": {
+    "label": "false",
+    "note": "Two unrelated react-query mutations sharing only the useMutation/invalidate skeleton and different endpoints.",
+    "by": "haiku"
+  },
+  "febec2dc22": {
+    "label": "genuine",
+    "note": "Editable enum is identical in platform and API v2 copies; one should be the source for the other.",
+    "by": "haiku"
+  },
+  "0ddb5880ee": {
+    "label": "genuine",
+    "note": "AppliedMembersFilters component is identical apart from a comment, duplicated across two web directories.",
+    "by": "haiku"
+  },
+  "a9a61d9d84": {
+    "label": "false",
+    "note": "Route-param page boilerplate rendering different views; framework-style wrapper, not worth consolidating.",
+    "by": "haiku"
+  },
+  "658751ceb0": {
+    "label": "false",
+    "note": "Same type in two generated schema files; generated code, consolidation belongs in the generator.",
+    "by": "haiku"
+  },
+  "0d275c3232": {
+    "label": "false",
+    "note": "Next.js ServerPage route boilerplate rendering different components; framework pattern.",
+    "by": "haiku"
+  },
+  "fcb1c9e6fb": {
+    "label": "variant",
+    "note": "Cancel and reschedule email senders share a loop shape but use different templates and signatures; could share a helper.",
+    "by": "haiku"
+  },
+  "509f7ba28c": {
+    "label": "genuine",
+    "note": "Identical type declaration duplicated across two files; should be one shared type.",
+    "by": "haiku"
+  },
+  "5b4ab6c1b0": {
+    "label": "genuine",
+    "note": "Identical env-var helper copied into two scripts in the same app; should be shared.",
+    "by": "haiku"
+  },
+  "821fe66881": {
+    "label": "genuine",
+    "note": "Same name normalizer duplicated; one local copy and one exported in signing module.",
+    "by": "haiku"
+  },
+  "d998ba7413": {
+    "label": "variant",
+    "note": "Same mapper pattern for sibling view entities; could share a factory, but each is distinct.",
+    "by": "haiku"
+  },
+  "0e2e80ae0f": {
+    "label": "genuine",
+    "note": "Identical isPeriodOption type guard copied across two dashboard files; should be shared.",
+    "by": "haiku"
+  },
+  "6ab483f41e": {
+    "label": "variant",
+    "note": "getFolderById and deleteFolder share lookup and permission shape but serve distinct purposes; a shared base is defensible.",
+    "by": "haiku"
+  },
+  "a0bc061207": {
+    "label": "variant",
+    "note": "Same tool-result normalization shape per provider; differing fields, could share a factory but each provider is distinct.",
+    "by": "haiku"
+  },
+  "89359d4259": {
+    "label": "variant",
+    "note": "Sibling problem-response builders differing in status, message and code; a shared factory is defensible.",
+    "by": "haiku"
+  },
+  "32ab9db1e6": {
+    "label": "variant",
+    "note": "Create and update parameter types for OAuth apps; sibling shapes differing in required fields, defensible to keep separate.",
+    "by": "haiku"
+  },
+  "c4b1a239fc": {
+    "label": "genuine",
+    "note": "Identical inboxSection helper duplicated across two mail-sqlite store files; should be shared.",
+    "by": "haiku"
+  },
+  "1c391ad4ce": {
+    "label": "genuine",
+    "note": "Identical useLinkToken logic duplicated; one should reuse the other's exported hook.",
+    "by": "haiku"
+  },
+  "95c4c07747": {
+    "label": "variant",
+    "note": "Same authorize-then-call action pattern; differ in rate limit, tracking and the update call.",
+    "by": "haiku"
+  },
+  "979c193866": {
+    "label": "genuine",
+    "note": "Identical getOutputField helper pasted into two files; should be shared.",
+    "by": "haiku"
+  },
+  "4267acacc8": {
+    "label": "genuine",
+    "note": "Identical persistVolume helper duplicated in video and audio features; should be shared.",
+    "by": "haiku"
+  },
+  "9fb06d6c48": {
+    "label": "variant",
+    "note": "Same skeleton-loader pattern with different layouts; siblings, could share a base loader.",
+    "by": "haiku"
+  },
+  "95dc4ef453": {
+    "label": "genuine",
+    "note": "Same SHA digest union type declared twice; one should import the other's type.",
+    "by": "haiku"
+  },
+  "72159ef2ce": {
+    "label": "genuine",
+    "note": "Identical isValidTemporaryRange validator duplicated across member and identity role files.",
+    "by": "haiku"
+  },
+  "4c6dd4b129": {
+    "label": "genuine",
+    "note": "PersonAvatar component copied verbatim into two files; should be shared.",
+    "by": "haiku"
+  },
+  "f56b018f0e": {
+    "label": "genuine",
+    "note": "Same layout union type declared in shared types and app-local types; should be one.",
+    "by": "haiku"
+  },
+  "0c09c12fba": {
+    "label": "variant",
+    "note": "Same five status values as type and enum in different API versions; deliberate versioned siblings.",
+    "by": "haiku"
+  },
+  "c4ae902fa0": {
+    "label": "genuine",
+    "note": "Identical wrapThrows helper copied across two files; should be one shared export.",
+    "by": "haiku"
+  },
+  "aee37f463d": {
+    "label": "genuine",
+    "note": "Identical download util duplicated across whatsapp and linkedin apps; consolidate into one shared module.",
+    "by": "haiku"
+  },
+  "81b06b35f9": {
+    "label": "variant",
+    "note": "getTeamByUrl and getTeamById are thin wrappers over getTeam with different keys; defensible siblings.",
+    "by": "haiku"
+  },
+  "75c4522ffb": {
+    "label": "variant",
+    "note": "Near-identical module-issue types with extra fields; one may extend the other, but they serve different shapes.",
+    "by": "haiku"
+  },
+  "42cd47faea": {
+    "label": "variant",
+    "note": "CSAT and CES summaries share icon logic and layout but differ in indicator and text; could share a base.",
+    "by": "haiku"
+  },
+  "c44289388d": {
+    "label": "genuine",
+    "note": "Two sync destination column components are identical apart from name; one generic component fits.",
+    "by": "haiku"
+  },
+  "41554c196a": {
+    "label": "genuine",
+    "note": "getTagOption function copied verbatim in two papermark files; should be shared.",
+    "by": "haiku"
+  },
+  "dc3dc2d95e": {
+    "label": "variant",
+    "note": "Permission types differ: one adds a generated id for upsert; likely derivable from one another but not identical.",
+    "by": "haiku"
+  },
+  "f58cff3990": {
+    "label": "variant",
+    "note": "Same makeStyles layout for two titles differing only in the style name; could be parameterized.",
+    "by": "haiku"
+  },
+  "520dbc6664": {
+    "label": "false",
+    "note": "Only an interface for one name prop is compared against a full email component; not duplicates.",
+    "by": "haiku"
+  },
+  "159f9c3c3b": {
+    "label": "genuine",
+    "note": "Identical component copied across two directories; one should import the other.",
+    "by": "haiku"
+  },
+  "4534de4ea1": {
+    "label": "false",
+    "note": "Two tiny wrappers that merely share a className passthrough shape; different purpose.",
+    "by": "haiku"
+  },
+  "9111941ed1": {
+    "label": "genuine",
+    "note": "Identical slugify helper duplicated in two MDX files; should be one shared util.",
+    "by": "haiku"
+  },
+  "11ec3494f5": {
+    "label": "variant",
+    "note": "Mute and unblock actions share one request/POST/dispatch pattern; differ by endpoint and action names.",
+    "by": "haiku"
+  },
+  "26ada1e45c": {
+    "label": "variant",
+    "note": "Same subscribe/unsubscribe pattern over different listener sets; each module owns its own state.",
+    "by": "haiku"
+  },
+  "030a59f7a5": {
+    "label": "false",
+    "note": "Small lookalike type guards; one is generic object, the other a record check, different purposes.",
+    "by": "haiku"
+  },
+  "13a194f41c": {
+    "label": "genuine",
+    "note": "Breadcrumb header identical except component name; should share one component.",
+    "by": "haiku"
+  },
+  "363f1481a6": {
+    "label": "variant",
+    "note": "Similar paged search options types for different queries; fields overlap but domains differ.",
+    "by": "haiku"
+  },
+  "b678fa89d8": {
+    "label": "genuine",
+    "note": "Same string-normalizing helper duplicated across two apps with near-identical logic.",
+    "by": "haiku"
+  },
+  "10be271b96": {
+    "label": "genuine",
+    "note": "Identical toFiniteNumber helper duplicated in two chart modules; should be shared.",
+    "by": "haiku"
+  },
+  "e3fdf90c07": {
+    "label": "genuine",
+    "note": "Identical helper duplicated across two files; should be exported once and imported.",
+    "by": "haiku"
+  },
+  "964a852a3a": {
+    "label": "variant",
+    "note": "Sibling rejected/expired signing pages; differing title, icon and copy; could share a base component.",
+    "by": "haiku"
+  },
+  "8f61c77813": {
+    "label": "genuine",
+    "note": "Identical CommandEmpty wrapper copied between two packages; should be one shared component.",
+    "by": "haiku"
+  },
+  "81f5b8d997": {
+    "label": "genuine",
+    "note": "Identical interface with only the name differing; should share one base type.",
+    "by": "haiku"
+  },
+  "2038fd6969": {
+    "label": "variant",
+    "note": "Assignee and cycle filter factories share structure but differ in label, params and multi-select config.",
+    "by": "haiku"
+  },
+  "9e7a68dbfe": {
+    "label": "genuine",
+    "note": "Same overlap check duplicated in one file under two names; one should be used.",
+    "by": "haiku"
+  },
+  "062c4e0e41": {
+    "label": "variant",
+    "note": "Organization and project query hooks mirror each other with different underlying hooks; could share a factory.",
+    "by": "haiku"
+  },
+  "a0764a39e2": {
+    "label": "genuine",
+    "note": "Midpoint helper reimplements existing pointCenter from the math package; should call it.",
+    "by": "haiku"
+  },
+  "379b3fb3b9": {
+    "label": "variant",
+    "note": "Relational and ClickHouse query variants differ in SQL dialect and parse helpers; share only the shape.",
+    "by": "haiku"
+  },
+  "3437be3b70": {
+    "label": "variant",
+    "note": "Two readline y/n prompts with different actions; could share a helper but each serves its own purpose.",
+    "by": "haiku"
+  },
+  "7ad40e5a87": {
+    "label": "genuine",
+    "note": "Identical type alias duplicated in two files; one should import the other.",
+    "by": "haiku"
+  },
+  "cabd2e0df2": {
+    "label": "variant",
+    "note": "Same factory shape; member-picker and date differ in operators and flags, so siblings.",
+    "by": "haiku"
+  },
+  "97df4af163": {
+    "label": "genuine",
+    "note": "Identical useOAuthConfig hook body duplicated across two apps; should share one implementation.",
+    "by": "haiku"
+  },
+  "23eb69dd13": {
+    "label": "variant",
+    "note": "Same labelRenderer shape with different message ids and text; could share a factory.",
+    "by": "haiku"
+  },
+  "ba4fac5eb0": {
+    "label": "variant",
+    "note": "Same customer lookup pattern in two handlers; differ in event semantics and comments, so siblings.",
+    "by": "haiku"
+  },
+  "65007c6891": {
+    "label": "genuine",
+    "note": "Near-identical connect redirect helpers with same logic; one should wrap or replace the other.",
+    "by": "haiku"
+  },
+  "fbe2df0483": {
+    "label": "genuine",
+    "note": "Identical CommandSeparator wrapper duplicated across two UI component files in the same app.",
+    "by": "haiku"
+  },
+  "b4c7239864": {
+    "label": "genuine",
+    "note": "Same enum duplicated in shared package and generated frontend schema; one should be the source.",
+    "by": "haiku"
+  },
+  "09fabaf0e4": {
+    "label": "genuine",
+    "note": "Identical destination column components differing only in name; one shared component fits.",
+    "by": "haiku"
+  },
+  "ef24456540": {
+    "label": "false",
+    "note": "Different functions: year comparison versus UTC day comparison; only shared syntax.",
+    "by": "haiku"
+  },
+  "4b73edb083": {
+    "label": "variant",
+    "note": "Sibling response types for two Feishu attendee endpoints; the shared attendee shape could be factored, but each is distinct.",
+    "by": "haiku"
+  },
+  "6465d720ae": {
+    "label": "false",
+    "note": "Same one-line guard pattern for user and team; a trivial lookalike with no meaningful shared logic.",
+    "by": "haiku"
+  },
+  "ab301b203d": {
+    "label": "variant",
+    "note": "Delete-button dialogs share structure but differ in endpoint, cache key, label and confirm message; siblings.",
+    "by": "haiku"
+  },
+  "f129e8b028": {
+    "label": "false",
+    "note": "Two small flatMap lookalikes filtering different segment kinds; they do different things.",
+    "by": "haiku"
+  },
+  "ef45eec0c0": {
+    "label": "genuine",
+    "note": "Local AccountData interface duplicates CategorySpending's name, amount and percentage fields; should reuse the shared type.",
+    "by": "haiku"
+  },
+  "5b2154aeea": {
+    "label": "variant",
+    "note": "Near-identical makeStyles blocks in two refund components with different classes; a shared style module is possible.",
+    "by": "haiku"
+  },
+  "b1a3118533": {
+    "label": "false",
+    "note": "Random ID generator and CSRF token generator differ in byte count, output format and purpose.",
+    "by": "haiku"
+  },
+  "db2e6cc879": {
+    "label": "false",
+    "note": "Footer and header components have different structure, purpose and classes; only shared Tailwind syntax.",
+    "by": "haiku"
+  },
+  "04e93526c0": {
+    "label": "variant",
+    "note": "Same stats query shape per ClickHouse vs Postgres-style dialects; differs in DB-specific SQL, so parallel siblings.",
+    "by": "haiku"
+  },
+  "e71d001d4b": {
+    "label": "variant",
+    "note": "Same count-with-date-range pattern over different tables and return keys; a shared factory could cover both.",
+    "by": "haiku"
+  },
+  "8d38f3f4f0": {
+    "label": "variant",
+    "note": "Sibling update/delete team-group routes sharing permission and hierarchy checks; each does distinct work, so they're parallel siblings.",
+    "by": "haiku"
+  },
+  "34507da8d6": {
+    "label": "variant",
+    "note": "Two near-identical filter-field type shapes; one adds operator/enabled fields, so related but distinct.",
+    "by": "haiku"
+  },
+  "63baa38206": {
+    "label": "genuine",
+    "note": "Identical getRedisClient helper copied across two rate-limiter modules; should be one shared function.",
+    "by": "haiku"
+  },
+  "b7a727d79e": {
+    "label": "variant",
+    "note": "Same send-email wrapper pattern per template; differing subject and render, so siblings that could share a factory.",
+    "by": "haiku"
+  },
+  "54aa7673d3": {
+    "label": "genuine",
+    "note": "Identical sendEmail helper copy-pasted into two email service files; should be shared.",
+    "by": "haiku"
+  },
+  "cdec924f0a": {
+    "label": "variant",
+    "note": "Register and login auth pages share a layout but differ in copy, links and header; a shared shell is defensible.",
+    "by": "haiku"
+  },
+  "00ce6f5bd3": {
+    "label": "genuine",
+    "note": "Identical uniqueId test helper duplicated across two integration test files; should be shared.",
+    "by": "haiku"
+  },
+  "3e0ea5bf20": {
+    "label": "false",
+    "note": "Thin wrapper over the same preprocess call differing only by checkOptional; a default export and named variant, low value.",
+    "by": "haiku"
+  },
+  "5f6f5ccf14": {
+    "label": "genuine",
+    "note": "Same project-detail shape declared twice in plane types, with near-identical fields; should consolidate into one type.",
+    "by": "haiku"
+  },
+  "947c71e7e9": {
+    "label": "genuine",
+    "note": "Identical ObjectType union declared in two score-analytics files; one should import the other.",
+    "by": "haiku"
+  },
+  "332f74bd92": {
+    "label": "false",
+    "note": "Loading skeletons share markup syntax but differ in count, sizes and wrapper; only a fragment of shared JSX.",
+    "by": "haiku"
+  },
+  "23b521e58c": {
+    "label": "genuine",
+    "note": "Identical paginateItems helper duplicated across two unrelated modules; one should be imported.",
+    "by": "haiku"
+  },
+  "fe55cd6caa": {
+    "label": "variant",
+    "note": "Same bucketing pattern with different tables, columns and filters; a shared factory could serve both.",
+    "by": "haiku"
+  },
+  "01a59182fb": {
+    "label": "variant",
+    "note": "Parallel notification label renderers with different message ids and text; they could share a base but each serves its own notification.",
+    "by": "haiku"
+  },
+  "2f1ee2e9d6": {
+    "label": "genuine",
+    "note": "safeEqual is a constant-time string comparison duplicated inline; serviceCallerAuthenticated could call the shared helper.",
+    "by": "haiku"
+  },
+  "796b5d5aca": {
+    "label": "variant",
+    "note": "Same send-email wrapper shape with different templates and subjects; a factory could unify them.",
+    "by": "haiku"
+  },
+  "81354f21e1": {
+    "label": "genuine",
+    "note": "Identical getSharePath function copied verbatim into two files in the same share feature.",
+    "by": "haiku"
+  },
+  "4198e8be5b": {
+    "label": "genuine",
+    "note": "Identical iterableFromStream async generator duplicated across web and desktop mail engines; one shared utility fits.",
+    "by": "haiku"
+  },
+  "a82a78fb0b": {
+    "label": "variant",
+    "note": "Same expand-pagination pattern for reblogs versus followers; differing actions, though a shared factory could serve both.",
+    "by": "haiku"
+  },
+  "0f718fe31c": {
+    "label": "false",
+    "note": "Two small action definitions differing in metadata and service call; only shared syntax, not duplicated logic.",
+    "by": "haiku"
+  },
+  "273b10a343": {
+    "label": "genuine",
+    "note": "Identical senderEmailIs helper copied verbatim into two find files; should be shared.",
+    "by": "haiku"
+  },
+  "dfa576b556": {
+    "label": "genuine",
+    "note": "Identical ThemeProvider wrapper duplicated across two apps; one shared component fits.",
+    "by": "haiku"
+  },
+  "3d57744daf": {
+    "label": "genuine",
+    "note": "Same contact-creation policy function, only the policy type and name differ; one generic helper.",
+    "by": "haiku"
+  },
+  "50833fdc60": {
+    "label": "genuine",
+    "note": "getTestOutcome identical apart from data type and return type; should share one generic helper.",
+    "by": "haiku"
+  },
+  "5775afa06d": {
+    "label": "genuine",
+    "note": "Identical error boundary component copied into two route folders; should be shared.",
+    "by": "haiku"
+  },
+  "d9a81841d0": {
+    "label": "variant",
+    "note": "Near-identical option types; the tag variant adds display fields, so one could extend the other.",
+    "by": "haiku"
+  },
+  "049f3272e2": {
+    "label": "false",
+    "note": "Small lookalike filters; the one here removes by identity with a different name.",
+    "by": "haiku"
+  },
+  "dcf1480efb": {
+    "label": "genuine",
+    "note": "Identical formatAmount helper duplicated across two CLI commands; should be shared.",
+    "by": "haiku"
+  },
+  "e1fa666845": {
+    "label": "genuine",
+    "note": "normalizeUploadFolderIds identical in two API route files; should live in one shared module.",
+    "by": "haiku"
+  },
+  "448c4bb430": {
+    "label": "genuine",
+    "note": "normalizeSignedEmail duplicated verbatim with only the name differing; should import one shared helper.",
+    "by": "haiku"
+  },
+  "5d47249af4": {
+    "label": "genuine",
+    "note": "Same dialog structure and behavior; only the visible text, prop names and confirm handler differ. Could share one component.",
+    "by": "haiku"
+  },
+  "78dcef8cff": {
+    "label": "false",
+    "note": "Two small Prisma lookups on different tables with different selects; only the syntax matches.",
+    "by": "haiku"
+  },
+  "430cdf4de2": {
+    "label": "genuine",
+    "note": "Identical Next.js error boundary copied into two route files; only the route scope differs.",
+    "by": "haiku"
+  },
+  "5e3550555d": {
+    "label": "genuine",
+    "note": "Identical one-line trailing-slash helper duplicated across packages; low stakes but the same function.",
+    "by": "haiku"
+  },
+  "94362aea17": {
+    "label": "genuine",
+    "note": "Footer component is identical across two email templates; should be one shared component.",
+    "by": "haiku"
+  },
+  "15cfd478db": {
+    "label": "genuine",
+    "note": "Retryable-error predicate is byte-identical in the webhook and Slack PKI alert modules.",
+    "by": "haiku"
+  },
+  "25f449fd3c": {
+    "label": "genuine",
+    "note": "Same filter-pill markup and styling; differs only in justify setting and remove-callback wiring.",
+    "by": "haiku"
+  },
+  "52b032d201": {
+    "label": "false",
+    "note": "Standalone example app's Zoom token refresh versus the adapter; different purpose. Adapter side is truncated.",
+    "by": "haiku"
+  },
+  "e903eb1db1": {
+    "label": "genuine",
+    "note": "Identical isHttpsUrl type guard duplicated across two scripts in the same repo.",
+    "by": "haiku"
+  },
+  "0ded6ddd4d": {
+    "label": "variant",
+    "note": "Sibling predicates in one file with the same shape; they check different flags and could share a factory.",
+    "by": "haiku"
+  },
+  "48a6db59b1": {
+    "label": "genuine",
+    "note": "Same lookup helper in two route files, differing only by collection name and variable names.",
+    "by": "haiku"
+  },
+  "0d12a8eef1": {
+    "label": "genuine",
+    "note": "Identical fetching-params helper in one file, differing only by types and key names.",
+    "by": "haiku"
+  },
+  "d58421fff2": {
+    "label": "variant",
+    "note": "Mirror matching functions for transactions and inbox items; each has distinct queries. Both sides truncated.",
+    "by": "haiku"
+  },
+  "661c1484f0": {
+    "label": "variant",
+    "note": "Near-identical result interfaces; image variant adds content field, could extend a shared base.",
+    "by": "haiku"
+  },
+  "072e3fff11": {
+    "label": "genuine",
+    "note": "Identical isJacksonUnavailableError function duplicated across two route files.",
+    "by": "haiku"
+  },
+  "9dd0f32076": {
+    "label": "genuine",
+    "note": "Same dropdown row menu structure in one file, differing only in labels, aria text and icon.",
+    "by": "haiku"
+  },
+  "34ec3f86ce": {
+    "label": "genuine",
+    "note": "Identical exported interface with the same fields, duplicated across two query files.",
+    "by": "haiku"
+  },
+  "787ad42c4c": {
+    "label": "genuine",
+    "note": "Same options shape declared as an interface and as a type with a near-identical name.",
+    "by": "haiku"
+  },
+  "60182cf18b": {
+    "label": "genuine",
+    "note": "Identical DialogState union type declared in two sibling AI dialog components.",
+    "by": "haiku"
+  },
+  "3635e78730": {
+    "label": "variant",
+    "note": "Parallel sanitizers for two geo drivers; same shape but different per-driver mapping logic.",
+    "by": "haiku"
+  },
+  "e455fa8839": {
+    "label": "false",
+    "note": "Unrelated local type shapes in two example files; different fields and purposes.",
+    "by": "haiku"
+  },
+  "b5f52edf09": {
+    "label": "genuine",
+    "note": "Identical dailyEstimate helper copied into two files; should be exported and shared.",
+    "by": "haiku"
+  },
+  "ec752b42cf": {
+    "label": "variant",
+    "note": "Same SVG icon body duplicated under different names; could share a factory, though each is a distinct icon.",
+    "by": "haiku"
+  },
+  "e893c176ee": {
+    "label": "variant",
+    "note": "ViewSort and RecordSort share most fields but differ in purpose; could derive one from the other.",
+    "by": "haiku"
+  },
+  "e66ec6143c": {
+    "label": "false",
+    "note": "Two app-store card components for different integrations with different fields and layouts; lookalike only.",
+    "by": "haiku"
+  },
+  "5ad110e995": {
+    "label": "variant",
+    "note": "bookmark and unbookmark mirror each other; deliberate sibling actions that could share a factory.",
+    "by": "haiku"
+  },
+  "432d60f53e": {
+    "label": "false",
+    "note": "setBillingLimit and setBillingAlert differ in call path, error handling and shape; only shared scaffolding.",
+    "by": "haiku"
+  },
+  "4b0ce66684": {
+    "label": "genuine",
+    "note": "Identical formatUserAgent function duplicated in two files; should be shared from one module.",
+    "by": "haiku"
+  },
+  "b529342891": {
+    "label": "variant",
+    "note": "Bulk publish and customer status dialogs share a template with different content; defensible siblings.",
+    "by": "haiku"
+  },
+  "6f00c8f72d": {
+    "label": "variant",
+    "note": "Per-entity translation views share a pattern with different queries and mutations; could be a factory.",
+    "by": "haiku"
+  },
+  "a0541fc432": {
+    "label": "genuine",
+    "note": "Identical Prisma-to-DatabaseError rethrow helper duplicated under two names in different files.",
+    "by": "haiku"
+  },
+  "ab23d32735": {
+    "label": "genuine",
+    "note": "Same country-to-picker-item mapper duplicated; only the return type alias differs.",
+    "by": "haiku"
+  },
+  "35e94d459b": {
+    "label": "false",
+    "note": "Two different run-shape types with overlapping fields serving distinct purposes; small lookalike.",
+    "by": "haiku"
+  },
+  "b45105cfba": {
+    "label": "genuine",
+    "note": "SlackChannelTitle component copied verbatim into two files in the same app.",
+    "by": "haiku"
+  },
+  "68b011aa8a": {
+    "label": "false",
+    "note": "Framework route stubs throwing NOT_IMPLEMENTED; boilerplate differing only in names and schemas.",
+    "by": "haiku"
+  },
+  "91c1f5a876": {
+    "label": "genuine",
+    "note": "Two identical interface declarations with the same five fields in different modules.",
+    "by": "haiku"
+  },
+  "e36e58a9b9": {
+    "label": "variant",
+    "note": "Sibling action predicates with same shape; differ in selection threshold, cast and action.",
+    "by": "haiku"
+  },
+  "3527c659d1": {
+    "label": "variant",
+    "note": "Parallel workspace-auth guards sharing a skeleton; survey version adds a visibility check.",
+    "by": "haiku"
+  },
+  "f80b08c941": {
+    "label": "variant",
+    "note": "Same try/findUnique/catch helper pattern for different Prisma models; could share a factory.",
+    "by": "haiku"
+  },
+  "cb52abedd9": {
+    "label": "variant",
+    "note": "Sibling preference menu items with the same structure; different state, action and an enabled guard.",
+    "by": "haiku"
+  }
+}

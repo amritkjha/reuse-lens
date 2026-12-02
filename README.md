@@ -4,7 +4,7 @@ Finds the components, hooks, utilities, fetch calls and types that agent-written
 
 **Status:** stages 1 to 7 of [PLAN.md](./PLAN.md) are built; stage 8's audit benchmark and a 9-run agent pilot are done. In the pilot, Claude Code without the plugin copied an existing hook in 2 of 3 real repos; with only the post-edit hook it copied it in all 3 and switched to the existing one after the warning. Nothing is published yet.
 
-**Benchmark:** on a blind, held-out sample from 17 open-source React apps, 85% of definite findings are genuine rebuilds (92% genuine or deliberate variants). 41% of definite findings are not found by jscpd in any of its three modes. Labels are drafts pending review. See [bench/RESULTS.md](./bench/RESULTS.md). See [PRD.md](./PRD.md) for the full plan.
+**Benchmark:** on a blind, held-out sample from 17 open-source React apps, three independent AI reviewers (Claude Opus, Sonnet and Haiku) judged **82% of definite findings genuine rebuilds** by majority vote, and 92% worth a look. On the same rubric, jscpd's exact clones scored 26% and its AST near-misses 4%. 41% of definite findings are not found by jscpd in any of its three modes. Method, per-reviewer numbers and agreement: [bench/RESULTS.md](./bench/RESULTS.md). See [PRD.md](./PRD.md) for the full plan.
 
 ## Install
 

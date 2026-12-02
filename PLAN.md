@@ -578,7 +578,7 @@ As defined in the PRD: audit precision on 15 to 20 open-source apps against jscp
 
 **Release 1.0.**
 
-**Progress: audit benchmark done (labels are drafts awaiting review); agent pilot done (9 runs); full agent benchmark and launch not started.**
+**Progress: audit benchmark done (labelled by three AI reviewers); agent pilot done (9 runs); full agent benchmark and launch not started.**
 
 Audit benchmark ([bench/](./bench/README.md), [bench/RESULTS.md](./bench/RESULTS.md)):
 - **Repos:** 17 open-source React and Next.js apps, from a 274-item starter to a 35,000-item monorepo, shallow-cloned at recorded commits.
@@ -586,25 +586,28 @@ Audit benchmark ([bench/](./bench/README.md), [bench/RESULTS.md](./bench/RESULTS
 
 jscpd 5 is far stronger than the PRD assumed: it finds renamed copies and near-identical functions. The PRD's prior-work line is corrected, and the benchmark measures what reuse adds over that.
 
-Round 1, blind, before any change: 300 pairs, labelled blind by subagents from one rubric.
+Labels: three AI reviewers (Claude Opus, Sonnet and Haiku) label every pair blind and independently from one rubric; a pair is genuine when at least two say so. Opus's labels came first and drove the round-1 fixes; Sonnet and Haiku were added afterwards (`bench/crosscheck.mjs`) and never saw them.
+
+Round 1, blind, before any change: 300 pairs. Genuine by majority vote (Opus alone in brackets):
 
 | Source | Genuine |
 |---|---|
-| reuse definite | 72% |
-| reuse likely | 17% |
-| jscpd exact | 32% |
-| jscpd AST similarity | 10% |
+| reuse definite | 72% (72%) |
+| reuse likely | 13% (17%) |
+| jscpd exact | 26% (32%) |
+| jscpd AST similarity | 4% (10%) |
 
 Round 1's false definite findings had six fixable causes (generated files, Redux glue, same-named helpers in each file, four-field shapes, server routes as endpoint callers, loose endpoint clients); see [bench/README.md](./bench/README.md#rounds).
 
 Round 2, held out, after the fixes: 200 new pairs excluding every round-1 pair.
-- **Definite: 85% genuine, 92% genuine or variant (100 pairs).** This is the number to quote, below the PRD's 90% target.
-- **Likely:** 10% genuine, 65% worth a look. The tier is right to only warn.
+- **Definite: 82% genuine by majority vote, 92% worth a look (100 pairs).** This is the number to quote, below the PRD's 90% target. Per reviewer: Opus 85%, Haiku 86%, Sonnet 71%; all three agree on 69%.
+- **Likely:** 10% genuine, 69% worth a look. The tier is right to only warn.
+- **Agreement:** the reviewers give the same label on 74% to 83% of pairs (Cohen's kappa 0.58 to 0.73).
 - **Overlap:** 41% of definite findings are found by none of jscpd's three modes, mostly types compared by shape, components and renamed helpers.
 - **Recall cost:** the fixes cut definite findings from 2,985 to 1,673; on round 1's sample, 20 of 72 genuine definite findings dropped to likely.
 
 Caveats:
-- **Draft labels:** the labels are drafts by Claude subagents, blind but not by a person. `node bench/review.mjs --round 1` and `--round 2` build local pages to review them, and RESULTS.md counts reviewed labels.
+- **AI labels:** three models from one vendor may share blind spots, and no person has checked the labels. `node bench/review.mjs --round <n>` builds a page for that (nothing pre-selected; only labels a person picks count as reviewed).
 - **Partial blindness:** jscpd's fragments look unlike reuse's whole items.
 - **Timings:** round 2's timings were taken on a busy machine and are not quoted.
 
