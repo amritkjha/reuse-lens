@@ -56,6 +56,9 @@ const COPY_ATTRIBUTES = new Set([
 ])
 const MAX_SKELETON = 160
 
+/** The global object under its browser and universal names: `window.setTimeout` is `setTimeout`. */
+const GLOBAL_OBJECTS = new Set(['window', 'globalThis', 'self'])
+
 /** Modifiers that describe the declaration, not the code. */
 const IGNORED_KEYWORDS = new Set([
   ts.SyntaxKind.ExportKeyword,
@@ -80,6 +83,8 @@ type FunctionLike =
  *   become positional placeholders; the item's own name becomes SELF.
  * - Names from outside (imports, globals) and property names stay as written,
  *   because they carry meaning: localStorage is not sessionStorage.
+ * - A global read through the global object is the bare global:
+ *   `window.setTimeout` is `setTimeout`.
  * - Type annotations, type arguments, `as`, `!` and parentheses are dropped.
  * - Every function form is one token, and a concise arrow body counts as a
  *   block with one return statement.
@@ -167,6 +172,16 @@ export function fingerprint(
       ts.isTypeAssertionExpression(n)
     ) {
       emit(n.expression)
+      return
+    }
+    if (
+      ts.isPropertyAccessExpression(n) &&
+      ts.isIdentifier(n.expression) &&
+      GLOBAL_OBJECTS.has(n.expression.text) &&
+      !locals.has(n.expression.text) &&
+      ts.isIdentifier(n.name)
+    ) {
+      pushName(n.name.text)
       return
     }
     if (ts.isIdentifier(n)) {

@@ -93,6 +93,9 @@ describe('post-edit hook', () => {
     expect(text).toContain('Suggested: use useDebounce(value, delay).')
     expect(text).toContain('// reuse-ignore: <reason>')
     expect(text).not.toContain('Other')
+    expect(out.systemMessage).toBe(
+      'reuse-lens: useDelay in src/hooks/useDelay.ts rebuilds src/hooks/useDebounce.ts:4 (definite)',
+    )
   })
 
   it('records what it told Claude when REUSE_LENS_HOOK_LOG is set', async () => {

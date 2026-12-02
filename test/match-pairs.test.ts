@@ -74,6 +74,27 @@ const PAIRS: Pair[] = [
     }`,
   },
   {
+    name: 'hook calling window.setTimeout against one calling setTimeout',
+    expected: 'definite',
+    ext: '.ts',
+    a: `export function useDebounce<T>(value: T, delay = 300) {
+      const [debounced, setDebounced] = useState(value)
+      useEffect(() => {
+        const id = setTimeout(() => setDebounced(value), delay)
+        return () => clearTimeout(id)
+      }, [value, delay])
+      return debounced
+    }`,
+    b: `export const useDelayedValue = <T,>(value: T, delay = 300): T => {
+      const [delayed, setDelayed] = useState(value)
+      useEffect(() => {
+        const timeout = window.setTimeout(() => setDelayed(value), delay)
+        return () => window.clearTimeout(timeout)
+      }, [value, delay])
+      return delayed
+    }`,
+  },
+  {
     name: 'hook with renamed locals',
     expected: 'definite',
     ext: '.ts',

@@ -1,6 +1,6 @@
 {
   "name": "reuse-lens",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Finds components, hooks, utilities, fetch calls and types that agent-written frontend code rebuilds instead of reusing.",
   "type": "module",
   "license": "MIT",

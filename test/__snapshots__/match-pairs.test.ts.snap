@@ -6,6 +6,7 @@ exports[`hand-made pairs > records the full results table 1`] = `
   "definite -> definite 1.00 renamed  [43, 43] utility reformatted with comments",
   "definite -> definite 1.00 renamed  [22, 22] typed TypeScript and untyped JavaScript",
   "definite -> definite 1.00 renamed  [28, 28] arrow with concise body and function declaration",
+  "definite -> definite 1.00 renamed  [48, 48] hook calling window.setTimeout against one calling setTimeout",
   "definite -> definite 1.00 renamed  [48, 48] hook with renamed locals",
   "definite -> definite 1.00 renamed  [46, 46] component with renamed props",
   "definite -> definite 1.00 renamed  [26, 26] memo-wrapped and plain component",

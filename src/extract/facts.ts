@@ -17,8 +17,9 @@ import { type Item, extractItems } from './items.js'
  * 9: types used as a component's props; static asset fetches left out; any wrapper call
  *    unwrapped, as in observer(function X() {}) (stage 6)
  * 10: references to same-file declarations in fingerprints (stage 8)
+ * 11: `window.x`, `globalThis.x` and `self.x` fingerprint as `x`
  */
-export const EXTRACTOR_VERSION = 10
+export const EXTRACTOR_VERSION = 11
 
 /**
  * Everything the tool learns from one file. A pure function of the file's

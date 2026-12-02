@@ -625,7 +625,13 @@ Agent pilot ([bench/agent.mjs](./bench/agent.mjs), [bench/agent/pilot.json](./be
 
 Not done yet:
 - **Agent rebuild-rate benchmark:** 3 runs × 3 repos × 3 conditions (27 sessions, about $25), with the skill allowed and the hook log on. Deferred by the user.
-- **Publish and launch post.**
+- **Launch post.**
+
+Demo ([demo/reuse-lens-demo.gif](./demo/reuse-lens-demo.gif)): a real interactive Claude Code session (Sonnet 5.5) in Infisical, recorded with VHS, with only the post-edit hook loaded. Claude writes `useDelayedValue`, the hook flags it as a likely rebuild of `useDebounce`, and Claude swaps the search box to the existing hook. Edits: typing at 2×, work at 1.5×, a crop that hides the account line, and a closing card. Recording it found two things, both fixed:
+- **A recall gap:** Sonnet's copy called `window.setTimeout`, which fingerprinted differently from `setTimeout`, so guard found nothing. `window.x`, `globalThis.x` and `self.x` now fingerprint as `x` (extractor version 11, with a test pair). The audit benchmark predates this change.
+- **The person saw nothing:** the hook told only Claude. It now also returns a one-line `systemMessage`, which Claude Code shows in the session.
+
+Before recording, Opus 5 in interactive mode searched first and reused `useDebounce` without writing a copy, so the demo shows Sonnet; in the pilot's headless runs, Opus wrote copies.
 
 Name: **reuse-lens**, for the npm package, the command, the Claude Code plugin and the marketplace (`reuse` and `reuse-cli` were taken on npm, and a `reuse` command clashes with the REUSE licensing tool). The cache moved from `.reuse/` to `.reuse-lens/` for the same reason; the config and baseline files are `reuse-lens.config.json` and `reuse-lens-baseline.json`, and the hook's variables are `REUSE_LENS_BIN` and `REUSE_LENS_HOOK_LOG`. The `// reuse-ignore:` comment kept its short name. `npm pack` gives a 5-file, 159 kB package; installed from the tarball, `npx reuse-lens` runs and the hook finds it.
 

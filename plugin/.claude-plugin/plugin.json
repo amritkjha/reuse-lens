@@ -1,6 +1,6 @@
 {
   "name": "reuse-lens",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Makes Claude reuse existing components, hooks, utilities, types and API clients instead of rebuilding them: searches the inventory before writing, and checks every edit with reuse-lens guard",
   "author": { "name": "Amrit Kumar Jha" },
   "license": "MIT",

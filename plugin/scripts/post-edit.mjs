@@ -59,8 +59,13 @@ lines.push(
   'If a copy is deliberate, add `// reuse-ignore: <reason>` directly above its declaration.',
 )
 
+// systemMessage is shown to the person; additionalContext goes to Claude.
+const first = findings[0]
+const firstMatch = first.matches.find((x) => x.allowed === undefined) ?? first.matches[0]
+const more = findings.length > 1 ? ` (+${findings.length - 1} more)` : ''
 process.stdout.write(
   JSON.stringify({
+    systemMessage: `reuse-lens: ${first.name} in ${rel} rebuilds ${firstMatch.file}:${firstMatch.line} (${first.tier})${more}`,
     hookSpecificOutput: { hookEventName: 'PostToolUse', additionalContext: lines.join('\n') },
   }),
 )
